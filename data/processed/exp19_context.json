@@ -1,0 +1,382 @@
+{
+  "ranks": {
+    "seed": 20261215,
+    "draws": 19999,
+    "candidates": [
+      "a",
+      "b",
+      "ba",
+      "bi",
+      "bo",
+      "c",
+      "ca",
+      "ce",
+      "che",
+      "ci",
+      "co",
+      "con",
+      "cu",
+      "d",
+      "da",
+      "de",
+      "di",
+      "do",
+      "du",
+      "e",
+      "f",
+      "fa",
+      "fe",
+      "g",
+      "ge",
+      "gi",
+      "h",
+      "i",
+      "j",
+      "k",
+      "l",
+      "la",
+      "le",
+      "li",
+      "lo",
+      "lu",
+      "m",
+      "ma",
+      "me",
+      "mi",
+      "mo",
+      "n",
+      "na",
+      "ne",
+      "ni",
+      "no",
+      "non",
+      "nu",
+      "o",
+      "p",
+      "pa",
+      "pe",
+      "po",
+      "q",
+      "qua",
+      "que",
+      "r",
+      "ra",
+      "re",
+      "ri",
+      "ro",
+      "s",
+      "sa",
+      "se",
+      "si",
+      "so",
+      "t",
+      "ta",
+      "te",
+      "ti",
+      "to",
+      "tu",
+      "u",
+      "v",
+      "va",
+      "ve",
+      "vi",
+      "vo",
+      "w",
+      "x",
+      "y",
+      "z"
+    ],
+    "results": {
+      "?4": {
+        "n": 5,
+        "top": [
+          "z",
+          "v",
+          "ve",
+          "j"
+        ],
+        "models": [
+          "v",
+          "z"
+        ],
+        "p": 0.5437,
+        "adjusted": 1.0,
+        "sensitivity": 1.0
+      },
+      "?9": {
+        "n": 7,
+        "top": [
+          "qua",
+          "bo",
+          "bi",
+          "ta"
+        ],
+        "models": [
+          "qua",
+          "qua"
+        ],
+        "p": 0.01435,
+        "adjusted": 0.15785,
+        "sensitivity": 1.0
+      },
+      "?E": {
+        "n": 16,
+        "top": [
+          "s",
+          "da",
+          "con",
+          "ca"
+        ],
+        "models": [
+          "s",
+          "s"
+        ],
+        "p": 0.00095,
+        "adjusted": 0.01045,
+        "sensitivity": 0.08075
+      },
+      "?H": {
+        "n": 4,
+        "top": [
+          "ro",
+          "do",
+          "ni",
+          "da"
+        ],
+        "models": [
+          "ro",
+          "ro"
+        ],
+        "p": 0.01335,
+        "adjusted": 0.14685,
+        "sensitivity": 1.0
+      },
+      "?K": {
+        "n": 11,
+        "top": [
+          "v",
+          "p",
+          "d",
+          "vi"
+        ],
+        "models": [
+          "v",
+          "v"
+        ],
+        "p": 0.01785,
+        "adjusted": 0.19635,
+        "sensitivity": 1.0
+      },
+      "?S": {
+        "n": 6,
+        "top": [
+          "fe",
+          "ve",
+          "me",
+          "te"
+        ],
+        "models": [
+          "fe",
+          "fe"
+        ],
+        "p": 0.00025,
+        "adjusted": 0.00275,
+        "sensitivity": 0.02125
+      },
+      "?b": {
+        "n": 4,
+        "top": [
+          "du",
+          "bi",
+          "nu",
+          "li"
+        ],
+        "models": [
+          "bi",
+          "du"
+        ],
+        "p": 0.10645,
+        "adjusted": 1.0,
+        "sensitivity": 1.0
+      },
+      "?c1": {
+        "n": 9,
+        "top": [
+          "l",
+          "n",
+          "con",
+          "li"
+        ],
+        "models": [
+          "l",
+          "l"
+        ],
+        "p": 0.0132,
+        "adjusted": 0.1452,
+        "sensitivity": 1.0
+      },
+      "?n": {
+        "n": 13,
+        "top": [
+          "u",
+          "k",
+          "cu",
+          "ge"
+        ],
+        "models": [
+          "k",
+          "u"
+        ],
+        "p": 0.0075,
+        "adjusted": 0.0825,
+        "sensitivity": 0.6375
+      },
+      "?p": {
+        "n": 34,
+        "top": [
+          "pe",
+          "de",
+          "che",
+          "da"
+        ],
+        "models": [
+          "pe",
+          "che"
+        ],
+        "p": 0.1076,
+        "adjusted": 1.0,
+        "sensitivity": 1.0
+      },
+      "?tri": {
+        "n": 13,
+        "top": [
+          "d",
+          "j",
+          "c",
+          "gi"
+        ],
+        "models": [
+          "d",
+          "j"
+        ],
+        "p": 0.0353,
+        "adjusted": 0.3883,
+        "sensitivity": 1.0
+      }
+    }
+  },
+  "letters": {
+    "seed": 20261215,
+    "draws": 99999,
+    "candidates": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h",
+      "i",
+      "j",
+      "k",
+      "l",
+      "m",
+      "n",
+      "o",
+      "p",
+      "q",
+      "r",
+      "s",
+      "t",
+      "u",
+      "v",
+      "w",
+      "x",
+      "y",
+      "z"
+    ],
+    "results": {
+      "?4": {
+        "n": 5,
+        "top": [
+          "p",
+          "l",
+          "t",
+          "e"
+        ],
+        "models": [
+          "p",
+          "t"
+        ],
+        "p": 0.55101,
+        "adjusted": 1.0,
+        "sensitivity": 1.0
+      },
+      "?b": {
+        "n": 4,
+        "top": [
+          "n",
+          "i",
+          "l",
+          "u"
+        ],
+        "models": [
+          "n",
+          "n"
+        ],
+        "p": 0.09943,
+        "adjusted": 0.49715,
+        "sensitivity": 1.0
+      },
+      "?c1": {
+        "n": 9,
+        "top": [
+          "l",
+          "n",
+          "o",
+          "w"
+        ],
+        "models": [
+          "l",
+          "l"
+        ],
+        "p": 7e-05,
+        "adjusted": 0.00035,
+        "sensitivity": 0.00595
+      },
+      "?p": {
+        "n": 33,
+        "top": [
+          "a",
+          "e",
+          "t",
+          "d"
+        ],
+        "models": [
+          "a",
+          "a"
+        ],
+        "p": 0.00093,
+        "adjusted": 0.00465,
+        "sensitivity": 0.07905
+      },
+      "?tri": {
+        "n": 14,
+        "top": [
+          "c",
+          "q",
+          "o",
+          "d"
+        ],
+        "models": [
+          "c",
+          "c"
+        ],
+        "p": 0.07313,
+        "adjusted": 0.36565,
+        "sensitivity": 1.0
+      }
+    }
+  }
+}

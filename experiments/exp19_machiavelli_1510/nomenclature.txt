@@ -1,0 +1,4 @@
+# V/130, cipher lines 7 and 18, checked against Le opere VI, p.94.
+130:7|hook p1 loop wide3 q|non vi si p o
+130:7|plus 43 g|che papa e
+130:18|plus 3 r 43|che h a papa

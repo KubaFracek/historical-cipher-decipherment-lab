@@ -1,0 +1,28 @@
+# Further comparisons after the two context screens. Run after changes.txt.
+# No context score changes a key value. The raised 0, stroke or open arch matter.
+v125|1|?D|=.
+v125|1|?18|=18
+v125|1|?b|theta
+v125|*|?n0|a0
+v125|2|?cross|loop
+v125|3|X2 30|X4 30
+v125|3|bb ?b|hh B
+v125|4|?4|shortPhi
+v125|4|?n|Pi
+v125|4|?cross|loop
+v125|4|X4|X2
+v125|6|?bar|wide3
+v125|9|O 3 ss m4 ?4|O wide3 ss m4 40
+v125|10|?C1|O
+v125|11|?cross|24
+v125|11|?wave|wave
+v125|13|?w|w
+v125|13|?p0|p0
+v125|14|?4|loop
+v125|15|r r|rr
+v125|15|?bar|wide3
+v125|16|?b|crossB
+v125|16|?i1|i0
+v125|17|?4 3|43
+v125|17|?b|B
+control|16b-18a|?papa|43

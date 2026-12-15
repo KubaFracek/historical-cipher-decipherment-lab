@@ -1,0 +1,73 @@
+# Document | EXP18 line (or * for all occurrences) | former group(s) | revised group(s)
+# Literal quantities and stops are kept separate from cipher values.
+v134|*|?longF|longF
+v134|3|?numeral|=xv
+v134|3|?hh|hh
+v134|4|?overstrike|eq0 g
+v134|*|?crossTail|tail
+v134|5|?crossB|crossB
+v134|5|?eq0|eq0
+v134|6|phi q|shortPhi q
+v134|*|?D|=.
+v134|8|?curly3 oo|=300
+v134|9|?e|e
+v134|9|3 G|wide3 G
+v134|10|phi|shortPhi
+v134|11|bb e|hh e
+v134|11|?o ?fork|o Aplus
+v134|11|?7|y
+v134|12|?L|Lplus
+v125|*|?E|c
+v125|*|?S|delta
+v125|*|?K|IX
+v125|*|?9|Q
+v125|*|?32|32
+v125|5|?D|plus
+v125|*|?L|Lplus
+v125|8|?R|R
+v125|2|A|Aplus
+v125|5|A|Aplus
+v125|6|A|Aplus
+v125|8|A|Aplus
+v125|11|A|Aplus
+v125|14|A|Aplus
+v125|15|A|Aplus
+v125|16|A|Aplus
+v125|12|?24|24
+control|9b-11a|?pr|wide3
+control|9b-11a|?move|y1
+control|9b-11a|?so|rr
+control|9b-11a|?o ?longS ?o G|o Aplus g G
+control|9b-11a|?sua|=sua =signoria
+control|*|?cc|cc
+control|12b-14a|?A ?o G|Aplus o G
+control|12b-14a|?6 ?o|b o
+control|12b-14a|?de n tt|30 c n tt
+control|*|?king ?D|32 =.
+control|16b-18a|?fine|cc
+control|16b-18a|?puo|wide3 q
+control|16b-18a|?ra|ss
+control|16b-18a|?o ?longS G|o Aplus g G
+v125|*|?cc1|cc
+v125|2|bb cc|hh cc
+v125|15|bb ?tri|hh ?tri
+v125|*|?H|tt
+v125|12|?H1|tt
+v125|*|?qbar|tail
+v125|*|sl|hash
+v125|7|20 ?p ?p|20 shortPhi ?p
+v125|*|?X|X2
+v125|3|?n|arch
+v125|6|?n|arch
+v125|9|?n|arch
+v125|10|?n 30|arch 30
+v125|10|?n ss|n ss
+v125|11|?n|n
+v125|12|?n|n
+v125|13|?n|arch
+v125|17|?n|arch
+v134|4|?ink|aa tail
+v134|11|?sharp q|longB g
+v125|8|b|longB
+v125|8|?2|?tri
+control|9b-11a|B d|longB d

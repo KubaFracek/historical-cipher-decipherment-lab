@@ -1,0 +1,15 @@
+# Additions to EXP18. V/130 counts cipher rows only, V/136 counts from salutation.
+# Each value is provisional. Compare the labelled strokes in docs/NOTES.md.
+130:3|a0 longB r|de bb a
+130:3|o Aplus g G|e ss e re
+130:3|wide3 G c C|p re s to
+130:3|phi box Lplus O delta c bb|ne e ancora la fe s ta
+130:9|longF x g|ga le e
+130:10|crossB c bb|fu s ta
+130:10|box O longF x r eq0 r|e la ga le a z a
+130:11|O b ss s eq0 g tail|la f ra n z e se
+130:13|Gamma p0 cc 40 8 IX|g ni fi ca r ci
+130:17|d s hh c shortPhi m4 q phi|i n su s pi ti o ne
+130:19|w i0 c bb hh r|da que s ta su a
+130:20|plus loop shortPhi Gamma dollar g ss|che si pi g li e ra
+136:8|box R plus 32 box|e quando che re e

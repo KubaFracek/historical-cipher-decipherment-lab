@@ -1,0 +1,999 @@
+{
+  "experiment": "EXP19",
+  "seed": 20261215,
+  "key": {
+    "20": "co",
+    "24": "pe",
+    "3": "h",
+    "30": "no",
+    "32": "re",
+    "40": "ca",
+    "43": "papa",
+    "8": "r",
+    "8h": "vo",
+    "A": "ba",
+    "Aplus": "ss",
+    "B": "bi",
+    "C": "to",
+    "G": "re",
+    "Gamma": "g",
+    "H": "na",
+    "IX": "ci",
+    "J": "gi",
+    "Lplus": "ancora",
+    "O": "la",
+    "Pi": "ce",
+    "Q": "qua",
+    "R": "quando",
+    "X2": "fa",
+    "X4": "me",
+    "a0": "de",
+    "aa": "di",
+    "arch": "u",
+    "b": "f",
+    "b0": "te",
+    "bar": "po",
+    "bb": "ta",
+    "box": "e",
+    "c": "s",
+    "c0": "bo",
+    "c2": "du",
+    "cc": "fi",
+    "crossB": "fu",
+    "d": "i",
+    "dd": "tu",
+    "delta": "fe",
+    "dollar": "li",
+    "e": "l",
+    "eq0": "z",
+    "f": "pa",
+    "f0": "ge",
+    "ff": "nu",
+    "g": "e",
+    "h": "m",
+    "hash": "sa",
+    "hh": "su",
+    "hook": "non",
+    "i0": "que",
+    "longB": "bb",
+    "longF": "ga",
+    "loop": "si",
+    "m0": "lo",
+    "m4": "ti",
+    "n": "t",
+    "o": "e",
+    "oo": "mi",
+    "p0": "ni",
+    "p1": "vi",
+    "p2": "lu",
+    "phi": "ne",
+    "plus": "che",
+    "q": "o",
+    "q0": "do",
+    "r": "a",
+    "r0": "va",
+    "rr": "so",
+    "s": "n",
+    "shortPhi": "pi",
+    "sl": "con",
+    "ss": "ra",
+    "t1": "ve",
+    "tail": "se",
+    "theta": "ri",
+    "tt": "ro",
+    "w": "da",
+    "wave": "cu",
+    "wide3": "p",
+    "x": "le",
+    "y": "ma",
+    "y1": "mo",
+    "z": "c"
+  },
+  "evidence": {
+    "box": [
+      "136:2",
+      "136:3",
+      "136:5",
+      "136:6",
+      "136:7",
+      "136:11",
+      "136:19",
+      "130:1",
+      "130:15",
+      "130:3",
+      "130:10",
+      "136:8",
+      "136:8"
+    ],
+    "d": [
+      "136:2",
+      "136:2",
+      "136:2",
+      "136:3",
+      "136:5",
+      "136:6",
+      "136:8",
+      "136:8",
+      "136:11",
+      "136:12",
+      "136:18",
+      "136:19",
+      "136:20",
+      "136:21",
+      "130:15",
+      "130:15",
+      "130:15",
+      "130:17"
+    ],
+    "s": [
+      "136:2",
+      "136:2",
+      "136:2",
+      "136:2-3",
+      "136:3",
+      "136:3",
+      "136:5",
+      "136:6",
+      "136:6",
+      "136:7",
+      "136:8",
+      "136:8",
+      "136:8",
+      "136:11",
+      "136:21",
+      "130:15",
+      "136:9",
+      "130:11",
+      "130:17"
+    ],
+    "b0": [
+      "136:2",
+      "136:5",
+      "136:5",
+      "136:5",
+      "136:5",
+      "136:6",
+      "136:7",
+      "136:11",
+      "136:11",
+      "136:21",
+      "130:15"
+    ],
+    "rr": [
+      "136:2",
+      "136:5",
+      "136:6",
+      "136:7",
+      "136:12",
+      "136:20",
+      "130:15"
+    ],
+    "Q": [
+      "136:2"
+    ],
+    "C": [
+      "136:2",
+      "136:3",
+      "136:4",
+      "136:4-5",
+      "136:5",
+      "136:6",
+      "136:8",
+      "136:20",
+      "130:3"
+    ],
+    "dd": [
+      "136:2"
+    ],
+    "c": [
+      "136:2",
+      "136:2",
+      "136:3",
+      "136:3",
+      "136:3",
+      "136:4",
+      "136:4",
+      "136:5",
+      "136:7",
+      "136:11",
+      "136:12",
+      "136:19",
+      "136:20",
+      "136:20",
+      "130:1",
+      "130:3",
+      "130:15",
+      "130:3",
+      "130:3",
+      "130:10",
+      "130:17",
+      "130:19"
+    ],
+    "z": [
+      "136:2",
+      "136:2",
+      "136:2",
+      "136:3",
+      "136:4",
+      "136:4",
+      "136:5",
+      "136:5",
+      "136:6",
+      "136:7",
+      "136:8",
+      "136:19"
+    ],
+    "theta": [
+      "136:2",
+      "136:2",
+      "136:3",
+      "136:4",
+      "136:5",
+      "136:11"
+    ],
+    "p1": [
+      "136:2",
+      "136:3",
+      "136:9",
+      "136:19",
+      "130:7",
+      "130:7"
+    ],
+    "a0": [
+      "136:2",
+      "136:2",
+      "136:2-3",
+      "130:3",
+      "130:15",
+      "130:3"
+    ],
+    "e": [
+      "136:2",
+      "136:2-3",
+      "136:6",
+      "136:7",
+      "136:8",
+      "136:21",
+      "130:15"
+    ],
+    "q0": [
+      "136:2",
+      "136:3",
+      "136:8",
+      "136:21",
+      "136:18"
+    ],
+    "t1": [
+      "136:2",
+      "136:4",
+      "136:4-5",
+      "136:7",
+      "136:19",
+      "130:15",
+      "136:11"
+    ],
+    "G": [
+      "136:2",
+      "136:2",
+      "136:3",
+      "136:4",
+      "136:6",
+      "136:7",
+      "136:7",
+      "136:7",
+      "136:7",
+      "136:8",
+      "136:11",
+      "136:19",
+      "136:20",
+      "136:21",
+      "136:8",
+      "130:3",
+      "130:3"
+    ],
+    "y": [
+      "136:2",
+      "136:8",
+      "136:19",
+      "130:3",
+      "130:7",
+      "130:15",
+      "130:15"
+    ],
+    "w": [
+      "136:2",
+      "136:9",
+      "136:18",
+      "136:20",
+      "136:21",
+      "130:19"
+    ],
+    "3": [
+      "136:2",
+      "136:2",
+      "136:3",
+      "136:3",
+      "136:3",
+      "136:5",
+      "136:19",
+      "130:18"
+    ],
+    "g": [
+      "136:2",
+      "136:5",
+      "136:19",
+      "136:21",
+      "130:3",
+      "130:9",
+      "130:11",
+      "130:20",
+      "130:7"
+    ],
+    "loop": [
+      "136:2",
+      "136:4",
+      "136:6",
+      "136:20",
+      "130:3",
+      "136:9",
+      "130:20",
+      "130:7"
+    ],
+    "x": [
+      "136:2-3",
+      "136:5",
+      "136:8",
+      "130:9",
+      "130:10"
+    ],
+    "f0": [
+      "136:2-3",
+      "136:6",
+      "136:11",
+      "130:5"
+    ],
+    "m4": [
+      "136:2-3",
+      "136:4",
+      "136:6",
+      "136:7",
+      "136:19",
+      "130:1",
+      "136:18",
+      "136:18",
+      "130:17"
+    ],
+    "r": [
+      "136:3",
+      "136:3",
+      "136:3",
+      "136:4",
+      "136:5",
+      "136:6",
+      "136:6",
+      "136:8",
+      "136:9",
+      "136:9",
+      "136:18",
+      "136:18",
+      "136:19",
+      "136:19",
+      "136:19",
+      "136:11",
+      "136:18",
+      "130:3",
+      "130:10",
+      "130:10",
+      "130:19",
+      "130:18"
+    ],
+    "24": [
+      "136:3",
+      "136:4",
+      "136:20"
+    ],
+    "bb": [
+      "136:3",
+      "136:3",
+      "136:4",
+      "136:5",
+      "136:5",
+      "136:21",
+      "130:1",
+      "130:3",
+      "130:7",
+      "130:7",
+      "130:15",
+      "130:15",
+      "130:3",
+      "130:10",
+      "130:19"
+    ],
+    "aa": [
+      "136:3",
+      "136:3",
+      "136:4",
+      "136:7",
+      "136:8",
+      "136:9",
+      "136:12",
+      "136:19",
+      "136:20",
+      "136:21",
+      "130:1",
+      "130:5",
+      "130:7",
+      "136:11"
+    ],
+    "q": [
+      "136:3",
+      "136:3",
+      "136:7",
+      "136:7",
+      "136:9",
+      "136:9",
+      "136:11",
+      "136:19",
+      "136:20",
+      "130:1",
+      "130:3",
+      "130:17",
+      "130:7"
+    ],
+    "ss": [
+      "136:3",
+      "136:3",
+      "136:5",
+      "136:7",
+      "130:1",
+      "136:9",
+      "130:11",
+      "130:20"
+    ],
+    "y1": [
+      "136:3",
+      "136:6",
+      "136:7",
+      "136:7",
+      "136:8",
+      "136:18",
+      "136:18",
+      "136:11"
+    ],
+    "b": [
+      "136:3",
+      "130:11"
+    ],
+    "delta": [
+      "136:3",
+      "130:3"
+    ],
+    "O": [
+      "136:3",
+      "136:5",
+      "136:7",
+      "136:7",
+      "136:20",
+      "130:1",
+      "130:7",
+      "130:15",
+      "130:3",
+      "130:10",
+      "130:11"
+    ],
+    "bar": [
+      "136:3",
+      "136:4",
+      "136:5",
+      "136:12"
+    ],
+    "m0": [
+      "136:3",
+      "136:4",
+      "136:5",
+      "136:6",
+      "136:7",
+      "136:19",
+      "136:20",
+      "136:21"
+    ],
+    "8": [
+      "136:4",
+      "136:4",
+      "136:4",
+      "136:5",
+      "136:7",
+      "136:9",
+      "136:9",
+      "136:11",
+      "136:11",
+      "136:18",
+      "136:19",
+      "136:20",
+      "136:20",
+      "136:21",
+      "136:21",
+      "130:7",
+      "130:15",
+      "130:15",
+      "130:15",
+      "130:13"
+    ],
+    "plus": [
+      "136:4",
+      "136:6",
+      "136:7",
+      "136:9",
+      "136:19",
+      "136:21",
+      "130:20",
+      "136:8",
+      "130:7",
+      "130:18"
+    ],
+    "hook": [
+      "136:4",
+      "136:8",
+      "136:11",
+      "130:7"
+    ],
+    "hash": [
+      "136:4",
+      "136:12"
+    ],
+    "sl": [
+      "136:5",
+      "136:18"
+    ],
+    "phi": [
+      "136:5",
+      "136:7",
+      "136:7",
+      "136:9",
+      "136:11",
+      "136:12",
+      "136:12",
+      "136:18",
+      "136:19",
+      "136:20",
+      "136:21",
+      "130:1",
+      "130:3",
+      "130:3",
+      "130:17"
+    ],
+    "X2": [
+      "136:4",
+      "136:6",
+      "136:8"
+    ],
+    "ff": [
+      "136:4-5"
+    ],
+    "30": [
+      "136:5",
+      "136:7",
+      "136:8",
+      "136:9",
+      "136:11",
+      "136:12",
+      "136:12",
+      "136:18",
+      "136:20",
+      "130:1",
+      "130:5",
+      "130:15",
+      "136:18"
+    ],
+    "IX": [
+      "136:5",
+      "136:6",
+      "136:9",
+      "136:18",
+      "136:19",
+      "130:1",
+      "130:7",
+      "130:13"
+    ],
+    "arch": [
+      "136:5"
+    ],
+    "H": [
+      "136:5"
+    ],
+    "n": [
+      "136:5",
+      "136:7"
+    ],
+    "p2": [
+      "136:6",
+      "136:7"
+    ],
+    "i0": [
+      "136:6",
+      "136:7",
+      "136:11",
+      "136:20",
+      "130:1",
+      "130:3",
+      "130:15",
+      "130:19"
+    ],
+    "X4": [
+      "136:7",
+      "130:3"
+    ],
+    "Pi": [
+      "136:7",
+      "136:11",
+      "136:11",
+      "130:1",
+      "136:9"
+    ],
+    "20": [
+      "136:7",
+      "136:11",
+      "136:21",
+      "136:9"
+    ],
+    "p0": [
+      "136:7",
+      "136:8",
+      "130:15",
+      "130:13"
+    ],
+    "40": [
+      "136:8",
+      "136:11",
+      "130:3",
+      "130:15",
+      "130:13"
+    ],
+    "wave": [
+      "136:8"
+    ],
+    "tail": [
+      "136:8",
+      "136:18",
+      "130:11"
+    ],
+    "Gamma": [
+      "136:8",
+      "136:12",
+      "130:13",
+      "130:20"
+    ],
+    "c0": [
+      "136:9"
+    ],
+    "B": [
+      "136:12"
+    ],
+    "f": [
+      "136:18",
+      "136:19",
+      "136:20",
+      "130:15"
+    ],
+    "dollar": [
+      "136:18",
+      "130:20"
+    ],
+    "c2": [
+      "136:18"
+    ],
+    "tt": [
+      "136:19",
+      "130:15"
+    ],
+    "h": [
+      "136:19"
+    ],
+    "A": [
+      "136:19"
+    ],
+    "oo": [
+      "136:20",
+      "130:15",
+      "136:9"
+    ],
+    "J": [
+      "130:3"
+    ],
+    "r0": [
+      "130:5"
+    ],
+    "8h": [
+      "136:8"
+    ],
+    "longB": [
+      "130:3"
+    ],
+    "o": [
+      "130:3"
+    ],
+    "Aplus": [
+      "130:3"
+    ],
+    "wide3": [
+      "130:3",
+      "130:7"
+    ],
+    "Lplus": [
+      "130:3"
+    ],
+    "longF": [
+      "130:9",
+      "130:10"
+    ],
+    "crossB": [
+      "130:10"
+    ],
+    "eq0": [
+      "130:10",
+      "130:11"
+    ],
+    "cc": [
+      "130:13"
+    ],
+    "hh": [
+      "130:17",
+      "130:19"
+    ],
+    "shortPhi": [
+      "130:17",
+      "130:20"
+    ],
+    "R": [
+      "136:8"
+    ],
+    "32": [
+      "136:8"
+    ],
+    "43": [
+      "130:7",
+      "130:18"
+    ]
+  },
+  "base": "9c31a317b275b75eb9708d63ccad2cb4058060300e116dc1ad5a78dfb5c75c3a",
+  "inputs": {
+    "anchors.txt": "66a4a6ada994b9169c131343236332b857203a60d413bc0638b89f8fa41fa749",
+    "changes.txt": "d0b41554614a1d946df128acdf75f6b068d10605403cbf9ef0fccbdc2dae6d69",
+    "nomenclature.txt": "237d593a9f081d399b3eeeaaae9ae65996206ec1ca5f2108589a286fe428c0fe",
+    "second.txt": "9a1f8915095e37b16c128002fc3bfc3e20d7cf1a31b124a85ac982017eeb3bdf"
+  },
+  "control": {
+    "design": "retrospective recollation after seeing the reference",
+    "blocks": [
+      {
+        "loc": "9b-11a",
+        "signs": "G rr ?lv r 8h x G x f0 s b0 30 c n G hook loop 3 r longB d r aa ?fe q theta G box wide3 theta y plus x y1 p1 r y1 ?r c 24 z C r y1 e b0 20 tail plus rr 30 d s o Aplus g G IX f G phi Pi c hash theta q loop Gamma p0 cc 40 G r =sua =signoria",
+        "decoded": "reso?avolerelegentenostrenonsihabbiadi?orireeprimachelemoviamo?spectoamoltecosechesonoinessereciparenecessariosignificareasuasignoria",
+        "reference": "resolvaavolerelegentenostrenonsihabbiadifferireeprimachelemoviamorispettoamoltecosechesonoinessereciparenecessariosignificareasuasignoria",
+        "n": 137,
+        "errors": 9,
+        "uncertain": 3
+      },
+      {
+        "loc": "12b-14a",
+        "signs": "n ss 8 G 20 y1 aa bb g ?eq r0 x s b0 r e aa hash J q box w h 30 30 c n tt q e n G r e m0 g Aplus o G sl n ss theta q i0 c C g b o z C r Pi 8 bb a0 dollar B ss m4 q phi a0 e 32 =. X2 z bb IX d s b0 s a0 G 24 8 d e tail z G bb theta q 30 c n tt",
+        "decoded": "trarrecomoditae?valentealdisagioedamnonostrooltrealloesserecontrarioquestoefectoacertadelibirationedelrefactaciintendereperilsecretarionostro",
+        "reference": "trarrecomoditaequivalentealdisagioedannonostrooltrealloesserecontrarioquestoefectoacertadeliberationedelrefactaciintendereperilsecretariodecto",
+        "n": 142,
+        "errors": 9,
+        "uncertain": 1
+      },
+      {
+        "loc": "16b-18a",
+        "signs": "loop Gamma p0 cc 40 sl loop a0 ss q0 dd z C i0 e m0 cc phi plus wide3 q ?seg Gamma p1 G aa i0 c bb Gamma t1 8 ss n ss 43 box 32 =. sl b0 s bb 8 loop plus 3 d y1 p1 r y1 ss Gamma q H X4 s m4 w 20 8 q0 r i0 e O ?sant 3 y1 c n ss q0 3 r t1 G ?bo H aa c bar loop m4 q phi r e X2 8 m0 box o Aplus g G sl b0 s C plus ?come",
+        "decoded": "significaconsideradotuctoquellofinechepo?gvirediquestagverratrapapaerecontentarsichehimoviamoragonamentidacordoaquella?hmostradohavere?nadispositionealfarloeesserecontentoche?",
+        "reference": "significaconsiderandotuctoquellofinechepuoseguirediquestaguerratrailpapaeilrecontentarsichenonmoviamoragionamentidacordoaquellasantitamostrandohaverebonadispositionealfarloeesserecontentochecome",
+        "n": 194,
+        "errors": 28,
+        "uncertain": 4
+      }
+    ],
+    "n": 473,
+    "errors": 46,
+    "cer": 0.09725158562367865,
+    "accuracy": 0.9027484143763214
+  },
+  "targets": {
+    "v134": {
+      "rows": [
+        {
+          "line": "2a",
+          "signs": "J q r0 s p0 J tt O oo",
+          "raw": "giovannigirolami"
+        },
+        {
+          "line": "2b",
+          "signs": "plus d s b0 s aa r y1",
+          "raw": "cheintendiamo"
+        },
+        {
+          "line": "3",
+          "signs": "x longF x g p1 p0 m4 r phi d s ff X4 tt =xv loop n tt r0 30 r IX p1 bb t1 z 3 d hh 8 b0 d s bar 8 C box w f0 30 r0",
+          "raw": "legaleevinitianeinnumeroxvsitrovanoacivitavechisurteinportoedagenova"
+        },
+        {
+          "line": "4",
+          "signs": "IX g plus O 8 y bb b ss s eq0 g tail d s Gamma tt c hash bb r c hash d aa tail Gamma H r s w 8 O r n tt r0 G O bar d",
+          "raw": "ciechelarmatafranzeseingrossataassaidisegnaandarlaatrovarelapoi"
+        },
+        {
+          "line": "5",
+          "signs": "plus a0 z b0 longF x g p1 p0 m4 r phi crossB tt 30 r e O C 8 G r hash s p1 s Pi s m4 hash s eq0 r X2 G r e n tt loop theta m4",
+          "raw": "chedectegaleevinitianefuronoallatorreasanvincentisanzafarealtrosiriti"
+        },
+        {
+          "line": "6",
+          "signs": "tt tt 30 r shortPhi q h B 30 aa bar d r IX p1 bb phi loop t1 a0 plus 24 8 3 q ss loop g 30 24 8 X2 G r e n ss X2 z m4 q",
+          "raw": "roronoapiombinodipoiacivitanesivedecheperhorasienoperfarealtrafactio"
+        },
+        {
+          "line": "7",
+          "signs": "phi =. w tt y hook IX rr 30 r p1 loop y1 e n ?ink =. a0 e x 20 tail aa tt y Gamma H d s b0 s aa r y1 plus",
+          "raw": "ne.daromanoncisonoavisimolt[?ink].dellecosediromagnaintendiamoche"
+        },
+        {
+          "line": "8",
+          "signs": "r r0 s m4 3 d g theta d e c2 40 aa arch 8 B 30 sl =300 O s Pi box n G oo O IX s i0 Pi s C X2 s m4",
+          "raw": "avantihieriilducadiurbinocon300lanceetremilacinquecentofanti"
+        },
+        {
+          "line": "9",
+          "signs": "O c IX r C sl t1 p0 g s b0 Gamma r0 8 aa r d s i0 e dollar p2 q Gamma 3 d wide3 G loop tail phi C 8 30 d s c0 m0 Gamma H r e wave p0",
+          "raw": "lasciatoconvenientegvardiainquelliluoghipresisenetornoinbolognaalcuni"
+        },
+        {
+          "line": "10",
+          "signs": "z G q0 30 24 8 m4 y1 G box y1 e m4 r e n theta 24 8 shortPhi Gamma dollar r G d e c0 s a0 30 box y1 e m4 r e n theta p2 q Gamma 3 d",
+          "raw": "credonopertimoreemoltialtriperpigliareilbondenoemoltialtriluoghi"
+        },
+        {
+          "line": "11",
+          "signs": "d s hh e bar aa i0 c bb f 8 b0 phi a0 longB g o Aplus g G O X4 a0 loop y 30 m4 m4 r 20 c m4 =. y 8 40 s",
+          "raw": "insulpodiquestapartenedebbeesserelamedesimanotitiacosti.marcan"
+        },
+        {
+          "line": "12",
+          "signs": "C p0 q loop n tt r0 phi e hash phi tail r ss tail n bb G x f0 s b0 box 24 8 Lplus hook loop t1 a0 r plus f 8 b0 loop r 24 8 8h e",
+          "raw": "toniositrovanelsanesearasettarelegenteeperancoranonsivedeachepartesiapervol"
+        },
+        {
+          "line": "13",
+          "signs": "?f1 8 loop",
+          "raw": "[?f1]rsi"
+        }
+      ],
+      "signs": 421,
+      "literals": 5,
+      "uncertain": 2,
+      "mapped": 414,
+      "unresolved": [
+        "?f1",
+        "?ink"
+      ],
+      "status": "PARTIALLY_DECRYPTED",
+      "words_read_fraction": null
+    },
+    "v125": {
+      "rows": [
+        {
+          "line": "1",
+          "signs": "=. O rr y ?p aa tail s C 30 d m4 c z theta t1 y1 ?p =18 ?bar theta s Gamma ss m4 ?p G 32 a0 O delta a0 plus 3 ?p t1 r0 d s 30 d box a0 O ?y0 q H aa c",
+          "raw": ".lasoma[?p]disentonoitiscrivemo[?p]18[?bar]ringrati[?p]reredelafedecheh[?p]vevainnoiedela[?y0]onadis"
+        },
+        {
+          "line": "2",
+          "signs": "loop m4 q phi bb ?p ?p m0 ?p ?tri q 8 q0 box ?w1 hook q ?y c bb s b0 hook IX f G ?A4 d ?u Aplus q G hh cc IX g s m4 ?p ?tri 20 s ?tri ?n",
+          "raw": "sitioneta[?p][?p]lo[?p][?tri]ordoe[?w1]nono[?y]stantenoncipare[?A4]i[?u]ssoresuficienti[?p][?tri]con[?tri][?n]"
+        },
+        {
+          "line": "3",
+          "signs": "?kk g arch 30 bb x g delta z C hook aa X4 30 plus hh B C hook g ss q 8 aa H C q s C ?p ?tri ?p a0 r0 box ?p aa ?i4 loop g ss",
+          "raw": "[?kk]eunotaleefectonondimenochesubitononeraordinatoonto[?p][?tri][?p]devae[?p]di[?i4]siera"
+        },
+        {
+          "line": "4",
+          "signs": "y s w C aa ?db q ss C G ?p ?tri ?ppStar y shortPhi g 8 b ss Pi c 20 C loop s Gamma 3 d box X2 z C p1 delta 8 y G i0 m0 plus p1 g ss box",
+          "raw": "mandatodi[?db]oratore[?p][?tri][?ppStar]mapierfracescotosinghiefactovifermarequelochevierae"
+        },
+        {
+          "line": "5",
+          "signs": "w C m0 tt 20 s oo Aplus d q phi d s i0 m0 y1 q0 plus 32 3 ?p t1 r0 q 8 aa H C aa plus hook IX g Lplus G c bar c bb aa",
+          "raw": "datoloroconmissioneinquelomodochereh[?p]vevaordinatodichenoncieancorarespostadi"
+        },
+        {
+          "line": "6",
+          "signs": "bar d ?O 3 IX 3 ?p t1 r0 y s w C arch 30 ?p ss ?c1 q0 box d ?c1 f s q0 ?c1 cc 30 c z theta wide3 C ?O y s w Aplus d y1 x f0 s b0 q0 30 b0",
+          "raw": "poi[?O]hcih[?p]vevamandatouno[?p]ra[?c1]doei[?c1]pando[?c1]finoscripto[?O]mandassimolegentedonote"
+        },
+        {
+          "line": "7",
+          "signs": "d s m0 s A 8 aa ?p m4 ?u y s q0 20 shortPhi ?p a0 O G c bar c bb X2 z bb dollar O Q x d s X2 z C 20 s b0 phi r0 plus hook loop",
+          "raw": "inlonbardi[?p]ti[?u]mandocopi[?p]delarespostafactalilaqualeinfactocontenevachenonsi"
+        },
+        {
+          "line": "8",
+          "signs": "y s plus G longB g a0 m0 q r dollar y box R plus 8h x Aplus d 30 x f0 s b0 loop X2 ?tri g G longB q 30 ?p ?tri q 8 aa phi y plus IX q ?tri q",
+          "raw": "mancherebbedelooalimaequandochevolessinolegentesifa[?tri]erebbono[?p][?tri]ordinemachecio[?tri]o"
+        },
+        {
+          "line": "9",
+          "signs": "G r0 theta 20 8 w G ?tri arch ?p 20 tail p2 H plus d ?c1 y s w G x f0 s m4 d s bb O wide3 ss m4 40 a0 m0 ?p ?tri q 8 q0 X2",
+          "raw": "revaricordare[?tri]u[?p]coselunachei[?c1]mandarelegentiintalapraticadelo[?p][?tri]ordofa"
+        },
+        {
+          "line": "10",
+          "signs": "Pi r0 20 s n ss theta q g delta z C box plus dollar g ss arch 30 C 8 IX delta a0 box c dd 8 A G q Gamma p0 20 hash O ?c1 n ss plus dollar g ss",
+          "raw": "cevacontrarioefectoechelieraunotorcifedeesturbareognicosala[?c1]tracheliera"
+        },
+        {
+          "line": "11",
+          "signs": "phi Pi Aplus ?p theta q 24 s hash G ?p O ?4 wave 8 bb 30 c n ss dollar Q f q y s 40 Aplus d y1 aa f0 s b0 B rr Gamma p0 ?p r0 20 ?kk g G",
+          "raw": "necess[?p]riopensare[?p]la[?4]curtanostraliquapaomancassimodigentebisogni[?p]vaco[?kk]ere"
+        },
+        {
+          "line": "12",
+          "signs": "q Gamma p0 3 q ss 24 theta 20 m0 aa r0 theta q 20 tail n tt r0 s q0 IX loop dd ?p m4 phi ?c1 y1 q0 plus 30 d IX n tt p1 ?p y1 20 s ?x b0",
+          "raw": "ognihorapericolodivariocosetrovandocisitu[?p]tine[?c1]modochenoicitrovi[?p]mocon[?x]te"
+        },
+        {
+          "line": "13",
+          "signs": "?p arch f tt x box IX ?B wave s c bb s m4 g x Q dollar ?7 q d 24 s hash G dd X4 a0 loop y1 w r0 y1 m4 Lplus ?p ?c1 wave p0",
+          "raw": "[?p]uparoleeci[?B]cunstantielequali[?7]oipensaretumedesimodavamotiancora[?p][?c1]cuni"
+        },
+        {
+          "line": "14",
+          "signs": "?p ?tri p1 loop Q dollar g Aplus g s q0 3 q ss t1 z 3 d loop O c Pi ss q q q ?ink",
+          "raw": "[?p][?tri]visiqualiessendohoravechisilasceraooo[?ink]"
+        },
+        {
+          "line": "15",
+          "signs": "rr 30 aa bar d 24 8 d ?c1 hh ?tri g Aplus q aa i0 c bb d s wide3 G hash aa delta ?kk ?p ss r0 theta ?p b0 x 20 tail ?p Aplus ?p d box w tt y hook IX g",
+          "raw": "sonodipoiperi[?c1]su[?tri]essodiquestainpresadife[?kk][?p]ravari[?p]telecose[?p]ss[?p]iedaromanoncie"
+        },
+        {
+          "line": "16",
+          "signs": "ff O box Q y d crossB B rr Gamma p0 q plus 30 d IX Q 8 hash Aplus d y1 f0 s b0 d s 20 8 bar g 3 q ss p1 c C dollar y1 aa aa i0 c",
+          "raw": "nulaequamaifubisogniochenoiciquarsassimogenteincorpoehoravistolimodidiques"
+        },
+        {
+          "line": "17",
+          "signs": "C 43 a0 ?c1 Q x loop 3 q ?tri arch B bb G aa q Gamma p0 20 hash box ?p ?tri q Gamma p0 3 q ss",
+          "raw": "topapade[?c1]qualesiho[?tri]ubitarediognicosae[?p][?tri]ognihora"
+        }
+      ],
+      "signs": 707,
+      "literals": 2,
+      "uncertain": 77,
+      "mapped": 628,
+      "unresolved": [
+        "?4",
+        "?7",
+        "?A4",
+        "?B",
+        "?O",
+        "?bar",
+        "?c1",
+        "?db",
+        "?i4",
+        "?ink",
+        "?kk",
+        "?n",
+        "?p",
+        "?ppStar",
+        "?tri",
+        "?u",
+        "?w1",
+        "?x",
+        "?y",
+        "?y0"
+      ],
+      "status": "PARTIALLY_DECRYPTED",
+      "words_read_fraction": null
+    }
+  }
+}

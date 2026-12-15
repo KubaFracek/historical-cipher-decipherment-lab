@@ -1,10 +1,40 @@
-# Collation log · EXP18
+# Collation log · EXP19 and EXP18
 
 [Edition, images and controls](cyphersolver_submission_machiavelli_1510.md)
 
 Su concessione del Ministero della Cultura / Biblioteca Nazionale Centrale di Firenze — vietata l'ulteriore riproduzione a scopo di lucro
 
 ## Transcription doubts
+
+**EXP19.** The [first pass](../experiments/exp19_machiavelli_1510/changes.txt) and [second pass](../experiments/exp19_machiavelli_1510/second.txt) list every revision against the [archived edition](exp18_edition.md). The following notes supersede the corresponding EXP18 entries. A visual assignment is provisional even where the output reads fluently. Positions below refer to lines on the rectos.
+
+- xv / 300 (V/134 3 and 8) - read: clear numerals; checked: image, decode; compare the loop and exit in xvij at the foot and the joined zeroes after the descending 3 with 150 and 200 before lance on V/124, 1v.
+- longF / crossB (V/134 3 and 5) - read: ga / fu; checked: image, decode; the first has a low cross stroke in galee and galeaza on V/130 lines 9–10. The second has the crossed ascender seen in fusta.
+- eq0 g tail (V/134 4) - read: z e se; checked: image, decode; compare the parallel in V/130 line 11. The middle loop is obscured. The last crossed descender also ends Sanese on line 12. The superscript in sanza is clearer.
+- aa tail (V/134 4) - read: di se; checked: image, decode; the left curve and crossed descender survive a heavy blot. Compare V/136 line 8. Retain the conjecture in the reading.
+- hh (V/134 3 and 11) - read: su; checked: image, decode; both feet open to the left of the baseline gap. V/130 lines 17 and 19 give suspitione and sua. The latter follows questa, contrasting closed bb with open hh in the same row. This withdraws the conjecture parte.
+- shortPhi / phi (V/134 6 and 10) - read: pi / ne; checked: image, decode; the stem stops at the loop at x≈228 y≈352 and x≈485 y≈476. On both vinitiane endings and in ne si vede, se ne torno, nel and Sanese it projects above the loop. Compare V/130 lines 17 and 20. A fine oblique stroke from above touches the latter, so the two witnesses matter.
+- wide3 / e (V/134 9) - read: p / l; checked: image, decode; the lower left sweep in presi contrasts with 3 in luoghi immediately before it. V/130 lines 3 and 7 supply presto and po. A small curl touches the next group in quelli.
+- longB g o Aplus g G (V/134 11) - read: bb e e ss e re; checked: image, decode; the first closed lower loop meets the ascenders of the row below. Compare debba and essere at V/130 line 3 and both slotted oval signs at V/125 line 8. The extra stroke on Aplus distinguishes it from A in Lombardia at V/130 line 6.
+- y (V/134 11) - read: ma; checked: image, decode; compare the angular crossed stem of medesima on V/130 line 3 and the sequence continuing across the break on V/124, 1r and 2v.
+- Lplus (V/134 12) - read: ancora; checked: image, decode; the raised cross follows L in V/130 line 3 before la festa. The same form occurs in V/125 lines 5 and 13.
+- ?ink (V/134 7) - read: unresolved; checked: image, decode; the trace after molt runs into a descender and a low horizontal join. It is unsafe to supply i.
+- ?f1 (V/134 13) - read: unresolved; checked: image, decode; the descending stem of p0 above runs through the mark at the upper right of f. A full closed superscript would support ge.
+- stops (V/134 7 and 11) - read: punctuation; checked: image, decode; compare the break after altro at V/130 line 5. Only these stops and the two quantities bypass the cipher table.
+- ?p / ?c1 (V/125 1–17) - read: unresolved; checked: image, decode; 33 and nine positions remain after separating the short bisected oval in copia on line 7. Both statistical leads are retained as conjectures only.
+- ?tri (V/125 2–17) - read: unresolved; checked: image, decode; c would fit the two apparent occurrences of acordo but conflicts with the expected initial of dubitare. No contextual switch between c and d.
+- ?4 (V/125 11) - read: unresolved; checked: image, decode; retain the open angular mark before curta. The former class also contained a short bisected loop (4), a superscripted 40 (9), a crossed loop (14) and the first digit of 43 (17).
+- 43 (V/125 17) - read: papa; checked: image, decode; the pair occurs at V/130 lines 7 and 18 and V/136 line 17. Articles are absent from this expansion, just as 32 gives re alone.
+- ?ppStar (V/125 4) - read: unresolved; checked: image, decode; ink over the pair before ma. Pier Fracesco Tosinghi follows. A later address to the same name cannot establish this group.
+- hh / B (V/125 3) - read: su / bi; checked: image, decode; two open feet followed by a double bowl. The same double bowl occurs in line 17. The last B in the first EXP18 class on line 16 has a high cross stroke instead.
+- ?O (V/125 6) - read: unresolved; checked: image, decode; these ovals lack a secure central dot. Do not equate them automatically with O in la.
+- ?bar (V/125 1) - read: unresolved; checked: image, decode; a narrow high stroke follows 18. The two lower 3-like forms on lines 6 and 15 have the left sweep of wide3.
+- ?n (V/125 2) - read: unresolved; checked: image, decode; the final arch is divided. The squared sign in line 4 matches Pi rather than a rounded arch.
+- ?ink (V/125 14) - read: unresolved; checked: image, decode; repeated descending strokes precede a cancellation. A continuation into the next paragraph cannot be excluded.
+
+The other open classes retain the comparison notes below. In the V/136 control, the proposed clear abbreviation on line 11 is expanded and counted. On line 14, the signs for nostro disagree with decto in the clear copy. The form 43 on line 17 is checked against V/130. The remaining unknowns, spelling differences and omissions all contribute to the edit distance.
+
+### Archived EXP18 observations
 
 The comparisons below use the available BNCF image and its enlargements. The files are only 923 × 1216 (V/134) and 909 × 1266 (V/125). Magnification makes strokes easier to compare but supplies no new detail. There is no independent line transcription for these two rectos in the materials checked. Positions count groups from 1 within each labelled line. The snippets for V/125 identify the first context for a class. A class can contain several hands or shapes and needs a second collation. Every unresolved group stays in the output.
 
