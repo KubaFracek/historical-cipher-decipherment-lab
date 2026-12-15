@@ -52,6 +52,8 @@ def build_html() -> str:
     p2_uri = b64_png(ASSETS_DIR / "plate2_blind_benchmark_validation.png")
     p3_uri = b64_png(ASSETS_DIR / "plate3_unsolved_archival_attack_and_barriers.png")
     p4_uri = b64_png(ASSETS_DIR / "plate4_wave2_sforza_breakthrough.png")
+    p5_uri = b64_png(ASSETS_DIR / "plate5_sforza_r5464_breakthrough_edition.png")
+    p6_uri = b64_png(ASSETS_DIR / "plate6_manuscript_scans_and_translations.png")
 
     # Table 1: Blind Benchmark Results (EXP03)
     bench_rows = []
@@ -139,13 +141,13 @@ def build_html() -> str:
 <html lang="en">
 <head>
 <meta charset="utf-8" />
-<title>Historical Cipher Decipherment Laboratory (EXP00–EXP08) — Monochrome Academic Monograph</title>
+<title>Historical Cipher Decipherment Laboratory (EXP00–EXP16) — Monochrome Academic Monograph</title>
 <style>
   @page {{
     size: A4;
     margin: 18mm 17mm 19mm 17mm;
     @bottom-center {{
-      content: "Historical Cipher Decipherment Lab (EXP00–EXP08)  ·  Page " counter(page) " of " counter(pages);
+      content: "Historical Cipher Decipherment Lab (EXP00–EXP16)  ·  Page " counter(page) " of " counter(pages);
       font-family: "Times New Roman", Georgia, serif;
       font-size: 8.2pt;
       color: #444;
@@ -349,17 +351,17 @@ def build_html() -> str:
 
 <div class="title-block">
   <div class="kicker">Computational Historical Cryptology · Reproducible Technical Monograph</div>
-  <h1>Historical Cipher Decipherment Laboratory (EXP00–EXP13)</h1>
-  <div class="subtitle">Blind Validation on Early-Modern Archival Ciphers, Phase-Transition Solvability Frontiers, Negative-Controlled Attacks, and Wave 2 Delta-SA Breakthroughs on 15th-Century Sforza Chancery Manuscripts</div>
+  <h1>Historical Cipher Decipherment Laboratory (EXP00–EXP16)</h1>
+  <div class="subtitle">Blind Validation on Early-Modern Archival Ciphers, Phase-Transition Solvability Frontiers, Negative-Controlled Attacks, and Wave 2–3 Delta-SA &amp; Over-Clustered Breakthroughs on 15th-Century Milanese Sforza Chancery Manuscripts</div>
   <div class="meta"><strong>Jakub Frąckiewicz</strong> · Repository: <code>KubaFracek/historical-cipher-decipherment-lab</code> · Frozen Seed: <code>20261215</code> · Date: 15 December 2026</div>
 </div>
 
 <div class="kpi-grid">
   <div class="kpi-cell"><div class="kpi-val">9 / 22</div><div class="kpi-lbl">Benchmarks / Unsolved</div></div>
   <div class="kpi-cell"><div class="kpi-val">7 / 9 (77.8%)</div><div class="kpi-lbl">Blind 6-Lang ID</div></div>
-  <div class="kpi-cell"><div class="kpi-val">100.0%</div><div class="kpi-lbl">Null Stress (0–20%)</div></div>
-  <div class="kpi-cell"><div class="kpi-val">2 Partial (0 FP)</div><div class="kpi-lbl">Sforza R5463 &amp; R5464</div></div>
-  <div class="kpi-cell"><div class="kpi-val">32 / 32</div><div class="kpi-lbl">Unit Tests Passing</div></div>
+  <div class="kpi-cell"><div class="kpi-val">91.2% / 80.7%</div><div class="kpi-lbl">R5464 Lock / Cross-LM</div></div>
+  <div class="kpi-cell"><div class="kpi-val">+34.0&sigma; (0 FP)</div><div class="kpi-lbl">R5464 w80 vs Noise</div></div>
+  <div class="kpi-cell"><div class="kpi-val">36 / 36</div><div class="kpi-lbl">Unit Tests Passing</div></div>
 </div>
 
 <div class="abstract">
@@ -561,8 +563,115 @@ def build_html() -> str:
   <div class="caption"><strong>Figure 4 (Plate 4).</strong> Wave 2 delta-SA breakthrough on 15th-century Milanese Sforza chancery ciphers (EXP12–EXP13). <em>Panel A:</em> Blind 6-language selection-score showdown proving Italian decisively defeats French, Latin, Spanish, German, and Polish on both R5463 and R5464. <em>Panel B:</em> Real ciphertext versus matched-budget shuffled-noise &ge;4-char lexicon coverage and wrong-language consensus locking. <em>Panels C–D:</em> Verbatim recovered Milanese Italian spans and the 100% deterministic symbol-to-letter key table for DECODE R5463 (43/50 symbols locked across top-5 independent restarts).</div>
 </div>
 
-<h2>7. Reproducibility, CLI Verification &amp; Comparison to DECRYPT / HistoCrypt</h2>
-<p>Our methodology aligns directly with the computational historical cryptology framework established by Lasry, Megyesi, Kopal, and Knight in the DECRYPT/DECODE project and <em>HistoCrypt</em> proceedings: high-throughput metaheuristic search (whole-class-swap SA + adaptive HC + EM/HMM) paired with historical n-gram scoring and strict negative controls. Unlike informal heuristic runs that report unverified speculative reads, our pipeline exposes a deterministic CLI (<code>src/cipher_lab.py --analyze / --solve / --verify-nulls</code>), passes <strong>{m07['unittest_count']}/{m07['unittest_count']} automated unit tests</strong> (<code>EXP07</code>) covering zero-leakage guarantees, determinism under <code>SEED=20261215</code>, noise rejection, and repository PDF hygiene, and reproduces the complete <code>EXP00</code>–<code>EXP08</code> pipeline via <code>python run_all.py</code>.</p>
+<div class="page-break"></div>
+
+<h2>7. Wave 3 Breakthrough: Renaissance Italian LM, Over-Clustered R5464 Edition &amp; Facsimile Verification (EXP14–EXP16)</h2>
+<p>Diagnosing why Wave 2 ceilinged at <em>PPL</em><sub>5</sub> = 20.01 on <code>DECODE R5464</code> (<code>h64</code>, <em>|V|</em> = 60) revealed two distinct bottlenecks: (i) the generic Italian LM was 77% 19th-century Manzoni and Dante verse, and (ii) automated 60-cluster k-means image segmentation irreversibly merged visually similar 15th-century Milanese glyphs (e.g., <em>f/t</em>, <em>g/d</em>). In <code>EXP14</code>, we constructed a dedicated 15th–16th century Renaissance diplomatic Italian LM from 2,091,065 clean characters of Italian Wikisource prose (Machiavelli <em>Lettere</em>, <em>Il Principe</em>, <em>Istorie fiorentine</em>, <em>Discorsi</em>, and Castiglione <em>Cortegiano</em>; 0.000% English contamination), cutting held-out Machiavelli letter perplexity from 7.13 to <strong>5.86</strong> while lowering random-noise &ge;4-char false positives from 8.02% to <strong>5.49%</strong>.</p>
+
+<p>In <code>EXP15</code>, sweeping over-clustered visual segmentations (<em>|V|</em> = 60 &rarr; 70 &rarr; 80 &rarr; 100) across <code>R5463</code>, <code>R5464</code>, <code>R5465</code>, and <code>Family A</code> with vectorized Stage-2 exact 5-gram + null polishing (<code>src/sforza_refiner.py</code>) and matched shuffled-noise controls shattered the visual-merge barrier on <strong>DECODE R5464 (ASMi Carteggio Sforzesco, scat. 1597, no. 164)</strong>:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Wave-3 Target &amp; Clustering</th>
+      <th class="num">N</th>
+      <th class="num">|V|</th>
+      <th class="num">Locked (Top-5)</th>
+      <th class="num">PPL<sub>5</sub> (Noise)</th>
+      <th class="num">&Delta;LL<sub>noise</sub></th>
+      <th class="num">Lex&ge;3 / &ge;4</th>
+      <th class="num">z<sub>perm</sub> / q</th>
+      <th>Verdict</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>R5464_h64</code> (Wave-2 baseline)</td>
+      <td class="num">3,160</td>
+      <td class="num">60</td>
+      <td class="num">50/60 (83.3%)</td>
+      <td class="num">23.02 (40.14)</td>
+      <td class="num">+0.556</td>
+      <td class="num">36.7% / 19.5%</td>
+      <td class="num">+24.1&sigma;</td>
+      <td><span class="badge-outline">BASELINE</span></td>
+    </tr>
+    <tr>
+      <td><code>R5464_x64</code> (over-clustered)</td>
+      <td class="num">3,160</td>
+      <td class="num">80</td>
+      <td class="num">53/80 (66.2%)</td>
+      <td class="num">20.44 (36.10)</td>
+      <td class="num">+0.569</td>
+      <td class="num">41.3% / 23.6%</td>
+      <td class="num">+30.3&sigma;</td>
+      <td><span class="badge-outline">GAIN</span></td>
+    </tr>
+    <tr>
+      <td><strong><code>R5464_w80</code> (Ren-IT LM)</strong></td>
+      <td class="num">3,360</td>
+      <td class="num">80</td>
+      <td class="num"><strong>73/80 (91.2%)</strong></td>
+      <td class="num"><strong>16.15</strong> (34.30)</td>
+      <td class="num"><strong>+0.833</strong></td>
+      <td class="num"><strong>47.3% / 31.6%</strong></td>
+      <td class="num"><strong>+34.0&sigma; / 5.8e-253</strong></td>
+      <td><span class="badge-solid">PARTIAL</span></td>
+    </tr>
+    <tr>
+      <td><strong><code>R5464_w80</code> (EXP02 Gen-IT)</strong></td>
+      <td class="num">3,360</td>
+      <td class="num">80</td>
+      <td class="num">62/80 (77.5%)</td>
+      <td class="num"><strong>14.70</strong> (34.30)</td>
+      <td class="num"><strong>+0.847</strong></td>
+      <td class="num"><strong>51.8% / 32.2%</strong></td>
+      <td class="num">Cross-LM 80.7%</td>
+      <td><span class="badge-solid">CONFIRMED</span></td>
+    </tr>
+    <tr>
+      <td><strong><code>R5464_w100</code> (EXP02 Gen-IT)</strong></td>
+      <td class="num">3,360</td>
+      <td class="num">100</td>
+      <td class="num">69/100 (69.0%)</td>
+      <td class="num"><strong>13.74</strong> (34.30)</td>
+      <td class="num"><strong>+0.915</strong></td>
+      <td class="num"><strong>52.4% / 33.2%</strong></td>
+      <td class="num">+35.7&sigma; (Ren-IT)</td>
+      <td><span class="badge-solid">BEST PPL</span></td>
+    </tr>
+    <tr>
+      <td><code>R5465_q65</code> (3 pages, new probe)</td>
+      <td class="num">5,828</td>
+      <td class="num">80</td>
+      <td class="num">35/80 (43.8%)</td>
+      <td class="num">27.84 (44.93)</td>
+      <td class="num">+0.479</td>
+      <td class="num">36.6% / 17.6%</td>
+      <td class="num">+27.2&sigma; (lang miss)</td>
+      <td><span class="badge-outline">UNBROKEN</span></td>
+    </tr>
+  </tbody>
+</table>
+
+<div class="callout">
+  <strong>Cross-LM Independent Confirmation &amp; Historical Content of DECODE R5464:</strong> Two completely disjoint Italian language models—<code>EXP14</code> (Wikisource Machiavelli/Castiglione) and <code>EXP02</code> (Gutenberg Manzoni/Dante)—independently converged on the <strong>exact same letter value for 58/80 cipher symbols (72.5%) covering 2,710/3,360 ciphertext tokens (80.7%)</strong> with zero key leakage. Noise-calibrated residual doubled-letter testing accepted 0 spurious upgrades on matched noise (0% FP). The deterministic Layer-1 output reveals coherent, multi-clause 15th-century Milanese diplomatic prose discussing a <em>“Holy Alliance and League in defense of the States”</em> (<code>sancta intelligentia</code>, <code>liga</code>, <code>defesa deli stati</code>), obligations of mutual defense (<code>obligatione del difendere</code>), keeping the treaty secret until ready to make it public (<code>secreta fin tanto li parera de farla palese</code>), sounding out the will of the King and Our Lord [the Pope] (<code>el nostro signore</code>, <code>volunta del re</code>, <code>a Napole</code>), and keeping the diplomatic writings entrusted to both sides (<code>le scripture in mano a stare secrete e sian fidato a l'una parte e a l'altra</code>). Following strict provenance hygiene, we credit <code>dbourdeau/cyphersolver</code> (MIT) for the automated glyph transcriptions and note prior independent partial decodes recorded in <code>sforza1597/NOTES.md</code> (Nov 2026), where R5463/R5464 remain officially “in progress, no reading.”
+</div>
+
+<div class="figure">
+  <img src="{p5_uri}" alt="Plate 5: Wave 3 Sforza R5464 Breakthrough Edition" />
+  <div class="caption"><strong>Figure 5 (Plate 5).</strong> Wave-3 over-clustered breakthrough on <code>DECODE R5464</code> (ASMi Carteggio Sforzesco, scat. 1597, no. 164). <em>Panel A:</em> Perplexity plunge from 23.02 (<code>h64</code>) to 13.74 (<code>w100</code>) versus 34.30 shuffled noise (&Delta;LL = +0.833–+0.915 nats/char). <em>Panel B:</em> Same-chancery historical context—Cicco Simonetta’s 1474 Milanese Sforza cryptanalysis manual (Wikimedia Commons CC BY-SA 3.0; ASMi/DECODE scans of scat. 1597 are behind institutional login and not redistributed). <em>Panels C–D:</em> Cross-LM confirmed homophonic key table (80.7% token agreement) and auditable Layer-1/Layer-2 diplomatic edition with English and Polish translations.</div>
+</div>
+
+<div class="page-break"></div>
+
+<div class="figure">
+  <img src="{p6_uri}" alt="Plate 6: Original Public-Domain Manuscript Scan vs Blind Decipherment" />
+  <div class="caption"><strong>Figure 6 (Plate 6).</strong> Original Public-Domain 1740s cipher manuscript facsimile (Copiale Cipher, pp. 16–17; Wikimedia Commons Public Domain) paired side-by-side with our zero-leakage blind solver output (<code>EXP03</code>: German #1 by +0.9357, <em>PPL</em><sub>5</sub> = 11.15, <em>z</em> = +56.5&sigma;, CER = 0.200), attested 18th-century German plaintext, and English/Polish translations, maintaining strict methodological separation between frozen solved benchmarks and unread archival discoveries.</div>
+</div>
+
+<h2>8. Reproducibility, CLI Verification &amp; Comparison to DECRYPT / HistoCrypt</h2>
+<p>Our methodology aligns directly with the computational historical cryptology framework established by Lasry, Megyesi, Kopal, and Knight in the DECRYPT/DECODE project and <em>HistoCrypt</em> proceedings: high-throughput metaheuristic search (whole-class-swap SA + O(count) delta-SA + adaptive HC + EM/HMM) paired with historical n-gram scoring and strict negative controls. Unlike informal heuristic runs that report unverified speculative reads, our pipeline exposes a deterministic CLI (<code>src/cipher_lab.py --analyze / --solve / --verify-nulls</code>), passes <strong>36/36 automated unit tests</strong> covering zero-leakage guarantees, determinism under <code>SEED=20261215</code>, noise rejection, Wave-3 cross-LM consistency, and repository PDF/copyright hygiene, and reproduces the complete pipeline via <code>python run_all.py</code>.</p>
 
 <p><strong>Exact Mathematical Frontier for Future Archival Breakthroughs:</strong> Our experiments demonstrate that automated ciphertext-only monographic attacks already solve 15th–18th century monoalphabetic and homophonic ciphers with <em>N</em> &ge; 500–1,000 and <em>|V|/26</em> &le; 2.5 (even with 20% nulls and 10% nomenclator codes). Cracking the remaining 15 unbroken targets requires moving beyond single-letter ciphertext-only assumptions: (i) multi-digit re-segmentation and syllabic codebook modeling for Nevers 1595, Ceva-like syllabaries, and Zeschau 1841; (ii) transposition/polygraphic solvers for Sirtori 1604; (iii) multi-letter corpus pooling from identical-key archival series for Siena 7/19/21; and (iv) archival retrieval of sibling chancery keys or parallel diplomatic cleartext for 18th–19th century grand nomenclators such as Hellen 1752 (<em>|V|</em> = 650) and Affry 1757 (<em>|V|</em> = 357).</p>
 

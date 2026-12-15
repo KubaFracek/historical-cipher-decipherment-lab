@@ -46,8 +46,27 @@ on Public Domain prose (raw corpus files are excluded from git via `.gitignore`)
   Gutenberg).
 - Polish: Jan Chryzostom Pasek (Pamiętniki, 17th c.) and Henryk Sienkiewicz
   (Ogniem i mieczem, Potop) via Wolne Lektury (Public Domain, https://wolnelektury.pl/).
+- Renaissance Italian (EXP14): Authentic 15th-16th century diplomatic & historical
+  prose from Italian Wikisource (it.wikisource.org; Public Domain texts, Wikisource
+  transcription CC-BY-SA 4.0): Niccolò Machiavelli (Lettere, Il Principe, Istorie
+  fiorentine, Discorsi sopra la prima Deca di Tito Livio) and Baldassare Castiglione
+  (Il libro del Cortegiano).
 
-3. COPYRIGHT & ARCHIVAL HYGIENE
+3. OPEN-ACCESS HISTORICAL MANUSCRIPT FACSIMILES USED IN PLATES 5 & 6
+--------------------------------------------------------------------
+- Cicco Simonetta, "Regule ad extrahendum litteras zifratas sine exemplo" (Pavia,
+  4 July 1474, Milanese Sforza Chancery): Wikimedia Commons
+  `File:Simonetta decrypting rules.JPG` (CC BY-SA 3.0).
+- Copiale Cipher Manuscript (ca. 1740s, pp. 16-17): Wikimedia Commons
+  `File:Copiale-cipher09s.png` (Public Domain).
+- Provenance note on DECODE R5463/R5464/R5465 (`ASMi Carteggio Sforzesco scat. 1597
+  nos. 163-165`): automated glyph cluster transcriptions originate from
+  `dbourdeau/cyphersolver` (MIT License); prior independent partial ciphertext-only
+  decodes by contributor `prabal-rje` are noted in `sforza1597/NOTES.md` (Nov 2026),
+  where R5463/R5464 remain officially "in progress, no reading." Institutional DECODE
+  scans of ASMi scat. 1597 require login and are not redistributed here.
+
+4. COPYRIGHT & ARCHIVAL HYGIENE
 -------------------------------
 No copyrighted PDFs, paywalled scans, or third-party proprietary materials are
 distributed in this repository. Working scratch files reside solely in `scratch/`

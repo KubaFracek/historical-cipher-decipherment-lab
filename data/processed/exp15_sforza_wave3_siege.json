@@ -1,0 +1,2335 @@
+{
+  "experiment": "EXP15_sforza_wave3_overclustered_siege",
+  "seed": 20261215,
+  "sweep_results": [
+    {
+      "label": "R5463_q63_V50",
+      "N": 1372,
+      "V": 50,
+      "elapsed_s": 64.7,
+      "stage1_ppl5": 18.223,
+      "stage1_lex4": 0.2471,
+      "locked_top5": 40,
+      "locked_frac": 0.8,
+      "ll5_per_char": -2.9024,
+      "perplexity_5gram": 18.218,
+      "lexicon": {
+        "segmented_preview": "mo et e i ch an a e a to ai os et ri ii r mi do sei tal ita no ai mo api to al di n ta re al mi ci ci ai la o t sin i al co et i a nera r lei a p al i et i ci t an re tuoi al poi ha le o a ti anche me h do a ai tal a a ti si modi o mal perche coda os co chi in le arsa l ti sin mila lin s c n te per u o st in al ho mal ",
+        "lexicon_coverage_ge2": 0.8337,
+        "lexicon_coverage_ge3": 0.4353,
+        "lexicon_coverage_ge4": 0.2471,
+        "lexicon_coverage_ge5": 0.1184,
+        "matched_long_words_sample": [
+          "anche",
+          "perche",
+          "desideroso",
+          "sesti",
+          "stilo",
+          "diana",
+          "spero",
+          "scritta",
+          "certo",
+          "perche",
+          "altre",
+          "strani",
+          "darli",
+          "misto",
+          "certi",
+          "dicto",
+          "salso",
+          "errore",
+          "crediti",
+          "lessi"
+        ],
+        "diplomatic_crib_hits": [],
+        "diplomatic_crib_count": 0
+      },
+      "null_symbols": [
+        "s15",
+        "s17",
+        "s36",
+        "s44",
+        "s47"
+      ],
+      "z_perm": 21.884,
+      "p_norm": 1.863e-106,
+      "locked_top5_sample": [
+        [
+          "s00",
+          "a",
+          5,
+          86
+        ],
+        [
+          "s01",
+          "r",
+          5,
+          72
+        ],
+        [
+          "s02",
+          "i",
+          5,
+          70
+        ],
+        [
+          "s03",
+          "l",
+          5,
+          69
+        ],
+        [
+          "s04",
+          "t",
+          5,
+          47
+        ],
+        [
+          "s05",
+          "e",
+          4,
+          46
+        ],
+        [
+          "s06",
+          "c",
+          5,
+          43
+        ],
+        [
+          "s07",
+          "o",
+          5,
+          43
+        ],
+        [
+          "s08",
+          "e",
+          5,
+          42
+        ],
+        [
+          "s09",
+          "s",
+          5,
+          42
+        ],
+        [
+          "s10",
+          "n",
+          5,
+          37
+        ],
+        [
+          "s11",
+          "e",
+          5,
+          36
+        ],
+        [
+          "s12",
+          "o",
+          5,
+          35
+        ],
+        [
+          "s13",
+          "i",
+          5,
+          34
+        ],
+        [
+          "s14",
+          "e",
+          5,
+          34
+        ],
+        [
+          "s16",
+          "n",
+          5,
+          31
+        ],
+        [
+          "s17",
+          "i",
+          5,
+          29
+        ],
+        [
+          "s18",
+          "i",
+          5,
+          29
+        ],
+        [
+          "s19",
+          "h",
+          4,
+          28
+        ],
+        [
+          "s20",
+          "t",
+          5,
+          27
+        ]
+      ],
+      "noise_control": {
+        "ll5_per_char": -3.41401,
+        "perplexity_5gram": 30.387,
+        "lex4": 0.1007,
+        "lex3": 0.2461,
+        "locked_top5": 1
+      },
+      "delta_ll5_vs_noise": 0.5116,
+      "delta_lex4_vs_noise": 0.1464,
+      "q_fdr": 3.1937142857142857e-106
+    },
+    {
+      "label": "R5463_h63_V50",
+      "N": 988,
+      "V": 50,
+      "elapsed_s": 30.7,
+      "stage1_ppl5": 23.575,
+      "stage1_lex4": 0.1761,
+      "locked_top5": 6,
+      "locked_frac": 0.12,
+      "ll5_per_char": -3.15511,
+      "perplexity_5gram": 23.456,
+      "lexicon": {
+        "segmented_preview": "ne io e i pro da sant en a osso i p ito i t ri ciel di le te p a e le se a me iii i or limare ii ai ita o i pii i r n ii r ri dissi si o iii i dai a o del t ta e se c re andra pio a tosa ti eri ce o ma si re e ad o lin a a to amico il iti o ti e et li le sa ri e la i an a rimini s rr o ti o to i e i s po poi r re si or",
+        "lexicon_coverage_ge2": 0.7713,
+        "lexicon_coverage_ge3": 0.3279,
+        "lexicon_coverage_ge4": 0.1852,
+        "lexicon_coverage_ge5": 0.0678,
+        "matched_long_words_sample": [
+          "limare",
+          "dissi",
+          "andra",
+          "amico",
+          "rimini",
+          "senti",
+          "lioni",
+          "marte",
+          "sendo",
+          "prior",
+          "danni",
+          "impia",
+          "prati"
+        ],
+        "diplomatic_crib_hits": [],
+        "diplomatic_crib_count": 0
+      },
+      "null_symbols": [],
+      "z_perm": 12.759,
+      "p_norm": 1.396e-37,
+      "locked_top5_sample": [
+        [
+          "s12",
+          "l",
+          4,
+          24
+        ],
+        [
+          "s16",
+          "i",
+          4,
+          23
+        ],
+        [
+          "s19",
+          "s",
+          4,
+          19
+        ],
+        [
+          "s22",
+          "r",
+          4,
+          18
+        ],
+        [
+          "s33",
+          "e",
+          4,
+          14
+        ],
+        [
+          "s36",
+          "t",
+          5,
+          13
+        ]
+      ],
+      "noise_control": {
+        "ll5_per_char": -3.2225,
+        "perplexity_5gram": 25.091,
+        "lex4": 0.1383,
+        "lex3": 0.2841,
+        "locked_top5": 3
+      },
+      "delta_ll5_vs_noise": 0.0674,
+      "delta_lex4_vs_noise": 0.0469,
+      "q_fdr": 1.396e-37
+    },
+    {
+      "label": "R5464_h64_V60",
+      "N": 3160,
+      "V": 60,
+      "elapsed_s": 86.6,
+      "stage1_ppl5": 23.109,
+      "stage1_lex4": 0.1962,
+      "locked_top5": 50,
+      "locked_frac": 0.8333,
+      "ll5_per_char": -3.13652,
+      "perplexity_5gram": 23.024,
+      "lexicon": {
+        "segmented_preview": "si o an iii i en iii io i si or se no ai e a ti i ero e ci ce do e e sic n iii i ci con n i s so io ne de od dione ita ti cio ci r mi i dio i noi e i e s c ri e e lei c n i co s la e o i ita te o io e i e ci co o a nec ti c ne n li ri o in e g tai i in ii e nei e i io sa ri tra n ci ci e o tai o o ii e no o come e ci i",
+        "lexicon_coverage_ge2": 0.7919,
+        "lexicon_coverage_ge3": 0.3672,
+        "lexicon_coverage_ge4": 0.1953,
+        "lexicon_coverage_ge5": 0.1005,
+        "matched_long_words_sample": [
+          "dione",
+          "torra",
+          "molti",
+          "nelli",
+          "dicti",
+          "amici",
+          "torni",
+          "disposi",
+          "ragione",
+          "andai",
+          "sarti",
+          "parti",
+          "sperare",
+          "odiato",
+          "opera",
+          "lioni",
+          "certa",
+          "desiderio",
+          "ameni",
+          "erono"
+        ],
+        "diplomatic_crib_hits": [],
+        "diplomatic_crib_count": 0
+      },
+      "null_symbols": [
+        "s43"
+      ],
+      "z_perm": 24.095,
+      "p_norm": 1.406e-128,
+      "locked_top5_sample": [
+        [
+          "s00",
+          "o",
+          5,
+          133
+        ],
+        [
+          "s01",
+          "e",
+          5,
+          133
+        ],
+        [
+          "s02",
+          "i",
+          5,
+          123
+        ],
+        [
+          "s03",
+          "t",
+          5,
+          98
+        ],
+        [
+          "s04",
+          "e",
+          5,
+          93
+        ],
+        [
+          "s05",
+          "r",
+          5,
+          90
+        ],
+        [
+          "s06",
+          "i",
+          5,
+          83
+        ],
+        [
+          "s07",
+          "a",
+          5,
+          81
+        ],
+        [
+          "s08",
+          "i",
+          5,
+          78
+        ],
+        [
+          "s09",
+          "a",
+          5,
+          74
+        ],
+        [
+          "s10",
+          "e",
+          5,
+          73
+        ],
+        [
+          "s11",
+          "s",
+          5,
+          73
+        ],
+        [
+          "s12",
+          "o",
+          5,
+          68
+        ],
+        [
+          "s13",
+          "c",
+          5,
+          68
+        ],
+        [
+          "s14",
+          "i",
+          5,
+          65
+        ],
+        [
+          "s15",
+          "r",
+          5,
+          65
+        ],
+        [
+          "s16",
+          "s",
+          5,
+          60
+        ],
+        [
+          "s17",
+          "m",
+          5,
+          60
+        ],
+        [
+          "s18",
+          "a",
+          5,
+          60
+        ],
+        [
+          "s20",
+          "o",
+          5,
+          58
+        ]
+      ],
+      "noise_control": {
+        "ll5_per_char": -3.69227,
+        "perplexity_5gram": 40.136,
+        "lex4": 0.0772,
+        "lex3": 0.2176,
+        "locked_top5": 6
+      },
+      "delta_ll5_vs_noise": 0.5558,
+      "delta_lex4_vs_noise": 0.1181,
+      "q_fdr": 2.812e-128
+    },
+    {
+      "label": "R5464_x64_V80",
+      "N": 3160,
+      "V": 80,
+      "elapsed_s": 79.4,
+      "stage1_ppl5": 21.416,
+      "stage1_lex4": 0.2298,
+      "locked_top5": 53,
+      "locked_frac": 0.6625,
+      "ll5_per_char": -3.01771,
+      "perplexity_5gram": 20.444,
+      "lexicon": {
+        "segmented_preview": "n io in ii si en si i si o e non o ai et ti ero e li c ero e e si cui ii ci le p i s n i io ne dei eri in u ira ti cio li r mi di i m poi e i e s c ri u e rei c n i costa e ii ita rei di e i e i co o sel tien li viene g ra si in i io nui e ii siei t el n li i u o tai e ii io no o come o li to a ai ti ii ita r la ii e r",
+        "lexicon_coverage_ge2": 0.8132,
+        "lexicon_coverage_ge3": 0.4127,
+        "lexicon_coverage_ge4": 0.2359,
+        "lexicon_coverage_ge5": 0.1336,
+        "matched_long_words_sample": [
+          "costa",
+          "viene",
+          "tornare",
+          "pieri",
+          "torni",
+          "molti",
+          "dicto",
+          "amici",
+          "disposi",
+          "molte",
+          "ragione",
+          "tenti",
+          "presenti",
+          "parti",
+          "dispor",
+          "farei",
+          "tenti",
+          "facto",
+          "certa",
+          "desiderio"
+        ],
+        "diplomatic_crib_hits": [],
+        "diplomatic_crib_count": 0
+      },
+      "null_symbols": [
+        "s08",
+        "s40",
+        "s45",
+        "s51",
+        "s52",
+        "s62",
+        "s69"
+      ],
+      "z_perm": 30.301,
+      "p_norm": 5.51e-202,
+      "locked_top5_sample": [
+        [
+          "s00",
+          "o",
+          5,
+          194
+        ],
+        [
+          "s01",
+          "s",
+          5,
+          134
+        ],
+        [
+          "s02",
+          "i",
+          5,
+          119
+        ],
+        [
+          "s03",
+          "e",
+          5,
+          119
+        ],
+        [
+          "s04",
+          "l",
+          5,
+          117
+        ],
+        [
+          "s05",
+          "i",
+          4,
+          115
+        ],
+        [
+          "s06",
+          "a",
+          5,
+          110
+        ],
+        [
+          "s07",
+          "t",
+          5,
+          102
+        ],
+        [
+          "s08",
+          "i",
+          5,
+          101
+        ],
+        [
+          "s09",
+          "r",
+          5,
+          91
+        ],
+        [
+          "s10",
+          "e",
+          5,
+          88
+        ],
+        [
+          "s11",
+          "r",
+          5,
+          88
+        ],
+        [
+          "s12",
+          "e",
+          5,
+          85
+        ],
+        [
+          "s13",
+          "i",
+          5,
+          77
+        ],
+        [
+          "s14",
+          "a",
+          5,
+          71
+        ],
+        [
+          "s15",
+          "a",
+          5,
+          71
+        ],
+        [
+          "s16",
+          "c",
+          5,
+          68
+        ],
+        [
+          "s17",
+          "m",
+          5,
+          68
+        ],
+        [
+          "s18",
+          "l",
+          5,
+          65
+        ],
+        [
+          "s19",
+          "n",
+          5,
+          61
+        ]
+      ],
+      "noise_control": {
+        "ll5_per_char": -3.58643,
+        "perplexity_5gram": 36.105,
+        "lex4": 0.115,
+        "lex3": 0.2448,
+        "locked_top5": 2
+      },
+      "delta_ll5_vs_noise": 0.5687,
+      "delta_lex4_vs_noise": 0.1209,
+      "q_fdr": 1.6529999999999998e-201
+    },
+    {
+      "label": "R5464_g64_V80",
+      "N": 3198,
+      "V": 80,
+      "elapsed_s": 92.4,
+      "stage1_ppl5": 28.112,
+      "stage1_lex4": 0.152,
+      "locked_top5": 10,
+      "locked_frac": 0.125,
+      "ll5_per_char": -3.26894,
+      "perplexity_5gram": 26.284,
+      "lexicon": {
+        "segmented_preview": "n i in ti si iii si r o ii in r con si lo e i e i eri e o nec a ta e o e osa ti i e ii t r si ii in si io e e me in e sei en i et iti os in der mi nei iii i e i t ri io io et m le to n al iii iti o a a lo io siti o me io ci iii e e si e ci e ne e rei risa il se se s ri an i dite s l ci e i e o ti iii e o en lo ito do c",
+        "lexicon_coverage_ge2": 0.766,
+        "lexicon_coverage_ge3": 0.2961,
+        "lexicon_coverage_ge4": 0.1393,
+        "lexicon_coverage_ge5": 0.0424,
+        "matched_long_words_sample": [
+          "retto",
+          "salir",
+          "aprir",
+          "amari",
+          "parati",
+          "metto",
+          "tinta",
+          "moliri",
+          "accia",
+          "certa",
+          "tamen",
+          "maria",
+          "sento",
+          "mento",
+          "dolor",
+          "tinte",
+          "silio",
+          "torna",
+          "darle",
+          "porte"
+        ],
+        "diplomatic_crib_hits": [],
+        "diplomatic_crib_count": 0
+      },
+      "null_symbols": [
+        "s56",
+        "s62",
+        "s73",
+        "s78"
+      ],
+      "z_perm": 20.443,
+      "p_norm": 3.451e-93,
+      "locked_top5_sample": [
+        [
+          "s01",
+          "r",
+          4,
+          106
+        ],
+        [
+          "s03",
+          "i",
+          4,
+          95
+        ],
+        [
+          "s06",
+          "t",
+          4,
+          78
+        ],
+        [
+          "s07",
+          "i",
+          4,
+          78
+        ],
+        [
+          "s28",
+          "n",
+          4,
+          45
+        ],
+        [
+          "s31",
+          "i",
+          4,
+          43
+        ],
+        [
+          "s33",
+          "i",
+          5,
+          41
+        ],
+        [
+          "s39",
+          "i",
+          4,
+          36
+        ],
+        [
+          "s64",
+          "e",
+          4,
+          16
+        ],
+        [
+          "s67",
+          "e",
+          4,
+          15
+        ]
+      ],
+      "q_fdr": 3.764727272727273e-93
+    },
+    {
+      "label": "R5464_e64_V80",
+      "N": 3160,
+      "V": 80,
+      "elapsed_s": 85.2,
+      "stage1_ppl5": 26.703,
+      "stage1_lex4": 0.1383,
+      "locked_top5": 10,
+      "locked_frac": 0.125,
+      "ll5_per_char": -3.26736,
+      "perplexity_5gram": 26.242,
+      "lexicon": {
+        "segmented_preview": "v l r in ri an venire il e noi o os in a c viro li in ce lo c s n c me sol lor r o nasi i ri i in ii ci ti i in iii a in aro si all en n i lievi i sa me e e rima co o i non os v v no ra ti ce ai c a ci lo i ri ii a en a v vi al r oime ti io ai r o li ai il molto io n a e ai e i e r d ri o i sia i a e i r o i e ma e o n",
+        "lexicon_coverage_ge2": 0.782,
+        "lexicon_coverage_ge3": 0.2959,
+        "lexicon_coverage_ge4": 0.1486,
+        "lexicon_coverage_ge5": 0.0439,
+        "matched_long_words_sample": [
+          "venire",
+          "lievi",
+          "molto",
+          "omini",
+          "lelio",
+          "terra",
+          "metto",
+          "erono",
+          "cinta",
+          "sciti",
+          "simil",
+          "nella",
+          "cenni",
+          "cacco",
+          "adora",
+          "dotato",
+          "detti",
+          "reame",
+          "tolsela",
+          "morta"
+        ],
+        "diplomatic_crib_hits": [],
+        "diplomatic_crib_count": 0
+      },
+      "null_symbols": [
+        "s23",
+        "s74"
+      ],
+      "z_perm": 21.053,
+      "p_norm": 1.071e-98,
+      "locked_top5_sample": [
+        [
+          "s09",
+          "i",
+          4,
+          65
+        ],
+        [
+          "s13",
+          "a",
+          4,
+          57
+        ],
+        [
+          "s15",
+          "r",
+          4,
+          56
+        ],
+        [
+          "s24",
+          "i",
+          5,
+          49
+        ],
+        [
+          "s29",
+          "i",
+          5,
+          42
+        ],
+        [
+          "s37",
+          "a",
+          4,
+          36
+        ],
+        [
+          "s40",
+          "i",
+          4,
+          35
+        ],
+        [
+          "s41",
+          "i",
+          4,
+          35
+        ],
+        [
+          "s63",
+          "i",
+          4,
+          24
+        ],
+        [
+          "s66",
+          "i",
+          4,
+          23
+        ]
+      ],
+      "q_fdr": 1.4280000000000001e-98
+    },
+    {
+      "label": "R5464_w70_V70",
+      "N": 3360,
+      "V": 70,
+      "elapsed_s": 74.3,
+      "stage1_ppl5": 16.434,
+      "stage1_lex4": 0.2871,
+      "locked_top5": 64,
+      "locked_frac": 0.9143,
+      "ll5_per_char": -2.80046,
+      "perplexity_5gram": 16.452,
+      "lexicon": {
+        "segmented_preview": "m ti cio io noi mi pio presto r o i sa tonde i e lo i ma d n i feri de ito piero felice e lor e ne sic ci liti r c al e s mi si io ne de per i in naso a pratica io l t ma e da in o e doi e se s c ri e re al con a cosa te iii ti reo ne per i co o ode o e le a e reo ne e il ii io ai e se grati si maso di en tia dai si in",
+        "lexicon_coverage_ge2": 0.8437,
+        "lexicon_coverage_ge3": 0.4597,
+        "lexicon_coverage_ge4": 0.2885,
+        "lexicon_coverage_ge5": 0.1756,
+        "matched_long_words_sample": [
+          "presto",
+          "tonde",
+          "piero",
+          "felice",
+          "pratica",
+          "grati",
+          "ferito",
+          "facto",
+          "cento",
+          "molte",
+          "sempre",
+          "desidera",
+          "finita",
+          "corso",
+          "disposi",
+          "altro",
+          "ragion",
+          "disporsi",
+          "desiderio",
+          "presi"
+        ],
+        "diplomatic_crib_hits": [],
+        "diplomatic_crib_count": 0
+      },
+      "null_symbols": [
+        "s10",
+        "s47",
+        "s64",
+        "s65"
+      ],
+      "z_perm": 33.421,
+      "p_norm": 3.354e-245,
+      "locked_top5_sample": [
+        [
+          "s00",
+          "t",
+          5,
+          140
+        ],
+        [
+          "s01",
+          "e",
+          5,
+          125
+        ],
+        [
+          "s02",
+          "i",
+          5,
+          118
+        ],
+        [
+          "s03",
+          "i",
+          5,
+          116
+        ],
+        [
+          "s04",
+          "e",
+          5,
+          103
+        ],
+        [
+          "s05",
+          "o",
+          5,
+          86
+        ],
+        [
+          "s06",
+          "s",
+          5,
+          84
+        ],
+        [
+          "s07",
+          "i",
+          5,
+          82
+        ],
+        [
+          "s08",
+          "o",
+          5,
+          79
+        ],
+        [
+          "s09",
+          "p",
+          5,
+          77
+        ],
+        [
+          "s10",
+          "i",
+          5,
+          77
+        ],
+        [
+          "s11",
+          "a",
+          5,
+          75
+        ],
+        [
+          "s12",
+          "l",
+          5,
+          70
+        ],
+        [
+          "s13",
+          "e",
+          5,
+          70
+        ],
+        [
+          "s14",
+          "r",
+          5,
+          67
+        ],
+        [
+          "s15",
+          "e",
+          5,
+          64
+        ],
+        [
+          "s16",
+          "r",
+          5,
+          62
+        ],
+        [
+          "s17",
+          "a",
+          5,
+          61
+        ],
+        [
+          "s18",
+          "c",
+          5,
+          60
+        ],
+        [
+          "s19",
+          "d",
+          5,
+          59
+        ]
+      ],
+      "q_fdr": 1.3416e-244
+    },
+    {
+      "label": "R5464_w80_V80",
+      "N": 3360,
+      "V": 80,
+      "elapsed_s": 81.1,
+      "stage1_ppl5": 16.948,
+      "stage1_lex4": 0.2902,
+      "locked_top5": 73,
+      "locked_frac": 0.9125,
+      "ll5_per_char": -2.78192,
+      "perplexity_5gram": 16.15,
+      "lexicon": {
+        "segmented_preview": "m ti cio io noi mo pio presto r o i sa tonde e e lo e ma d ti feri de o to piero felice n lor e se sic ci liti r c al e s mi so io ne de spe re in sa so a pratica io l t ma e da in o e doi e se s c ri e re al con a cosa te iii ti reo ne per i con ode nel e aere n ne e e li i in ai e se grati si maso di en tia dai si in",
+        "lexicon_coverage_ge2": 0.8438,
+        "lexicon_coverage_ge3": 0.4727,
+        "lexicon_coverage_ge4": 0.3161,
+        "lexicon_coverage_ge5": 0.1939,
+        "matched_long_words_sample": [
+          "presto",
+          "tonde",
+          "piero",
+          "felice",
+          "pratica",
+          "grati",
+          "ferito",
+          "facto",
+          "cesta",
+          "felice",
+          "molte",
+          "sempre",
+          "desidera",
+          "finita",
+          "corso",
+          "disposi",
+          "altro",
+          "ragion",
+          "disporsi",
+          "desiderio"
+        ],
+        "diplomatic_crib_hits": [],
+        "diplomatic_crib_count": 0
+      },
+      "null_symbols": [
+        "s07",
+        "s50",
+        "s68"
+      ],
+      "z_perm": 34.004,
+      "p_norm": 9.721e-254,
+      "locked_top5_sample": [
+        [
+          "s00",
+          "t",
+          5,
+          140
+        ],
+        [
+          "s01",
+          "i",
+          5,
+          118
+        ],
+        [
+          "s02",
+          "e",
+          5,
+          103
+        ],
+        [
+          "s03",
+          "o",
+          5,
+          86
+        ],
+        [
+          "s04",
+          "s",
+          5,
+          84
+        ],
+        [
+          "s05",
+          "i",
+          5,
+          82
+        ],
+        [
+          "s06",
+          "o",
+          5,
+          79
+        ],
+        [
+          "s07",
+          "i",
+          5,
+          77
+        ],
+        [
+          "s08",
+          "a",
+          5,
+          75
+        ],
+        [
+          "s09",
+          "e",
+          5,
+          74
+        ],
+        [
+          "s10",
+          "l",
+          5,
+          70
+        ],
+        [
+          "s11",
+          "e",
+          5,
+          70
+        ],
+        [
+          "s12",
+          "r",
+          5,
+          67
+        ],
+        [
+          "s13",
+          "e",
+          5,
+          64
+        ],
+        [
+          "s14",
+          "i",
+          5,
+          63
+        ],
+        [
+          "s15",
+          "r",
+          5,
+          62
+        ],
+        [
+          "s16",
+          "a",
+          5,
+          61
+        ],
+        [
+          "s17",
+          "c",
+          5,
+          60
+        ],
+        [
+          "s18",
+          "o",
+          4,
+          58
+        ],
+        [
+          "s19",
+          "s",
+          5,
+          58
+        ]
+      ],
+      "q_fdr": 5.8326e-253
+    },
+    {
+      "label": "R5464_w100_V100",
+      "N": 3360,
+      "V": 100,
+      "elapsed_s": 78.6,
+      "stage1_ppl5": 16.338,
+      "stage1_lex4": 0.2939,
+      "locked_top5": 76,
+      "locked_frac": 0.76,
+      "ll5_per_char": -2.75299,
+      "perplexity_5gram": 15.689,
+      "lexicon": {
+        "segmented_preview": "m ti vi o io nomi pii presto ri i sa tonde e lo ma d ci c ero de ito piero col i ce e lor e se sic ci liti r c al e s mi si io ne de n per in nasi a pratica io l t ma e da in o ed o o e se s c ri e re al c in a cosa te io iti reo ne per i co ode e le e e re ne e liii a o e se grati si ma si di en tia da o si in ito en ",
+        "lexicon_coverage_ge2": 0.8528,
+        "lexicon_coverage_ge3": 0.4897,
+        "lexicon_coverage_ge4": 0.3024,
+        "lexicon_coverage_ge5": 0.1808,
+        "matched_long_words_sample": [
+          "presto",
+          "tonde",
+          "piero",
+          "pratica",
+          "grati",
+          "ferito",
+          "facto",
+          "cento",
+          "molte",
+          "sempre",
+          "desidera",
+          "amici",
+          "seria",
+          "finita",
+          "disposi",
+          "altro",
+          "ragion",
+          "vedesi",
+          "desiderio",
+          "tenta"
+        ],
+        "diplomatic_crib_hits": [],
+        "diplomatic_crib_count": 0
+      },
+      "null_symbols": [
+        "s04",
+        "s24",
+        "s52",
+        "s62",
+        "s67",
+        "s69",
+        "s73",
+        "s75",
+        "s82",
+        "s96",
+        "s99"
+      ],
+      "z_perm": 35.69,
+      "p_norm": 2.821e-279,
+      "locked_top5_sample": [
+        [
+          "s00",
+          "t",
+          5,
+          140
+        ],
+        [
+          "s01",
+          "o",
+          5,
+          86
+        ],
+        [
+          "s02",
+          "i",
+          5,
+          82
+        ],
+        [
+          "s03",
+          "o",
+          5,
+          79
+        ],
+        [
+          "s04",
+          "i",
+          5,
+          77
+        ],
+        [
+          "s05",
+          "e",
+          5,
+          74
+        ],
+        [
+          "s06",
+          "l",
+          5,
+          70
+        ],
+        [
+          "s07",
+          "e",
+          5,
+          68
+        ],
+        [
+          "s08",
+          "e",
+          5,
+          64
+        ],
+        [
+          "s09",
+          "i",
+          5,
+          63
+        ],
+        [
+          "s10",
+          "a",
+          5,
+          61
+        ],
+        [
+          "s11",
+          "v",
+          4,
+          60
+        ],
+        [
+          "s12",
+          "e",
+          4,
+          58
+        ],
+        [
+          "s13",
+          "a",
+          5,
+          58
+        ],
+        [
+          "s14",
+          "a",
+          5,
+          58
+        ],
+        [
+          "s15",
+          "i",
+          5,
+          55
+        ],
+        [
+          "s16",
+          "i",
+          5,
+          53
+        ],
+        [
+          "s17",
+          "o",
+          5,
+          53
+        ],
+        [
+          "s18",
+          "r",
+          5,
+          51
+        ],
+        [
+          "s19",
+          "e",
+          5,
+          51
+        ]
+      ],
+      "noise_control": {
+        "ll5_per_char": -3.53521,
+        "perplexity_5gram": 34.302,
+        "lex4": 0.1083,
+        "lex3": 0.2467,
+        "locked_top5": 4
+      },
+      "delta_ll5_vs_noise": 0.7822,
+      "delta_lex4_vs_noise": 0.1941,
+      "q_fdr": 3.3852e-278
+    },
+    {
+      "label": "R5465_q65_V60",
+      "N": 5828,
+      "V": 60,
+      "elapsed_s": 290.0,
+      "stage1_ppl5": 32.557,
+      "stage1_lex4": 0.1397,
+      "locked_top5": 16,
+      "locked_frac": 0.2667,
+      "ll5_per_char": -3.47643,
+      "perplexity_5gram": 32.344,
+      "lexicon": {
+        "segmented_preview": "ci iii iii de il t ri li e o i ci i s se iii il di iii re li i s si iii iii s se e e s s n a ami ii di t il il s si iii i di e i ri o iii iti i ai i e in i io e e i a e in c a il re e iii ii r le e an t nel r t in i s si i t li ed ti iii e in to ne ai ti t ri di i s si iii a ti areo o i in e ii e ii io en ti i al ci do",
+        "lexicon_coverage_ge2": 0.7485,
+        "lexicon_coverage_ge3": 0.2915,
+        "lexicon_coverage_ge4": 0.1386,
+        "lexicon_coverage_ge5": 0.0439,
+        "matched_long_words_sample": [
+          "darle",
+          "elesse",
+          "cassa",
+          "sessanta",
+          "colli",
+          "dante",
+          "tinte",
+          "lioni",
+          "ossia",
+          "siate",
+          "torna",
+          "tenti",
+          "conto",
+          "colta",
+          "carri",
+          "allor",
+          "dimora",
+          "altro",
+          "almen",
+          "lessi"
+        ],
+        "diplomatic_crib_hits": [],
+        "diplomatic_crib_count": 0
+      },
+      "null_symbols": [],
+      "z_perm": 21.53,
+      "p_norm": 4.071e-103,
+      "locked_top5_sample": [
+        [
+          "s02",
+          "e",
+          5,
+          221
+        ],
+        [
+          "s03",
+          "i",
+          5,
+          178
+        ],
+        [
+          "s04",
+          "i",
+          5,
+          153
+        ],
+        [
+          "s05",
+          "a",
+          4,
+          150
+        ],
+        [
+          "s07",
+          "r",
+          4,
+          144
+        ],
+        [
+          "s13",
+          "i",
+          5,
+          124
+        ],
+        [
+          "s14",
+          "i",
+          5,
+          123
+        ],
+        [
+          "s15",
+          "a",
+          4,
+          118
+        ],
+        [
+          "s16",
+          "c",
+          4,
+          117
+        ],
+        [
+          "s18",
+          "o",
+          5,
+          109
+        ],
+        [
+          "s25",
+          "i",
+          5,
+          96
+        ],
+        [
+          "s28",
+          "i",
+          5,
+          91
+        ],
+        [
+          "s31",
+          "n",
+          5,
+          88
+        ],
+        [
+          "s32",
+          "i",
+          5,
+          87
+        ],
+        [
+          "s48",
+          "i",
+          5,
+          56
+        ],
+        [
+          "s58",
+          "i",
+          4,
+          44
+        ]
+      ],
+      "noise_control": {
+        "ll5_per_char": -3.82345,
+        "perplexity_5gram": 45.762,
+        "lex4": 0.0992,
+        "lex3": 0.2248,
+        "locked_top5": 8
+      },
+      "delta_ll5_vs_noise": 0.347,
+      "delta_lex4_vs_noise": 0.0394,
+      "q_fdr": 6.1065e-103
+    },
+    {
+      "label": "R5465_q65_V80",
+      "N": 5828,
+      "V": 80,
+      "elapsed_s": 283.7,
+      "stage1_ppl5": 28.492,
+      "stage1_lex4": 0.1752,
+      "locked_top5": 35,
+      "locked_frac": 0.4375,
+      "ll5_per_char": -3.32657,
+      "perplexity_5gram": 27.843,
+      "lexicon": {
+        "segmented_preview": "ri iii e ii in i st risi io ire elli o i te si ci e i rise elle io iii il li nell co a di i e di ti s n s l li io ii mio ire i e ii et pio iii in a pon ii en i coi sin i e io o i r se io n in e si in ill pii si e m ti iii e in toni o i di tre mo alle i si o torre de p i te e o ii ci di n i e io si molle i s r ill mi de",
+        "lexicon_coverage_ge2": 0.7773,
+        "lexicon_coverage_ge3": 0.3661,
+        "lexicon_coverage_ge4": 0.1758,
+        "lexicon_coverage_ge5": 0.0728,
+        "matched_long_words_sample": [
+          "torre",
+          "molle",
+          "colli",
+          "areste",
+          "posse",
+          "seria",
+          "possi",
+          "nelle",
+          "seria",
+          "oneri",
+          "sarei",
+          "andare",
+          "dapoi",
+          "stata",
+          "posare",
+          "dicte",
+          "antonio",
+          "pareri",
+          "stare",
+          "posta"
+        ],
+        "diplomatic_crib_hits": [],
+        "diplomatic_crib_count": 0
+      },
+      "null_symbols": [
+        "s47",
+        "s75"
+      ],
+      "z_perm": 27.22,
+      "p_norm": 1.88e-163,
+      "locked_top5_sample": [
+        [
+          "s01",
+          "t",
+          4,
+          225
+        ],
+        [
+          "s02",
+          "i",
+          4,
+          221
+        ],
+        [
+          "s05",
+          "n",
+          4,
+          144
+        ],
+        [
+          "s06",
+          "i",
+          4,
+          140
+        ],
+        [
+          "s07",
+          "c",
+          4,
+          136
+        ],
+        [
+          "s10",
+          "a",
+          4,
+          127
+        ],
+        [
+          "s11",
+          "i",
+          4,
+          123
+        ],
+        [
+          "s12",
+          "e",
+          4,
+          118
+        ],
+        [
+          "s14",
+          "i",
+          5,
+          113
+        ],
+        [
+          "s15",
+          "e",
+          5,
+          109
+        ],
+        [
+          "s16",
+          "i",
+          4,
+          103
+        ],
+        [
+          "s18",
+          "a",
+          5,
+          98
+        ],
+        [
+          "s19",
+          "i",
+          4,
+          96
+        ],
+        [
+          "s20",
+          "n",
+          5,
+          92
+        ],
+        [
+          "s21",
+          "r",
+          4,
+          91
+        ],
+        [
+          "s23",
+          "i",
+          5,
+          87
+        ],
+        [
+          "s24",
+          "r",
+          5,
+          82
+        ],
+        [
+          "s27",
+          "e",
+          4,
+          69
+        ],
+        [
+          "s29",
+          "o",
+          4,
+          65
+        ],
+        [
+          "s31",
+          "i",
+          4,
+          64
+        ]
+      ],
+      "noise_control": {
+        "ll5_per_char": -3.80512,
+        "perplexity_5gram": 44.931,
+        "lex4": 0.098,
+        "lex3": 0.2406,
+        "locked_top5": 4
+      },
+      "delta_ll5_vs_noise": 0.4786,
+      "delta_lex4_vs_noise": 0.0778,
+      "q_fdr": 4.5119999999999993e-163
+    },
+    {
+      "label": "FamA_qa_V70_p3500",
+      "N": 3500,
+      "V": 70,
+      "elapsed_s": 165.3,
+      "stage1_ppl5": 28.64,
+      "stage1_lex4": 0.1423,
+      "locked_top5": 37,
+      "locked_frac": 0.5286,
+      "ll5_per_char": -3.30279,
+      "perplexity_5gram": 27.188,
+      "lexicon": {
+        "segmented_preview": "l neri i e i st tia e il i in r don r c ri noi or i e li i e i c a da si lor ii iv in n tal ce i a sto e si in liv n i ad in i a il i st i ire i iti i in ri i e ai od en te ai a sto e a c a ri i se la so a lisia t eran star r od o a vi o no dati i io vo e dan a voi do vino cor ri e e ai e i c in nido sa al eran ri arti",
+        "lexicon_coverage_ge2": 0.7689,
+        "lexicon_coverage_ge3": 0.3032,
+        "lexicon_coverage_ge4": 0.1275,
+        "lexicon_coverage_ge5": 0.0317,
+        "matched_long_words_sample": [
+          "lisia",
+          "sette",
+          "siano",
+          "senti",
+          "lessi",
+          "darsi",
+          "invio",
+          "astor",
+          "venti",
+          "vieto",
+          "soldi",
+          "certe",
+          "andar",
+          "odori",
+          "diria",
+          "stato",
+          "collo",
+          "veste",
+          "stato",
+          "sesta"
+        ],
+        "diplomatic_crib_hits": [],
+        "diplomatic_crib_count": 0
+      },
+      "null_symbols": [
+        "s48"
+      ],
+      "z_perm": 20.829,
+      "p_norm": 1.175e-96,
+      "locked_top5_sample": [
+        [
+          "s01",
+          "o",
+          5,
+          115
+        ],
+        [
+          "s03",
+          "s",
+          4,
+          108
+        ],
+        [
+          "s02",
+          "a",
+          5,
+          106
+        ],
+        [
+          "s19",
+          "o",
+          4,
+          103
+        ],
+        [
+          "s24",
+          "i",
+          4,
+          81
+        ],
+        [
+          "s14",
+          "a",
+          5,
+          77
+        ],
+        [
+          "s23",
+          "i",
+          5,
+          77
+        ],
+        [
+          "s13",
+          "r",
+          5,
+          74
+        ],
+        [
+          "s18",
+          "n",
+          4,
+          71
+        ],
+        [
+          "s28",
+          "n",
+          5,
+          69
+        ],
+        [
+          "s06",
+          "a",
+          4,
+          66
+        ],
+        [
+          "s10",
+          "i",
+          5,
+          62
+        ],
+        [
+          "s25",
+          "i",
+          5,
+          62
+        ],
+        [
+          "s04",
+          "i",
+          5,
+          60
+        ],
+        [
+          "s05",
+          "r",
+          5,
+          60
+        ],
+        [
+          "s27",
+          "e",
+          4,
+          57
+        ],
+        [
+          "s11",
+          "i",
+          5,
+          54
+        ],
+        [
+          "s40",
+          "i",
+          5,
+          53
+        ],
+        [
+          "s22",
+          "i",
+          4,
+          49
+        ],
+        [
+          "s32",
+          "e",
+          5,
+          48
+        ]
+      ],
+      "noise_control": {
+        "ll5_per_char": -3.58199,
+        "perplexity_5gram": 35.945,
+        "lex4": 0.0949,
+        "lex3": 0.2311,
+        "locked_top5": 9
+      },
+      "delta_ll5_vs_noise": 0.2792,
+      "delta_lex4_vs_noise": 0.0326,
+      "q_fdr": 1.4099999999999998e-96
+    }
+  ],
+  "editions": {
+    "DECODE_R5463": {
+      "best_segmentation": "R5463_q63_V50",
+      "file": "sforza1597__q63.txt",
+      "N": 1372,
+      "V": 50,
+      "status": "UNBROKEN",
+      "winner_language": "french",
+      "margin_ll5_vs_runnerup": 0.1377,
+      "language_ranking": {
+        "renaissance_italian": {
+          "ll5": -2.9024,
+          "ppl5": 18.218,
+          "lex4": 0.2471
+        },
+        "latin": {
+          "ll5": -2.87668,
+          "ppl5": 17.755,
+          "lex4": 0.1552
+        },
+        "french": {
+          "ll5": -2.73895,
+          "ppl5": 15.471,
+          "lex4": 0.215
+        },
+        "german": {
+          "ll5": -2.95627,
+          "ppl5": 19.226,
+          "lex4": 0.1924
+        },
+        "spanish": {
+          "ll5": -2.92848,
+          "ppl5": 18.699,
+          "lex4": 0.1618
+        },
+        "polish": {
+          "ll5": -3.28208,
+          "ppl5": 26.631,
+          "lex4": 0.1509
+        }
+      },
+      "final_ll5": -2.9024,
+      "final_ppl5": 18.218,
+      "delta_ll5_vs_noise": 0.5116,
+      "delta_lex4_vs_noise": 0.1464,
+      "z_perm": 21.884,
+      "q_fdr": 3.1937142857142857e-106,
+      "locked_top5": 40,
+      "locked_frac": 0.8,
+      "null_symbols": [
+        "s15",
+        "s17",
+        "s36",
+        "s44",
+        "s47"
+      ],
+      "double_upgrades_raw": [],
+      "double_upgrades_noise_count": 0,
+      "double_upgrades_accepted": [],
+      "final_key_table": {
+        "s00": "a",
+        "s01": "r",
+        "s02": "i",
+        "s03": "l",
+        "s04": "t",
+        "s05": "e",
+        "s06": "c",
+        "s07": "o",
+        "s08": "e",
+        "s09": "s",
+        "s10": "n",
+        "s11": "e",
+        "s12": "o",
+        "s13": "i",
+        "s14": "e",
+        "s15": "NULL",
+        "s16": "n",
+        "s17": "NULL",
+        "s18": "i",
+        "s19": "h",
+        "s20": "t",
+        "s21": "p",
+        "s22": "a",
+        "s23": "e",
+        "s24": "o",
+        "s25": "d",
+        "s26": "s",
+        "s27": "r",
+        "s28": "a",
+        "s29": "m",
+        "s30": "i",
+        "s31": "o",
+        "s32": "c",
+        "s33": "d",
+        "s34": "a",
+        "s35": "o",
+        "s36": "NULL",
+        "s37": "l",
+        "s38": "i",
+        "s39": "i",
+        "s40": "n",
+        "s41": "m",
+        "s42": "n",
+        "s43": "d",
+        "s44": "NULL",
+        "s45": "t",
+        "s46": "i",
+        "s47": "NULL",
+        "s48": "e",
+        "s49": "u",
+        "<GAP>": "[CODE-<GAP>]"
+      },
+      "layer1_raw_letters": "moeteichanaeatoaiosetriiirmidoseitalitanoaimoapitoaldintarealmiciciailaotsinialcoetianerarleiapalieticitanretuoialpoihaleoatianchemehdoaaitalaatisimodiomalperchecodaoscochiinlearsaltisinmilalinscnteperuostinalhomalliitanchelsidinoreedesiderosoimpineadialenoelsestierodesidralreiopinisanperooedirealetceleatiansoalpiperdanrecosaeraltanaedusaluomsalimaiamamaiticoioetstilopantredianaehotalationaimhochenonmeetalrianniosioiestiiisaliloiaalsiiesisanpalrtedeanenepallouoineceoitnrchesperoreceierehrdeliereraltoiaserdaalriopatiestalmaneneriantitotielochealsosiaiioetiniepeooiesanadoinalieralscrittalinsioeinanlemierisimaloacialcalialenocosedinocertodarropoiseinescriiatopeiedietansedeetmaipercheoenescrioalroperaltreoapocopiodiricileserdiestraniialoedarlietpertonemistoeronenuirecordodidemenenecheoeioriiantieoercitalreonscroiereansariinsidrancertitocanndoiocoseoehodictochenonceremialincalialrlesenondueehaloriiatesosalsoosterloamaletercitaltioneretterientialdecomantcelerroredeittaleoorchidicechemierremoacreditisechlessiinieannaletrentalanaochiodoeamesterononmiiiidisaniranetoneaireeoaretediceicochesohannealntoniodapaloiahancerteredoleondcrittopreeoiiiedorsiltioederetioanctocheriealcialtoalacoraniedereasinhonestomodopeointenderepiocoterrmelieieeieioieeenaiinendilituiuillioia",
+      "layer1_raw_segmented": "moete i chana eato a io setr ii irmi dose itali tanoa i mo apito aldint area lmici ci aila otsini al coeti aner arle iapa lieti ci tanre tuoi al poi ha leoati anche me h doaa italaa ti si modi o mal perche coda osco chi in le arsalti sinm il al in scnte peru ostin alho mal li i tanche l si dinore e desideroso impin e a di aleno el sestiero desidra lrei opini san per ooedire al et celeati anso alpi per danre cosa era l tanae dusa l uom sali mai amam aitico io et stilo p antre diana e hota la tion ai m ho che non me e tal rianni o sioi estiii sali lo i a al si i e si sanpa lrte deane ne pall ouoi nec eoit n r che spero receiere hrde liere ralto i aser da alri o pati e stalma ne neri antito tielo che also sia i io et in i e peoo i e san adoina li era l scritta lin si o e in anle mieri si malo a ci al calia leno cose dino certo darro poi se in e scriia to peie di e tanse de et mai perche oene scrio alro per altre o a poco piodi rici le ser di e strani i a lo e darli et pertone misto ero ne nui recordo di de mene ne che o eiori i antieo erci tal reo n scro i e re ansar i in si dran certi toca nndo io cose o e ho dicto che non cere mi al in cali al r le se non due e ha lori iateso salso o ster lo a male terci tal tione retter ienti al deco mant celerro re d eitta le oorchi dice che mi e rremo a crediti se ch lessi in i e anna le trenta lanao chiodo e a mester o non mi iii di sanira netone aire e oarete di ceico che so hanne a lntonio dapa lo i a han certe redole ondc ritto preeo iii e dorsi l ti oedere tioa ncto che ri e al ci altoa la cora niede re asinh onesto modo pe o intendere pioco terrm e liei e e i e io i e eena i in endi li tu i uill io i a",
+      "layer2_annotated_restored": "mo[l]te i ch[i]ana [d]ato a io set[e] ii [a]rmi [c]ose itali[a] tan[t]a i mo a[b]ito aldin[e] a[v]ea [a]mici ci a[l]la o[r]sini al co[s]ti a[v]er a[l]le [p]apa liet[a] ci tan[t]e tuoi al poi ha le[v]ati anche me h do[n]a ital[i]a ti si modi o mal perche coda os[s]o chi in le a[s]salti sin[o] il al in s[e]nte per[o] osti[a] al[l]o mal li i ta[l]che l si [m]inore e desideroso impi[o] e a di al[m]eno el [m]estiero desid[e]ra [a]rei [s]pini san per o[b]edire al et cele[s]ti an[d]o alpi per dan[t]e cosa era l tan[t]e du[c]a l uom sali mai ama[r] a[n]tico io et stilo p a[l]tre diana e ho[r]a la ti[e]n ai m ho che non me e tal [g]ianni o s[u]oi esti[m]i sali lo i a al si i e si san[z]a [a]rte de[g]ne ne [d]all [s]uoi nec e[r]it n r che spero rece[u]ere [a]rde [f]iere [s]alto i a[v]er da al[l]i o pati e stal[l]a ne neri anti[c]o [c]ielo che al[l]o sia i io et in i e pe[r]o i e san ado[r]na li era l scritta lin si o e in a[l]le mi[s]eri si malo a ci al [b]alia [m]eno cose di[c]o certo dar[l]o poi se in e scri[v]a to pe[n]e di e tan[t]e de et mai perche [b]ene scri[v]o al[l]o per altre o a poco pi[e]di ri[s]i le ser di e strani i a lo e darli et per[s]one misto ero ne nui r[i]cordo di de [b]ene ne che o [f]iori i anti[c]o e[s]ci tal reo n s[a]ro i e re an[d]ar i in si [g]ran certi [p]oca [a]ndo io cose o e ho dicto che non c[o]re mi al in ca[p]i al r le se non due e ha lor[o] i[n]teso salso o st[a]r lo a male ter[z]i tal ti[e]ne [m]etter [g]enti al d[i]co man[i] cele[b]ro re d [c]itta le [t]orchi dice che mi e [a]remo a crediti se ch lessi in i e anna le trenta lan[d]o chiodo e a mes[s]er o non mi iii di sani[t]a ne[r]one [d]ire e [d]arete di ce[r]co che so hann[o] a [a]ntonio [p]apa lo i a han certe re[g]ole ond[e] ritto pre[s]o iii e d[a]rsi l ti [v]edere ti[r]a n[a]to che ri e al ci alt[r]a la co[s]a [d]iede re asin[o] onesto modo pe o intendere [g]ioco terr[a] e [m]iei e e i e io i e [p]ena i in [i]ndi li tu i [m]ill io i a",
+      "layer2_exact_word3_cov": 0.2588,
+      "layer2_restored_word3_cov": 0.7851,
+      "layer2_noise_restored_word3_cov": 0.7188,
+      "layer2_n_restored_words": 137
+    },
+    "DECODE_R5464": {
+      "best_segmentation": "R5464_w80_V80",
+      "file": "sforza1597__w80.txt",
+      "N": 3360,
+      "V": 80,
+      "status": "PARTIALLY_DECRYPTED",
+      "winner_language": "renaissance_italian",
+      "margin_ll5_vs_runnerup": 0.1417,
+      "language_ranking": {
+        "renaissance_italian": {
+          "ll5": -2.78192,
+          "ppl5": 16.15,
+          "lex4": 0.3161
+        },
+        "latin": {
+          "ll5": -2.95669,
+          "ppl5": 19.234,
+          "lex4": 0.1961
+        },
+        "french": {
+          "ll5": -2.95651,
+          "ppl5": 19.231,
+          "lex4": 0.1414
+        },
+        "german": {
+          "ll5": -2.9236,
+          "ppl5": 18.608,
+          "lex4": 0.2443
+        },
+        "spanish": {
+          "ll5": -2.94897,
+          "ppl5": 19.086,
+          "lex4": 0.2007
+        },
+        "polish": {
+          "ll5": -3.3247,
+          "ppl5": 27.791,
+          "lex4": 0.1339
+        }
+      },
+      "final_ll5": -2.78192,
+      "final_ppl5": 16.15,
+      "delta_ll5_vs_noise": 0.8332,
+      "delta_lex4_vs_noise": 0.2045,
+      "z_perm": 34.004,
+      "q_fdr": 5.8326e-253,
+      "locked_top5": 73,
+      "locked_frac": 0.9125,
+      "null_symbols": [
+        "s07",
+        "s50",
+        "s68"
+      ],
+      "double_upgrades_raw": [],
+      "double_upgrades_noise_count": 0,
+      "double_upgrades_accepted": [],
+      "final_key_table": {
+        "s00": "t",
+        "s01": "i",
+        "s02": "e",
+        "s03": "o",
+        "s04": "s",
+        "s05": "i",
+        "s06": "o",
+        "s07": "NULL",
+        "s08": "a",
+        "s09": "e",
+        "s10": "l",
+        "s11": "e",
+        "s12": "r",
+        "s13": "e",
+        "s14": "i",
+        "s15": "r",
+        "s16": "a",
+        "s17": "c",
+        "s18": "o",
+        "s19": "s",
+        "s20": "a",
+        "s21": "a",
+        "s22": "c",
+        "s23": "i",
+        "s24": "i",
+        "s25": "o",
+        "s26": "e",
+        "s27": "l",
+        "s28": "a",
+        "s29": "d",
+        "s30": "e",
+        "s31": "p",
+        "s32": "e",
+        "s33": "f",
+        "s34": "m",
+        "s35": "n",
+        "s36": "m",
+        "s37": "r",
+        "s38": "r",
+        "s39": "a",
+        "s40": "n",
+        "s41": "c",
+        "s42": "n",
+        "s43": "o",
+        "s44": "p",
+        "s45": "i",
+        "s46": "d",
+        "s47": "d",
+        "s48": "l",
+        "s49": "t",
+        "s50": "NULL",
+        "s51": "s",
+        "s52": "e",
+        "s53": "l",
+        "s54": "n",
+        "s55": "a",
+        "s56": "d",
+        "s57": "a",
+        "s58": "g",
+        "s59": "e",
+        "s60": "i",
+        "s61": "l",
+        "s62": "n",
+        "s63": "n",
+        "s64": "i",
+        "s65": "t",
+        "s66": "n",
+        "s67": "n",
+        "s68": "NULL",
+        "s69": "o",
+        "s70": "s",
+        "s71": "e",
+        "s72": "i",
+        "s73": "n",
+        "s74": "s",
+        "s75": "r",
+        "s76": "a",
+        "s77": "s",
+        "s78": "n",
+        "s79": "i",
+        "<GAP>": "[CODE-<GAP>]"
+      },
+      "layer1_raw_letters": "mticioionoimopioprestoroisatondeeeloemadtiferideotopierofelicenloresesiccilitircalesmisoionedespereinsasoapraticaioltmaedainoedoiesescrierealconacosateiiitireonepericonodeneleaerenneeeliiinaiesegratisimasodientiadaisiinitoeenloariootamileserelecosedeimienrtanniianinsipocicaneemamaitoilomoandeferitopiiodoaimaoeremacliisionelposersenetoreareinonmaoeriefactocestamatinaesoopierfelicestonatoefrimoltecoseeliireporaadelanonadispiaitionedeioersioseldiceieelalinadiccinaersempredesideratfamiciciatenitolenciiaintelieentiaeseroationedeafinitaeenraliinonlasmroemamaimiostcniadisplaicestiaoessiaocorsocosaimaniaimpgditolanonadispositiioneforsadeliniondelaltrolcenlteecolmeragionelletieiseleacedesicadisporsitioceedesiderioelifosemaieleoonedaidaincancaentestadeoeriredepresientialigaeinteligentiainadefesadelistatiaeeleaparticipeilmdactamialteraoloiolotedasperaresenemlrartenniareeninaiesiaorligitonlapersoinienlegentedeliinondelaltroatenireonedireeseriiiresaiotiesceaacadeseastaomaieseifareinpresaiaalpocenniiasesianoinoniealtrocasolisiareportaeioeorseeioderaeseremdoiieliaspareltaisiaroporiciilsonecasoeacadesoecosillitisoenidelmcnomelolidesodeinestoooneaparalcaeitoloicepaoesesiarfetractoasainfactoestospoesercertiidortaticoiesaltrecooresendolendesideriioeolonciaoosraedailposcoeaciselasaiiedereistinstafarsailnlemaieoitligatocellaodcrenciiialaoodictannianaeneanmaoereciiratinonsolacenteilrecaetiaoeladalaoostraeselaediceseeloniemolimaliotendispostoestoeoneromaegraniiserentiadamaiierlsosecretoadmaerloianliconnedocaianoimaoeserocancatonfactidelecoseemaeofactodapoisfecelegialoroiestanooainteligentiardefesadelistatiedeladdocciaciainporiaesereimpiiconciarncidalorocadesiciserapiorapitrtaeesooicatademagiorprodenciiaielaligafactaloronpronitiscesicileinteligeetialdefesionedistaciinlaltraparciemansciaresecretafinciantoiiipareradefarapalesedaltroesparoleioantoalapartedeleonligationedeloifendereaidiceessanenlaeimosoonelaleitiamserecirooarlpreseetemaedeiiarereiestonsefarianelinelisencedcorinncianfomsiisoeiaoolontadimelciolipareelsiateneaotiledetemparepricalaiilontaloroenndolorocencorisenoalorasepodeliterareilteconsaopiirtnnitadafarsetaleimpresesedotiaelmegliodalaleindeiiiaracaiedeistosiacertanliiositeneinforcatodelaiioltntadelreeioioelnosarosignorediomaralmesoilsesiafactaistasanctainteligentiaiporadisporedeinsoliicinileecosedeniiececrteelotileelasicrtadelstatosoocaetiamdeileedooecesialoproprioinceresedessenoaalconatoaparticiilaritaninestocasomaraiapensareapresoacminatianiastarelescriporeamanoasitaresecreteesianfidatoalonapartenalaltraniiomotantidesistariodeoisitarenfaereiiereetiariicredaelailsatisfareaiscocioanicoiomaniardindciiareaiiederlalaspectareelociraleosidoicasisopradicticantonalirentianiiolosciadesiosielresperodeanticipareiltenpoprasaiemiiierianandatoolontierepierifeligeatlecieseooferireanelardiingiimtocotiliragionasentialeparoledelrecomedeeleeteneinfornitoecometiaimnnepareiiaotileanecesariimaesedoenotiacilaeoipriancdacioanapoleecosicepareoafiseilnisognomodnonitatoilasiiatornatarmilanonfosecolestarinparendoliforsaelafosemiropodemostrationeelrespectodelrenanemareriafactopococasiieinmaafarenientenloroloselparerarielengadigneseiencansarelesiritoelserarcaminonendoelcandameetdenalrnlemiimilmentenomirancmianeodornincooa",
+      "layer1_raw_segmented": "m ti cio io noi mopi o presto roisa tonde e e lo e madti feri deoto piero felice n lor e se sicci li tirc al esmi soione de spere in saso a praticai oltma e daino e doie se scriere alcona cosa te iii tire o ne pericono de nelea e renne eeli i in ai e segrati simaso di entia dai si in ito e en lo a rioo tami le se re le cose dei mien r tanni i an in si poci cane e ma maito i lomo ande ferito pii o doai maoe rema clii si o nel poser senetore arei non maoerie facto cesta matina esoo pierf e li cesto nato efri molte cose e li ire poraa del a non a di spiaiti o ne dei oersi o sel dice i e e lalina dicc in aerse mpre desideratf amicicia tenito lenci i a inteli eenti aesero atione de a finita e enra li i non la smro e ma mai mio st c n i ad ispla i cesti aoessi a o corso cosa i mani a impgdito la non a disposi tiione forsa del in i onde la ltro l cenl te e colme ragion elle tiei se le a cede sica disporsi ti o ce e desiderio e li fose mai e leoo ne dai da in canca en testa de oerire de presi entia liga e inteli genti a in a defesa del i stati a e e le a participe il m dacta mi alterao loio lote da sperare se neml rarte nnia reeni naie sia or ligito n la perso i nienle gente delii non del altro a tenire onedire e serii iresa io tiesce aacade se a sta omai e sei fare inpresa i a alpo cenniia se siano i non i e altro caso lisia re porta e io eorse e io de raese rem doii el iaspar elta i sia ropori ci il son e caso eaca desoe cosi l liti soeni del mcno melo li de so de inesto o o ne a par al caeitolo i ce paoese si arfe tracto a sa in facto e s tospo e ser certi i dortati coie saltre coore sendo le n desiderii o e o loncia o osra e da il posco e a cise lasai iedere i stin sta farsa il n le mai eoit ligato cella od cren ciii alao odic tanni an aene an maoe re ci irati non solacente il recae tiao e la da la oostra e se la e dicesee lo niemo li ma liote ndisposto esto e o ne roma e granii serenti a da mai i e rlso secreto ad ma erlo i anli con ne doca i a noi ma oesero cancato n facti del e cose e maeo facto dapo isfece le gia loro iestano o a inteli genti ardefe sa del i stati e del ad docci acia in poria esere impii con ci arnc i da loro cadesi cisera pio rapitr taee sooi cata de magior pro denci i ai e la liga facta loro nproni tiscesi ci le inteli geeti al defesione di staci in l altra parci e ma nscia re secreta finc ianto iii parera de fara palese da ltro e s parole i oanto a la parte del e onligati o ne del oifendere ai dice essa nenl aeimoso o ne la le itiam se re ci rooa rlprese et e ma e dei iarere i est onse faria nel in e li senc ed cori nncia n fomsi i soeia oolonta di mel cio li pare el sia tenea otile de tempa re prica la ii lonta loro enndo loro cencori senoa lora sepo deliterare il te con saopi i r tnni tada far se tale imprese se doti a el meglio da la le in dei i iara caie de istosia certa nlii o si tene in forcato del ai i oltn ta delre e io io el nosaro signore di omar almeso il se sia facta i sta sancta inteli genti ai pora dispore de in soli i cinile e cose deni iece crte e lo tile e la sicrta del stato s ooca etiam deile ed o oece sia lo proprio incere se desseno a al conato a partici ilarita nine sto caso marai a pensare a preso acmi nati ania stare le scripore amano asitare secrete e sian fidato a lona parte nala ltrani iomo tanti de si star io deoi si taren faere iiere et iarii creda e la il satisfare ai s coci o anico iomani ardind ciiare ai i e derl al aspectare e lo cira le o si doi casi sopra dicti canto nali renti aniio loscia de si o si el re spero de anticipare il tenpo prasa i e miii erian andato o lonti e re pieri felige atle ci e seoo ferire a nel ardi ingi i m toco tili ragionasenti al e parole delre come deele et e ne in fornito e come ti ai mnne pareiia otile a necesari i ma e sedo e noti a ci la e oipri ancda cio a napole e cosi cepare o a fise il nisogno modn o nitato i lasiia tornat armi la non fose cole star in parendoli forsa e la fose mi ropo demostratione el respecto del rena ne mareria facto poco casi i e in ma a fare niente n loro lo sel parer arie lenga digne sei en cansare le sirito elser arca mi nonendo el canda me e tden al r n le mi imilmente no miranc mia ne odorn in cooa",
+      "layer2_annotated_restored": "m ti cio io noi mo[d]i o presto ro[s]sa tonde e e lo e mad[r]i feri de[t]to piero felice n lor e se [r]icci li tir[a] al es[s]i so[l]one de [o]pere in [c]aso a praticai olt[r]a e da[n]no e do[v]e se scri[v]ere alc[u]na cosa te iii [d]ire o ne perico[l]o de nel[l]a e [v]enne e[g]li i in ai e segr[e]ti [r]imaso di ent[r]a dai si in ito e en lo a ri[s]o ta[l]i le se re le cose dei mie[i] r tan[t]i i an in si poc[o] cane e ma ma[r]ito i lo[r]o [o]nde ferito pii o do[n]i ma[l]e r[o]ma [x]lii si o nel po[t]er sen[a]tore arei non ma[t]erie facto cesta ma[t]tina es[s]o pier[o] e li ce[r]to nato e[r]ri molte cose e li ire por[t]a del a non a di spi[r]iti o ne dei [v]ersi o sel dice i e e la[t]ina dic[o] in a[p]erse m[a]re desiderat[o] amici[z]ia ten[u]to len[t]i i a inte[s]i [g]enti [p]esero a[z]ione de a finita e en[e]a li i non la s[a]ro e ma mai mio st c n i ad is[o]la i ce[r]ti a[v]essi a o corso cosa i mani a imp[e]dito la non a disposi ti[m]one for[z]a del in i onde la l[o]ro l cen[a] te e col[l]e ragion elle [m]iei se le a cede [d]ica disporsi ti o ce e desiderio e li [c]ose mai e le[v]o ne dai da in [m]anca en testa de [f]erire de presi ent[r]a l[e]ga e inte[s]i genti a in a d[i]fesa del i stati a e e le a part[e]cipe il m d[i]cta mi altera[t]o lo[r]o [p]ote da sperare se ne[l]l [p]arte n[o]ia re[g]ni na[t]e sia or li[c]ito n la perso i nien[t]e gente del[l]i non del altro a ten[e]re o[b]edire e ser[v]i [p]resa io [r]iesce a[c]cade se a sta omai e sei fare i[m]presa i a al[l]o cenni[n]a se siano i non i e altro caso lisia re porta e io [f]orse e io de [p]aese rem do[n]i el [g]aspar el[l]a i sia ro[m]ori ci il son e caso e[s]ca des[s]e cosi l liti so[g]ni del m[e]no me[n]o li de so de [o]nesto o o ne a par al ca[p]itolo i ce pa[l]ese si ar[m]e tra[t]to a sa in facto e s tos[t]o e ser certi i [p]ortati co[m]e sal[i]re co[l]ore sendo le n desiderii o e o l[a]ncia o os[s]a e da il pos[t]o e a c[o]se las[c]i [v]edere i sti[a] sta fars[i] il n le mai e[r]it l[e]gato [d]ella od cre[o] [v]iii al[l]o odi[o] tan[t]i an [b]ene an ma[l]e re ci [g]rati non sola[m]ente il rec[t]e ti[t]o e la da la [n]ostra e se la e dices[s]e lo nie[g]o li ma lio[n]e [i]ndisposto es[s]o e o ne roma e gran[d]i ser[g]enti a da mai i e r[i]so secreto ad ma er[m]o i an[n]i con ne d[u]ca i a noi ma [p]esero [m]ancato n facti del e cose e ma[n]o facto d[o]po [d]isfece le gia loro [r]estano o a inte[s]i genti arde[r]e sa del i stati e del ad do[l]ci a[r]ia in poria e[s]sere impii con ci arn[o] i da loro cadesi [m]isera pio rapit[a] ta[l]e s[u]oi ca[s]a de ma[g]gior pro den[t]i i ai e la l[e]ga facta loro n[e]roni [d]iscesi ci le inte[s]i ge[n]ti al defe[n]sione di sta[t]i in l altra par[t]i e ma n[i]cia re secreta fin[e] [t]anto iii parera de fara palese da l[o]ro e s parole i [t]anto a la parte del e o[b]ligati o ne del [d]ifendere ai dice essa ne[l]l a[n]imoso o ne la le [e]tiam se re ci ro[m]a r[i]prese et e ma e dei [p]arere i est on[d]e faria nel in e li sen[z] ed cori n[i]cia n fo[s]si i so[r]ia [v]olonta di mel cio li pare el sia tenea [u]tile de temp[o] re pri[m]a la ii [b]onta loro enn[i]o loro cen[s]ori sen[z]a lor[o] se[c]o deli[b]erare il te con sa[p]pi i r [a]nni [v]ada far se tale imprese se doti a el meglio da la le in dei i [s]ara ca[s]e de isto[r]ia certa [x]lii o si tene in for[m]ato del ai i olt[r] ta del[l]e e io io el nos[t]ro signore di [a]mar alme[n]o il se sia facta i sta san[i]ta inte[s]i genti ai po[c]a dispo[r]re de in soli i ci[v]ile e cose [b]eni [f]ece [a]rte e lo t[a]le e la sic[u]rta del stato s [p]oca etiam de[l]le ed o [f]ece sia lo proprio [v]incere se desse[r]o a al [d]onato a parti[t]i ilarita [f]ine sto caso [s]arai a pensare a preso a[r]mi nati a[r]ia stare le scrip[t]ore amano a[b]itare secrete e sian fidato a [d]ona parte [m]ala [s]trani [u]omo tanti de si star io d[u]oi si ta[m]en f[i]ere [f]iere et [v]arii creda e la il satisfare ai s co[s]i o ani[m]o [r]omani ardin[o] c[h]iare ai i e de[l]l al aspe[t]tare e lo c[u]ra le o si doi casi sopra dicti canto [m]ali [g]enti ani[m]o l[a]scia de si o si el re spero de anticipare il te[m]po pr[e]sa i e mi[e]i [a]rian andato o [m]onti e re pieri feli[c]e a[l]le ci e se[c]o ferire a nel ardi in[d]i i m [p]oco t[a]li ragiona[m]enti al e parole del[l]e come de[l]le et e ne in fornito e come ti ai m[a]ne pare[r]ia [u]tile a nece[s]sari i ma e se[c]o e n[a]ti a ci la e [c]ipri anc[i]a cio a napol[i] e cosi ce[s]are o a fi[n]e il [b]isogno mod[o] o n[o]tato i las[c]ia tornat[o] armi la non [c]ose co[m]e star in parendoli for[z]a e la [c]ose mi [d]opo demostra[z]ione el respe[t]to del [p]ena ne ma[t]eria facto poco casi i e in ma a fare niente n loro lo sel parer ar[m]e l[u]nga d[e]gne sei en can[t]are le s[p]irito e[s]ser ar[i]a mi [p]onendo el [b]anda me e t[i]en al r n le mi [s]imilmente no miran[o] mia ne odor[e] in co[s]a",
+      "layer2_exact_word3_cov": 0.2779,
+      "layer2_restored_word3_cov": 0.7993,
+      "layer2_noise_restored_word3_cov": 0.6818,
+      "layer2_n_restored_words": 322
+    },
+    "DECODE_R5465": {
+      "best_segmentation": "R5465_q65_V80",
+      "file": "sforza1597__q65_80.txt",
+      "N": 5828,
+      "V": 80,
+      "status": "UNBROKEN",
+      "winner_language": "latin",
+      "margin_ll5_vs_runnerup": 0.0843,
+      "language_ranking": {
+        "renaissance_italian": {
+          "ll5": -3.32657,
+          "ppl5": 27.843,
+          "lex4": 0.1758
+        },
+        "latin": {
+          "ll5": -3.20192,
+          "ppl5": 24.58,
+          "lex4": 0.1539
+        },
+        "french": {
+          "ll5": -3.28623,
+          "ppl5": 26.742,
+          "lex4": 0.152
+        },
+        "german": {
+          "ll5": -3.32634,
+          "ppl5": 27.836,
+          "lex4": 0.1752
+        },
+        "spanish": {
+          "ll5": -3.38332,
+          "ppl5": 29.469,
+          "lex4": 0.1488
+        },
+        "polish": {
+          "ll5": -3.74941,
+          "ppl5": 42.496,
+          "lex4": 0.0933
+        }
+      },
+      "final_ll5": -3.32657,
+      "final_ppl5": 27.843,
+      "delta_ll5_vs_noise": 0.4786,
+      "delta_lex4_vs_noise": 0.0778,
+      "z_perm": 27.22,
+      "q_fdr": 4.5119999999999993e-163,
+      "locked_top5": 35,
+      "locked_frac": 0.4375,
+      "null_symbols": [
+        "s47",
+        "s75"
+      ],
+      "double_upgrades_raw": [],
+      "double_upgrades_noise_count": 0,
+      "double_upgrades_accepted": [],
+      "final_key_table": {
+        "s00": "l",
+        "s01": "t",
+        "s02": "i",
+        "s03": "e",
+        "s04": "s",
+        "s05": "n",
+        "s06": "i",
+        "s07": "c",
+        "s08": "s",
+        "s09": "a",
+        "s10": "a",
+        "s11": "i",
+        "s12": "e",
+        "s13": "p",
+        "s14": "i",
+        "s15": "e",
+        "s16": "i",
+        "s17": "a",
+        "s18": "a",
+        "s19": "i",
+        "s20": "n",
+        "s21": "r",
+        "s22": "o",
+        "s23": "i",
+        "s24": "r",
+        "s25": "o",
+        "s26": "i",
+        "s27": "e",
+        "s28": "a",
+        "s29": "o",
+        "s30": "a",
+        "s31": "i",
+        "s32": "i",
+        "s33": "o",
+        "s34": "r",
+        "s35": "o",
+        "s36": "r",
+        "s37": "i",
+        "s38": "n",
+        "s39": "e",
+        "s40": "c",
+        "s41": "n",
+        "s42": "e",
+        "s43": "d",
+        "s44": "i",
+        "s45": "o",
+        "s46": "e",
+        "s47": "NULL",
+        "s48": "i",
+        "s49": "t",
+        "s50": "o",
+        "s51": "d",
+        "s52": "r",
+        "s53": "o",
+        "s54": "i",
+        "s55": "d",
+        "s56": "i",
+        "s57": "e",
+        "s58": "n",
+        "s59": "m",
+        "s60": "i",
+        "s61": "p",
+        "s62": "d",
+        "s63": "i",
+        "s64": "o",
+        "s65": "e",
+        "s66": "n",
+        "s67": "e",
+        "s68": "s",
+        "s69": "o",
+        "s70": "r",
+        "s71": "i",
+        "s72": "c",
+        "s73": "e",
+        "s74": "a",
+        "s75": "NULL",
+        "s76": "t",
+        "s77": "o",
+        "s78": "r",
+        "s79": "m",
+        "<GAP>": "[CODE-<GAP>]"
+      },
+      "layer1_raw_letters": "riiiieiiinistrisiioireellioitesicieiriseelleioiiiillinellcoadiieditisnslliioiimioireieiietpioiiiinaponiienicoisinieiooirseioninesiinillpiisiemtiiiieintonioiditremoalleisiotorredepiteeoiicidinieiosimolleisrillmideeitoedonisiteriiiioinistrissillisaicnoriiioistroiooiisotadeniictoiiirooeecisiaioideietiieassireaiisatocorileisponiaiiellneiiioesieoeionioeralloiatelleeimersiaporeinmiotoorpcisillmadoperaiimireaioncenacensicisdiirioiitrainolloodaioiapreiseiiintoriainieetoeatioideiaiodollillaodaceodirenaceniitidiomiosicoiiiiinpaoollinassassenpeesiariainiacollioiiiiiiliosierllodoriilseindiseilinierallinocoiarestertdeiiorenailipasopossenadoremaiereensiodanidppeccsiseeiaeeiinollaoonoiaonartsnacensitiemneopositrainapoceaiseriaonidoicipiiienanieeemaiasseiietoiiiieeeoieaiimoraeteoitoeillidinpossiraiaedeiiiiatieroioiiimllainistoniiimairasopntopiciienelleitileseemeipirnatoisamaolaeictisallpreieioeiieeeccaiacendaiiiindepoiiollepariiiieapinmiisotsntioiostotoiiepiiipositoailiaedioileriaetsnioanitansitidinaoiostraeroistectipriiillioncoicnaiiiellacreiescicstaeosaimaiaeseiiieaeiireiideponalliaiarcitaliandoaiiiiiiillleseriacorllodandsreoeaeonotereliaieiipideiiinciienpreiitosioneredccaiaeioioncoalleeaoneritaoiiolimiendlttoiiesernacolloraediiicoiiitiieiiicineailoisiitaniceeiseieteioillepterieiariiaonccnciaanideiitinilaiereccadeioitaesieesareiieiliedmootonsoperotioreedepacensitidieeiorstiiraioiidaporicoiorideipeeciardosorstaioiieiiiilandarecornsidartotnpoeedidetaiotroinectiiidapoisteeaionoiioiiieirolnocaiiincosactaiiercontclondeeoinilliosondatolleieiianipiiineaniiiciapiidisoneoecaestataoientaeiiedlratlamianaposarestaeeneioncorendicteaiiarantonioiestaoicnniitcodesiipectollaiaienioaieeiroactiepectopeiaiiisracansitoidineiiiapareriipoiisremoceaataitoreooiaroiiiiieeedeiessesiiioeneiaoastareiiinotesacciroesanicioiieiacierorespostadaennaiitricinsiccceiiieialliiarirraieniaiineeispectoidccniinpoesaieeireiioiiitariiloiocnioperieallianacensitidinaiaetrasiaitieneiliasiapercanainipacissillaeioneriroicostraiiorllnecasanseposonriiareeatroioancoesserotranoiieroitiainsiiriomoieretosaadetaniorlliormedoreeiieliiidisonoatdasoiindatieeiiirecresoneienainoioinantroemoieitolledoscitinitaciiiiianaepitassailleiareiiipereienoiodperesiperientiaendanieienilleeiessertiicaseeipriiasirellanniaiicitamedeonredesipiiinioeopsiilorpermaiariiisiclsorndaoladossedaiesicaioiiarnapoillaniniinellinlllorecrestaildeteodaspiasemaioranoisioiillaneepoonoiioieceioslaiotporaiarseiieierniteilinanillodirnaioetrasansitidineiainnaiceredoiiaontoiipooninoinnomnaceaicroialloreperollneaiorerasireoriinsitonanillapaicoriieieinnamerepoomoledisliiacoiisasereioroiainistlierlliniiiodeooanicensltidnailiiaiieieeoiioalliasparaeiaellorpriilliieconcientiiostriiiiosipiloolleocoiioniaperdonareieinistoiictordeiisaanceraioiieespiederiraiileodpmsiparoeooedlmcoorpapaseiorneinancccnollordoiomaiesseiictoiialliascmiaietidiseeiedeiaeariiiioiearsonadeiperilleemeselnpiaceroianiccostralinoistrlspillasionssitipineatraanomneieedenepriainooaroneiicorsaiiiirentiinaicioollooecilliaietentioneionmorediiiitniiiistaioiosraoiiellippiiiiileaidapoiierratoiiiersooeinnaeprillaiitriaoiorrirellinieienteiiaieiiiioioieriroillemaiassinioranielliocpirsciicitsaiioripensasesaierecrescessecolleoeisooeoallentaiaetacoiioiialliatointontralianiieciscirenaoeisiiciolneiostralieaiisariisiadesiopliacotieioeeitareadineiiriaacesoenipecoiiarlliraeioneriiiinllandipiarantonlociilandaroadirepiiapieneiiiaoneedeiaetiillemaiesserodeccitotiraiaaimotroieorandespiacareeernorespettodictorinomaprenaniliaondiaionoiaiitariiiiellemeleniciriireissitollandareinprasenteiiipdalliopoiinaioeoitinisiparinodaniancreimaccessepeseiiemidorllandordacritianicensitioineiostrilleiorcnlaiiictorideiiancoioacertinacinsiidieeceosraiieredcorneionniaredcollaedarepainneiaresseainnaiomirillaiioaedasseaasrpoiitiecipinioseeeatiitiiiasseoaiireiiininoiaeariissidinecillliiomenoiiodieraeaiaoricatoedeierllieatoinnallaecepincenisinietororinantccnanticoreaisclrodanicillandiileetrallancoproiocatodatisioilloraidastaaioiooriieeiolliiicainnistrissillasieeoriaiostraanimneliereonstatoioseionintiaemaceriadesidpraiiioelatloillieceilaiorrsanacpneitidineiostrieaicicaiilpresaiseioeseiatotapooirillaillandoiiiiorssolioroiteeparistoacorrooiensepearaitisisariaetatetpiaceiiiinesiiatiiennoiiteneiianainientiornaeoionintanesltidinadeiandaremaiereaiiliediaiaioetracenspectoriioreenccaeialapareioaeliadaieireecoeicolleedictoradoperaiepiipiripensitioineiorstracoiieinnaeptaraseeesipaiadaspactoeaideieasaoiiaeiimaierladeeideiieiatentantoadoperireeiiratiiitinnoromoeodiiratoiolineaitraiiemosaiieseiacioiiieirieerecoiirdanitictoinnosepioetedistodendoriaionaieialaottieiioetiissenointentosioetitieierrinpectpconsidaratiinedepoccarsiiiiespactiiiiontaidanalinistrissillasitoorlaiorsorisioatartorllairincipanllenteiinidanaceneltidinailstiinaprintipanetoeaioimeriecaelleeteiinantellacollemodictoiaciaaratiaairiiataiermiperiireistoacitroosieoaiaresiosliioreceptitoiiaoiilasieristosiemoiernataclonadcsaieiiioreanoeinlrseoiloniiaiaretorntraolloaniiridatiaoocioeperiaieroipiinlnoiidtissiadantaiiiantripersoreaditendoincoiniporiirsacraodaseacoroanrealloepermaiercleiodatoedesrllinatoieneccareidpernoiicioeioeilonteantretoseiorlleeadlrenioniriroisteenordinedaionoiolariidenaroeperimaiareaioiiiinoipiollindatoinortioaienetiaaiisitaroiiineaniitractoinnorianliapdereailatterlleintasaiedentedaaiendisenoioeranacrarllepeinillancineintreprlisiilidendoroenederiaesoieseirnitiradciscillppeidiiticinaritatolleperiiaraniteioaiisarenaceneitidarlledisocnoeaeconsideraiianiiandoinlniernorntdtenteioioeiostraaniitarilllleaecollaioiiiametiestantlesaiornlnnineroasoprecorroalaancooeceareeliiaiarornaileoissenatensltoioiseiostraitiniomortiiaiietoessaeaiprissilliicolleeiiapiaeolianoarorperpiarantoeiriaioiatipmii",
+      "layer1_raw_segmented": "riii i e i iinistri si io i reelli oite si ciei rise elle io iii il li nellc o a di i e di tisn slli io ii mi oirei e ii et pio iii i naponi ieni coi si nieio o irse io nine si in il lpii si emti iii e intonio i di tremo alle i si o torre depite e oiicidi nieio si molle i s rill mi deeito e doni si teri iii oinistri s silli sai cnori i io i stro io o iiso taden iicto iii rooe e ci sia io i dei et ii eassi re ai isato cori lei sponi ai iell nei i io e si e oeio nioe rallo i a telle e i mersi apore in mioto or p ci sill mado per aiimi reaio n cena censi ci sdii rioi i tra in ollo o da io iaprei sei i intoria in i e et o e a tioi dei a io doll il la o dace o di rena cenii ti di omiosi coi iii in paool lin assas senpe e sia riaini a col lioii iii il io si e rllo dori il se in di se il in i e ralli noco iareste rtde i io rena il i paso possen adore maiere ensio da nidp pe ccsi seeia e e i in olla oono i a o n arts nace n si tiem ne o posi tra in a poce aiseria o nido i cipi iien aniee e mai assei i etoii ii e e e o i e ai imora et eoito e il li d in possi raia e de iii iatiero io iii mlla in i stoni ii mai raso p n to pici i e nelle itile se e me i pirn atoi sama o la eicti sall preie io e ii e e ecc ai a cenda iii in de poi iolle pari iii e a pinm iiso tsnti o io stoto i iepii i posito aili a e dio il eria et s n i oani tansi ti di naoi ostra eroi stecti priii l lionc o i c naii iella crei esci c staeo sai ma iaese iii e a e iirei i depo nallia i arci tali ando ai iii iii llle seria corl lo dands reo e a e o notere li aiei i pide ii in ciie npre iito si onere dcca i a e io i onco alle e a o nerita oiio li mien dltto ii eserna collora ediiico iii ti i e i iicine ailo i si ita nice e i sei et e io il le p terie iarii a o n cc ncia anidei i tini la i e recca dei oita e si e e sarei i eili ed moot onso pero tiore e de pace n siti di e e io rsti ira io ii dapori coiori dei peecia r dosor staio ii e iii il andare corn si dar tot n poee di detai otro inecti ii dapoi st e e a io noi io iii e i rolno caii in cosa ctai i e r contc londe e o in illio son da tolle i e ii anipi i in e a niiici a piidi soneo ec a e stata oien taei i e dlra t la miana posare staee nei oncor en dicte ai iara ntonio i e staoi cnni i t code si i pecto l la i aieni o ai e eiro acti e pecto peia iii s raca nsito i di ne iii a parer iipoi i sremo ceaa taito reoo i aroi iii i e e e dei esse si i io e nei a oastare iii note sacci roesa nicio iiei a ciero resposta da enna ii t rici n siccce iii e i alli i arir raie niai in e e i specto i d ccni in poesa i e eirei io iii tarii lo i ocni operi e al liana censi ti dinai aetra sia i tiene il i asia per cana in i paci s silla e io ne riro i costra iior l l nec a san sepo son riiare eatro io anco essero trano iiero itia in si i ri omoie re tosa ad e tanio rlli orme doreei i e liii di sono atda so i in dati e e iii recre son eiena in o io in antro e moie i tolle dosci tinita ciii iian aepi tassa il leiare iii per eieno io dpere si per ienti aenda niei e nille e iesser ti i case e i priia si rell anni aiici tame de onre de si pii in io e o p si i lor per mai arii i si clso rnda o la dosse dai e si caio ii arna po il lanini i nell in lllor e cresta il deteo da spia se mai ora noi sioi il la ne e po onoiio iece io slai otpo ra i arse iiei e rnite il in anillo dir naio e tra sansiti di nei a in naicere doii aonto ii pooni no in nomn acea i c roia l lor e pero llnea i orera si re or i in si tona nilla paico riie i e in name rep oomo le disli iacoii sasere io roia in i stli erlli niii odeo oani cens l tidn aili i a iiei e e oiio all iaspar a e i aello rpri il li i e concien ti iostri ii io sipil oolle o coi ionia perdonare i e in i stoi i ctor de iisa ancera io ii e espi e derira i il e od p m si paroe o o ed lmco or papa sei or nei nanc cc nol lor doio mai esse iicto i iallia scmi aieti disee i e dei a earii i io i e arsona dei per il le e mese lnpi a ceroi a nicco strali noi st r l spilla si o nssi ti pine a tra a nomn e i e e de ne priai no oarone iicorsa iii i renti in aicio ollo o e cillia ietentione io nmore di iii t niii i staio i osra o i iell ippii iii le ai dapoi i errato ii ierso o e in n aepri l la ii triao iorri rell in i eiente ii ai e iii io io i e riro il le mai a ssini oran iell io c p i rsci i citsa iiori pensase saiere cresc esse colle o eiso o e oall entai a eta coi io ii all iato intontra lian iieci scire naoe i si i ciol ne iostra li e ai i sarii si adesio plia coti e io eeitare a di nei iria aceso enip e coii a rlli raeione riii in l landi pia ranto n lo ci il andaro a dire piia piene iii a onee dei aeti il le mai esser od ecci totira i aaimo troi e orande spiacare eerno respetto dicto rino ma prena nilia ondi a io noia iitar iii ielle mele nicir iire issi toll andare in prasente iii p dall io poi in a io eoit in i si par in o dani ancre i macc essepe sei i e mido rlla ndor da critiani censi tioi ne iostri l lei or cnla i iicto rideii ancoi oace rtina cins ii di eece osra ii eredc or nei onni ared colla e dare pain ne iaresse a in naio mi rilla i io aedasse a a s r poi i tieci pinio se e eatii tiii asse o a iirei i in i noia e ariis si di ne ci llli iome noi io di era e ai a o ricato e dei erlli eato in nall aece pinc enis in i et oror inantc cnanti core ai sclro da nicil landi il e et rall anco proio cato dati si o illora i da staaio io orii e e iolli iica in nistri s silla si e eoria iostra animn e liere o nstato iose io ninti a e maceria desidpra ii io el atlo il liece il a io rrsa n a cpne iti di ne iostri e ai cica i ilpresa i se io e seiato tapo o i rilla il lando iii io rsso lioro i te e pari stoa corro oien sepe araiti si saria eta tetpi acei iii ne si iatii enno iite ne iiana in ienti ornaeo io ninta nesl ti dina dei andare mai ereai il i e di ai a io e tra cens pectori io re en cc aeia la pare io aeli a dai eire e coei colle e di ctor adoperaie pii piri pensi tioi nei or stra coii e in n a e ptara se e e si paia da s pacto e ai dei e a saoii a eiim aierla de e ideii e i a tentanto adoperire e iirati i iti nnoro moeo di irato io li ne aitra ii e mosai i e sei a cio iii e i rieere coii r dani ticto in nose pio et edisto dendo ria io naie i a la ottiei io et iisse no intento si o et i tiei erri n p ec t p considara tiine de poccar si iii e s pactii i ionta i danali nistri s silla sito or la iorso risi o a tarto rlla i rinci panl lente i in i da nace nel ti dinai lsti in a printi pane toea i oime rieca elle et e i inant ella colle mo dicto i acia aratia ai riiata iermi per iirei stoa citr oosi e oaiare si os li io rece ptito ii a o i il a si eristo siemo iernata c lo n ad c saiei i io reano e in lrse o il onii aiare torntr aollo anii rida tiao o cioe per i aiero i piin l noi i d tissi a danta iii antri persore a ditendo in coi nipori irsa crao da se a co roanr e allo e per mai ercle io dato e de srll in atoi e neccare i d per noi i cioe io e i lonte antre tose io rlle e a dlre nion i riro i steeno rdine da iono io larii denaro e per i ma iarea io iii i noip ioll in dato in orti o a ienetia a iisitar oiii ne anii tracto in norian li apdere ai latte rlle intasa i e dente da aien di seno io era nacra rlle pe in il lancin e intre p r li si il i de ndor oene deria esoi e sei rniti radci s cill pp e i di i ticina rita tolle per i iara nite io aiisare nace nei ti da rlle di socno e a e considera iiani i ando in l n i ernor n t d tente io io e iostra an iitar il llle a e colla io iii a me ties tantl esai or n lnni nero a sopre corro a la ancoo e ceare e li i ai arorna il e oisse nate n slto ioise iostrai tini o morti i a iieto essa e ai pris silli i colleei i a piaeo liano aror perp iaranto e iria io iati p mi i",
+      "layer2_annotated_restored": "[v]iii i e i [m]inistri si io i re[b]elli [d]ite si [m]iei rise elle io iii il li nell[a] o a di i e di ti[e]n [a]lli io ii mi [d]irei e ii et pio iii i napo[l]i [b]eni coi si nie[g]o o [a]rse io [f]ine si in il l[i]ii si e[s]ti iii e [a]ntonio i di [a]remo alle i si o torre de[b]ite e o[m]icidi nie[g]o si molle i s [m]ill mi de[b]ito e doni si [n]eri iii [m]inistri s sill[a] sai [o]nori i io i s[a]ro io o [r]iso ta[m]en [d]icto iii ro[b]e e ci sia io i dei et ii [p]assi re ai [u]sato cori lei sp[i]ni ai [d]ell nei i io e si e o[d]io [c]ioe [d]allo i a [d]elle e i [v]ersi a[m]ore in mi[s]to or p ci [m]ill m[o]do per a[n]imi re[g]io n cena [s]ensi ci [o]dii ri[s]i i tra in [a]llo o da io [s]aprei sei i i[s]toria in i e et o e a t[u]oi dei a io d[e]ll il la o [p]ace o di [p]ena cen[n]i ti di o[z]iosi coi iii in pa[i]ol lin assa[i] se[p]pe e sia ri[m]ini a col li[v]ii iii il io si e [a]llo [m]ori il se in di se il in i e [f]alli [p]oco [f]areste r[a]de i io [p]ena il i [c]aso poss[o]n a[m]ore ma[n]iere en[n]io da nid[o] pe c[o]si se[d]ia e e i in [a]lla [s]ono i a o n art[e] [p]ace n si tie[n] ne o posi tra in a poc[o] [m]iseria o nido i c[a]pi [v]ien ani[m]e e mai ass[a]i i eto[l]i ii e e e o i e ai imo[l]a et e[s]ito e il li d in possi [p]aia e de iii i[n]tiero io iii [a]lla in i s[u]oni ii mai [c]aso p n to p[a]ci i e nelle [u]tile se e me i pi[e]n at[t]i sa[r]a o la [d]icti [d]all pre[s]e io e ii e e ecc ai a [t]enda iii in de poi [v]olle pari iii e a pin[o] [r]iso t[a]nti o io st[a]to i i[m]pii i pos[a]to a[g]li a e dio il [a]ria et s n i o[g]ni tan[t]i ti di na[t]i [n]ostra eroi ste[t]ti pri[m]i l lion[e] o i c na[t]i [d]ella cre[o] esci c sta[t]o sai ma [p]aese iii e a e [d]irei i d[o]po [g]allia i ar[m]i tali ando ai iii iii [a]lle seria cor[e] lo dand[o] reo e a e o [p]otere li [m]iei i [v]ide ii in ci[o]e [o]pre [s]ito si on[o]re d[u]ca i a e io i [a]nco alle e a o [v]erita o[d]io li mie[i] d[e]tto ii e[t]erna coll[e]ra edi[f]ico iii ti i e i [v]icine a[l]lo i si ita [d]ice e i sei et e io il le p ter[r]e [v]arii a o n cc n[o]ia a[m]idei i [f]ini la i e r[o]cca dei [v]ita e si e e sarei i e[g]li ed mo[l]t o[s]so pero ti[m]ore e de pace n siti di e e io [e]sti ira io ii [v]apori co[l]ori dei pe[s]cia r do[l]or sta[t]o ii e iii il andare cor[e] si dar tot n po[s]e di det[t]i ot[t]o ine[t]ti ii dapoi st e e a io noi io iii e i ro[a]no ca[p]i in cosa [s]tai i e r cont[e] [d]onde e o in i[u]lio son da [v]olle i e ii ani[m]i i in e a ni[m]ici a pi[e]di son[n]o ec a e stata [v]ien ta[l]i i e d[i]ra t la [d]iana posare sta[t]e nei [a]ncor en dicte ai [s]ara [a]ntonio i e sta[t]i [a]nni i t code si i pe[t]to l la i [p]ieni o ai e [d]iro acti e pe[t]to pe[n]a iii s ra[r]a [e]sito i di ne iii a parer [d]ipoi i [a]remo ce[n]a ta[n]to re[n]o i ar[m]i iii i e e e dei esse si i io e nei a [b]astare iii note [f]acci ro[s]sa nici[a] [m]iei a [p]iero r[i]sposta da en[e]a ii t ri[s]i n sicc[h]e iii e i alli i ari[a] ra[r]e ni[s]i in e e i spe[n]to i d c[a]ni in po[s]sa i e [d]irei io iii [v]arii lo i o[g]ni operi e al [d]iana [s]ensi ti di[r]ai a[l]tra sia i tiene il i asia per ca[s]a in i paci s silla e io ne [d]iro i [n]ostra [f]ior l l nec a san se[c]o son ri[f]are e[n]tro io anco esser[e] [e]rano [p]iero [s]tia in si i ri omo[r]e re tosa ad e tan[t]o [a]lli [a]rme dor[r]ei i e liii di sono a[d]da so i in dati e e iii rec[t]e son [p]iena in o io in a[l]tro e mo[v]e i [v]olle do[l]ci [f]inita [v]iii [s]ian a[l]pi [p]assa il le[v]are iii per [s]ieno io [o]pere si per [g]enti [t]enda [m]iei e n[e]lle e [m]esser ti i case e i pri[m]a si [d]ell anni a[m]ici ta[l]e de on[d]e de si pii in io e o p si i lor per mai ar[m]i i si c[a]so r[i]da o la d[i]sse dai e si caio ii arn[o] po il la[t]ini i nell in [a]llor e [p]resta il det[t]o da s[t]ia se mai ora noi s[u]oi il la ne e po ono[r]io [f]ece io s[t]ai ot[t]o ra i arse [m]iei e [u]nite il in an[e]llo dir na[t]o e tra san[n]iti di nei a in na[s]cere do[n]i [c]onto ii po[l]oni no in nom[e] a[v]ea i c ro[m]a l lor e pero l[i]nea i o[p]era si re or i in si [d]ona n[e]lla pa[r]co ri[s]e i e in n[o]me rep [u]omo le dis[s]i iaco[p]i sa[p]ere io ro[m]a in i s[o]li er[u]li [v]iii od[i]o o[g]ni cen[a] l ti[e]n a[g]li i a [m]iei e e o[d]io all [g]aspar a e i [d]ello r[a]ri il li i e con[v]ien ti [n]ostri ii io si[m]il [v]olle o coi ionia perdonare i e in i s[u]oi i c[u]or de [p]isa anc[o]ra io ii e es[s]i e deri[v]a i il e od p m si par[t]e o o ed l[o]co or papa sei or nei n[u]nc cc nol lor do[p]o mai esse [d]icto i [g]allia s[e]mi ai[u]ti dis[s]e i e dei a [v]arii i io i e arson[o] dei per il le e mese l[u]pi a cer[t]i a [r]icco stra[n]i noi st r l sp[a]lla si o [e]ssi ti [f]ine a tra a nom[e] e i e e de ne pri[m]i no [b]arone i[n]corsa iii i [g]enti in a[c]cio [a]llo o e ci[g]lia i[n]tentione io [a]more di iii t [v]iii i sta[t]o i os[s]a o i [d]ell i[m]pii iii le ai dapoi i errato ii [v]erso o e in n a[s]pri l la ii tri[t]o [t]orri [d]ell in i [n]iente ii ai e iii io io i e [d]iro il le mai a s[p]ini [g]ran [d]ell io c p i [u]sci i cit[t]a [f]iori pensa[r]e sa[p]ere cresc[e] esse colle o e[s]so o e [d]all ent[r]i a eta coi io ii all [d]ato in[c]ontra [s]ian [d]ieci scire na[t]e i si i cio[e] ne [n]ostra li e ai i sari[a] si ades[s]o p[a]ia co[s]i e io e[v]itare a di nei [a]ria [s]ceso eni[m] e co[s]i a [a]lli ra[g]ione [v]iii in l la[u]di pia [t]anto n lo ci il andar[e] a dire pi[s]a piene iii a on[d]e dei a[r]ti il le mai esser od ecci toti[l]a i a[n]imo t[u]oi e [g]rande spi[c]care [v]erno respetto dicto ri[s]o ma p[i]ena ni[c]ia ond[e] a io noia i[m]itar iii [d]elle m[a]le nici[a] [d]ire [e]ssi [c]oll andare in pr[e]sente iii p dall io poi in a io e[r]it in i si par in o [m]ani anc[h]e i ma[r]c esse[r]e sei i e m[o]do [a]lla [o]dor da cri[s]tiani [s]ensi t[u]oi ne [n]ostri l lei or c[o]la i [d]icto ride[s]i anco[r] [p]ace r[e]ina cin[i] ii di [f]ece os[s]a ii ered[e] or nei o[g]ni are[i] colla e dare pai[a] ne [p]aresse a in na[t]o mi [v]illa i io a[n]dasse a a s r poi i [d]ieci p[l]inio se e [n]atii [v]iii [e]sse o a [d]irei i in i noia e ar[t]is si di ne ci [a]lli [c]ome noi io di era e ai a o ri[n]ato e dei er[u]li [d]ato in n[e]ll [f]ece pin[o] eni[m] in i et o[n]or inant[i] [i]nanti core ai sc[u]ro da nici[a] la[u]di il e et [d]all anco pro[t]o ca[p]o dati si o [a]llora i da sta[d]io io o[d]ii e e [m]olli [d]ica in n[o]stri s silla si e [p]oria [n]ostra anim[o] e [f]iere o n[o]tato [c]ose io [v]inti a e ma[t]eria desid[e]ra ii io el a[l]lo il [d]iece il a io r[i]sa n a c[a]ne iti di ne [n]ostri e ai [d]ica i i[m]presa i se io e se[n]ato [c]apo o i [v]illa il lando iii io [e]sso li[b]ro i te e pari st[i]a cor[p]o [v]ien se[t]e ar[d]iti si saria eta te[m]pi a[r]ei iii ne si [n]atii [a]nno [d]ite ne [d]iana in [g]enti orna[t]o io [v]inta ne[l]l ti di[c]a dei andare mai ere[d]i il i e di ai a io e tra cen[a] [v]ectori io re en cc a[r]ia la pare io a[g]li a dai [d]ire e co[s]i colle e di c[u]or adopera[r]e pii p[a]ri pensi t[u]oi nei or s[a]ra co[s]i e in n a e [s]tara se e e si paia da s [f]acto e ai dei e a sa[v]ii a e[n]im a[v]erla de e id[d]ii e i a tentan[d]o adoper[a]re e [t]irati i iti [o]noro mo[d]o di irato io li ne a[l]tra ii e mos[s]i i e sei a cio iii e i ri[d]ere co[s]i r [m]ani [d]icto in [c]ose pio et edi[t]to [s]endo ria io na[t]e i a la otti[m]i io et [d]isse no intento si o et i [m]iei erri n p ec t p consid[e]ra ti[e]ne de [t]occar si iii e s pa[r]tii i [b]onta i dana[r]i n[o]stri s silla sito or la [c]orso risi o a ta[n]to [a]lla i ri[c]ci pan[e] [g]ente i in i da [p]ace nel ti di[r]ai [e]sti in a pr[o]nti pane to[s]a i oime ri[c]ca elle et e i inant[i] ella colle mo dicto i a[r]ia ara[b]ia ai ri[n]ata [f]ermi per [d]irei st[i]a cit[o] [c]osi e o[d]iare si os li io [f]ece p[a]tito ii a o i il a si [c]risto sie[n]o [v]ernata c lo n ad c sa[r]ei i io re[g]no e in [a]rse o il o[d]ii a[m]are torn[a]r [c]ollo an[n]i rida ti[t]o o cioe per i [p]iero i pi[e]n l noi i d [d]issi a [t]anta iii a[l]tri perso[n]e a di[c]endo in coi nipo[t]i [a]rsa cr[e]o da se a co roan[o] e allo e per mai erc[o]le io dato e de s[u]ll in at[t]i e [p]eccare i d per noi i cioe io e i [c]onte a[l]tre [c]ose io [a]lle e a d[i]re ni[u]n i [d]iro i st[i]eno [o]rdine da [s]ono io [v]arii den[t]ro e per i ma [p]area io iii i noi[a] [c]oll in dato in [a]rti o a [v]enetia a [v]isitar [v]iii ne an[n]i tra[t]to in [p]orian li a[r]dere ai latte [a]lle int[e]sa i e de[t]te da [v]ien di s[o]no io era [s]acra [a]lle pe in il lanci[a] e intr[a] p r li si il i de [o]dor [b]ene [s]eria es[s]i e sei [u]niti rad[i]ci s [m]ill pp e i di i [v]icina [v]ita [v]olle per i [s]ara [d]ite io a[v]isare [p]ace nei ti da [a]lle di so[n]no e a e considera [p]iani i ando in l n i er[r]or n t d t[a]nte io io e [n]ostra an i[m]itar il [a]lle a e colla io iii a me tie[n] tant[o] es[s]i or n [a]nni nero a sopre cor[p]o a la anco[r] e ce[s]are e li i ai a[d]orna il e [d]isse nate n [a]lto [m]oise [m]ostrai [f]ini o morti i a [l]ieto essa e ai pris sill[a] i colle[g]i i a pia[n]o [s]iano a[m]or per[o] [t]aranto e [a]ria io [n]ati p mi i",
+      "layer2_exact_word3_cov": 0.1685,
+      "layer2_restored_word3_cov": 0.7582,
+      "layer2_noise_restored_word3_cov": 0.6925,
+      "layer2_n_restored_words": 700
+    }
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "experiment": "EXP14_renaissance_italian_lm",
+  "sources": [
+    {
+      "collection": "Machiavelli_Lettere",
+      "source": "it.wikisource.org (Lettere (Machiavelli)/)",
+      "license": "Public Domain (15th-16th c. Italian works; Wikisource CC-BY-SA 4.0)",
+      "pages": 47,
+      "chars": 221722,
+      "purity": {
+        "words": 38767,
+        "it_stop_rate": 0.1242809606108288,
+        "en_stop_rate": 0.0
+      }
+    },
+    {
+      "collection": "Machiavelli_Il_Principe",
+      "source": "it.wikisource.org (Il Principe/)",
+      "license": "Public Domain (15th-16th c. Italian works; Wikisource CC-BY-SA 4.0)",
+      "pages": 26,
+      "chars": 164265,
+      "purity": {
+        "words": 27852,
+        "it_stop_rate": 0.12677725118483413,
+        "en_stop_rate": 0.0
+      }
+    },
+    {
+      "collection": "Machiavelli_Istorie_Fiorentine",
+      "source": "it.wikisource.org (Istorie fiorentine/)",
+      "license": "Public Domain (15th-16th c. Italian works; Wikisource CC-BY-SA 4.0)",
+      "pages": 8,
+      "chars": 876505,
+      "purity": {
+        "words": 146958,
+        "it_stop_rate": 0.12189877379931681,
+        "en_stop_rate": 0.0
+      }
+    },
+    {
+      "collection": "Machiavelli_Discorsi",
+      "source": "it.wikisource.org (Discorsi sopra la prima Deca di Tito Livio/)",
+      "license": "Public Domain (15th-16th c. Italian works; Wikisource CC-BY-SA 4.0)",
+      "pages": 45,
+      "chars": 193140,
+      "purity": {
+        "words": 32463,
+        "it_stop_rate": 0.13116471059359885,
+        "en_stop_rate": 0.0
+      }
+    },
+    {
+      "collection": "Castiglione_Cortegiano",
+      "source": "it.wikisource.org (Il libro del Cortegiano/)",
+      "license": "Public Domain (15th-16th c. Italian works; Wikisource CC-BY-SA 4.0)",
+      "pages": 4,
+      "chars": 706133,
+      "purity": {
+        "words": 120959,
+        "it_stop_rate": 0.1216445241776139,
+        "en_stop_rate": 0.0
+      }
+    }
+  ],
+  "total_clean_chars": 2091065,
+  "train_chars": 2046065,
+  "val_chars": 45000,
+  "vocab_size": 22832,
+  "attested_quattrocento_added": 72,
+  "fivegrams_count": 72563,
+  "eval_heldout_machiavelli_letters_ppl5": {
+    "generic_italian": 7.128,
+    "renaissance_italian": 5.856
+  },
+  "eval_contucio_1446_sforza_ppl5": {
+    "generic_italian": 22026.466,
+    "renaissance_italian": 22026.466
+  },
+  "eval_random_noise_lex4_mean": {
+    "generic_italian": 0.0802,
+    "renaissance_italian": 0.0549
+  }
+}

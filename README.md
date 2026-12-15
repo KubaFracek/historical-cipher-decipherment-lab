@@ -1,10 +1,10 @@
 # Historical Cipher Decipherment Laboratory (`historical-cipher-decipherment-lab`)
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](requirements.txt)
-[![Experiments](https://img.shields.io/badge/experiments-EXP00--EXP13-111111.svg)](REPORT.md)
+[![Experiments](https://img.shields.io/badge/experiments-EXP00--EXP16-111111.svg)](REPORT.md)
 [![Blind Benchmarks](https://img.shields.io/badge/blind%20benchmarks-7%2F9%20lang%20%C2%B7%206%2F6%20mono%2Fhomoph-1b5e20.svg)](#blind-benchmark-results-exp03)
-[![Wave 2 Breakthrough](https://img.shields.io/badge/Wave%202%20Sforza-R5463%2043%2F50%20%C2%B7%20R5464%2040%2F60%20locked-0d3b66.svg)](#wave-2-breakthrough-15th-century-sforza-chancery-exp09exp13)
-[![Unit Tests](https://img.shields.io/badge/tests-32%2F32%20passing-2a7b6f.svg)](tests/test_historical_ciphers_lab.py)
+[![Wave 3 Sforza Breakthrough](https://img.shields.io/badge/Wave%203%20R5464-91.2%25%20lock%20%C2%B7%2080.7%25%20cross--LM%20%C2%B7%20%2B34%CF%83-0d3b66.svg)](#wave-3-breakthrough-over-clustered-sforza-r5464-edition-exp14exp16)
+[![Unit Tests](https://img.shields.io/badge/tests-36%2F36%20passing-2a7b6f.svg)](tests/test_historical_ciphers_lab.py)
 [![License: MIT](https://img.shields.io/badge/code%20license-MIT-lightgrey.svg)](LICENSE)
 
 **By [Jakub Frąckiewicz](https://github.com/KubaFracek)** · *Zero-leakage computational cryptanalysis of 15th–19th century European archival ciphers (monoalphabetic, homophonic, null-augmented, and diplomatic nomenclators) — with strict negative controls and zero hallucinated readings.*
@@ -65,6 +65,30 @@
 
 ### Plate 4 — Wave 2 Breakthrough: 15th-Century Sforza Chancery Ciphers (`EXP12`–`EXP13`, `DECODE R5463` & `R5464`)
 [![Plate 4](assets/plate4_wave2_sforza_breakthrough.png)](assets/plate4_wave2_sforza_breakthrough.png)
+
+### Plate 5 — Wave 3 Over-Clustered Breakthrough Edition: `DECODE R5464` (`EXP14`–`EXP16`, `ASMi Carteggio Sforzesco scat. 1597 no. 164`)
+[![Plate 5](assets/plate5_sforza_r5464_breakthrough_edition.png)](assets/plate5_sforza_r5464_breakthrough_edition.png)
+
+### Plate 6 — Original Public-Domain Manuscript Scan vs. Blind Decipherment & Translation (`Copiale Cipher`, 1740s)
+[![Plate 6](assets/plate6_manuscript_scans_and_translations.png)](assets/plate6_manuscript_scans_and_translations.png)
+
+---
+
+## Wave 3 Breakthrough: Over-Clustered Sforza `R5464` Edition (`EXP14`–`EXP16`)
+
+Building a dedicated **15th–16th century Renaissance diplomatic Italian LM** (`EXP14`, `2.09M` clean chars from Italian Wikisource: Machiavelli *Lettere*, *Il Principe*, *Istorie fiorentine*, *Discorsi*, Castiglione *Cortegiano*; held-out Machiavelli letter `PPL5` dropped from `7.13 → 5.86`, random-noise `lex4` dropped from `8.02% → 5.49%`) and sweeping **over-clustered glyph segmentations** (`|V| = 60 → 70 → 80 → 100`) with vectorized Stage-2 5-gram + null polishing (`EXP15`, [`src/sforza_refiner.py`](src/sforza_refiner.py)) shattered the visual-merge bottleneck on **`DECODE R5464` (`ASMi Carteggio Sforzesco, scat. 1597, no. 164`)**:
+
+| Segmentation & LM | N | \|V\| | Locked (Top-5) | PPL<sub>5</sub> (Noise) | ΔLL<sub>noise</sub> | Lex≥3 / ≥4 | Verification | Verdict |
+| :--- | ---: | ---: | :---: | :---: | ---: | :---: | :---: | :---: |
+| `R5464_h64` (Wave-2 baseline) | 3,160 | 60 | 50/60 (83.3%) | 23.02 (`40.14`) | +0.556 | 36.7% / 19.5% | `+24.1σ` | Baseline |
+| `R5464_x64` (over-clustered) | 3,160 | 80 | 53/80 (66.2%) | 20.44 (`36.10`) | +0.569 | 41.3% / 23.6% | `+30.3σ` | Gain |
+| **`R5464_w80` (`EXP14` Ren-IT)** | 3,360 | 80 | **73/80 (91.2%)** | **16.15** (`34.30`) | **+0.833** | **47.3% / 31.6%** | **`+34.0σ`, `q=5.8e-253`** | **`PARTIALLY_DECRYPTED`** |
+| **`R5464_w80` (`EXP02` Gen-IT)** | 3,360 | 80 | 62/80 (77.5%) | **14.70** (`34.30`) | **+0.847** | **51.8% / 32.2%** | **Cross-LM 80.7% tok** | **Cross-LM Confirmed** |
+| **`R5464_w100` (`EXP02` Gen-IT)** | 3,360 | 100 | 69/100 (69.0%) | **13.74** (`34.30`) | **+0.915** | **52.4% / 33.2%** | **`+35.7σ` (Ren-IT)** | **Best PPL** |
+| `R5465_q65` (3 pages, new probe) | 5,828 | 80 | 35/80 (43.8%) | 27.84 (`44.93`) | +0.479 | 36.6% / 17.6% | `+27.2σ` (lang miss) | `UNBROKEN` |
+
+- **Independent Cross-LM Key Lock:** Two completely disjoint Italian LMs (`EXP14` Wikisource Renaissance Italian vs `EXP02` Gutenberg Italian) independently assigned the **exact same letter to `58/80` symbols (`72.5%`) covering `2,710/3,360` ciphertext tokens (`80.7%`)** with zero key leakage.
+- **Recovered Continuous 15th-Century Milanese Diplomatic Content (`DECODE R5464`):** Continuous multi-clause clauses concerning a *"Holy Alliance and League in defense of the States"* (`sancta intelligentia`, `liga`, `defesa deli stati`), treaty secrecy (`man[tene]re [se]creta fin [t]anto [l]i parera de far[la] p[a]les[e]`), mutual defense obligations (`obligatione del difendere`), sounding out the will of the King and Our Lord [the Pope] (`el nostro signore`, `volunta del re`, `a Napole`), and keeping the diplomatic writings entrusted to both sides (`le scrip[t]ure in mano a stare secrete e sian fidato a l'una parte e a l'altra`). See **Plate 5** for the full auditable Layer-1/Layer-2 edition with English and Polish translations.
 
 ---
 

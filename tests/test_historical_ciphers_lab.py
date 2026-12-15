@@ -373,6 +373,53 @@ class TestCLIAndExperimentArtifacts(unittest.TestCase):
             toks = smart_tokenize_nevers1595(p1, p2)
             self.assertEqual(toks, ["o", "N19", "N20", "N72", "T", "<GAP>", "W", "N20", "R", "<GAP>"])
 
+    def test_33_renaissance_italian_lm_sharper_than_generic(self) -> None:
+        m14 = json.loads((ROOT / "data" / "processed" / "exp14_renaissance_italian_lm.json").read_text(encoding="utf-8"))
+        self.assertGreater(m14["train_chars"], 1_500_000)
+        self.assertGreater(m14["vocab_size"], 20_000)
+        ev = m14["eval_heldout_machiavelli_letters_ppl5"]
+        self.assertLess(ev["renaissance_italian"], ev["generic_italian"])
+        # Verify Renaissance LM does not inflate random-noise lex4 false positives
+        nf = m14["eval_random_noise_lex4_mean"]
+        self.assertLessEqual(nf["renaissance_italian"], nf["generic_italian"])
+        lm = HistoricalLanguageModel.load("renaissance_italian", ROOT / "data" / "processed" / "language_models")
+        self.assertLess(lm.perplexity("magnificoducadimilanoelnostrosignore", order=5), 15.0)
+
+    def test_34_sforza_refiner_rejects_spurious_doubles_on_noise(self) -> None:
+        from src.sforza_refiner import polish_fivegram_with_nulls, test_residual_doubles_and_ligatures
+        lm = HistoricalLanguageModel.load("renaissance_italian", ROOT / "data" / "processed" / "language_models")
+        rng = np.random.default_rng(20261215)
+        syms = [f"s{i:02d}" for i in range(40)]
+        toks = list(rng.choice(syms, size=1000))
+        it_letters = list("eaiornstlcdupmg")
+        kt = {s: it_letters[i % len(it_letters)] for i, s in enumerate(syms)}
+        pol = polish_fivegram_with_nulls(toks, syms, kt, lm, allow_nulls=False, max_passes=2)
+        res = test_residual_doubles_and_ligatures(toks, pol["key_table"], syms[:10], lm, extra_char_penalty=2.05, min_gain_per_occ=0.45)
+        self.assertEqual(len(res["upgrades"]), 0)
+
+    def test_35_wave3_r5464_crosslm_agreement_and_honest_verdict(self) -> None:
+        m15 = json.loads((ROOT / "data" / "processed" / "exp15_sforza_wave3_siege.json").read_text(encoding="utf-8"))
+        cross = json.loads((ROOT / "data" / "processed" / "exp15_r5464_w80_crosslm_edition.json").read_text(encoding="utf-8"))
+        r64 = m15["editions"]["DECODE_R5464"]
+        self.assertEqual(r64["status"], "PARTIALLY_DECRYPTED")
+        self.assertEqual(r64["winner_language"], "renaissance_italian")
+        self.assertGreater(r64["delta_ll5_vs_noise"], 0.70)
+        self.assertGreater(r64["z_perm"], 30.0)
+        self.assertLess(r64["q_fdr"], 1e-100)
+        self.assertGreaterEqual(r64["locked_top5"], 70)
+        self.assertGreater(cross["cross_lm_token_agreement_frac"], 0.78)
+        self.assertEqual(r64["double_upgrades_noise_count"], 0)
+
+    def test_36_wave3_plates_exist_and_no_copyrighted_vatlib_outside_scratch(self) -> None:
+        for fn in (
+            "plate5_sforza_r5464_breakthrough_edition.png",
+            "plate6_manuscript_scans_and_translations.png",
+        ):
+            p = ROOT / "assets" / fn
+            self.assertTrue(p.exists() and p.stat().st_size > 100_000, f"Missing/empty Wave-3 plate: {fn}")
+        for p in ROOT.rglob("*vatlib*"):
+            self.assertIn("scratch", p.parts, f"Copyrighted Vatlib file outside scratch/: {p}")
+
 
 if __name__ == "__main__":
     unittest.main()
