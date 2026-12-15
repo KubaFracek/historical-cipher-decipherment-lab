@@ -1,0 +1,248 @@
+{
+  "renaissance_italian": {
+    "?4": {
+      "vote": "a",
+      "wins": 1,
+      "vote_p": 1.0,
+      "vote_adjusted": 1.0,
+      "total": 5,
+      "informative": 3,
+      "top3": "axv",
+      "p": 0.5668,
+      "adjusted": 1.0
+    },
+    "?9": {
+      "vote": "g",
+      "wins": 2,
+      "vote_p": 0.8375,
+      "vote_adjusted": 1.0,
+      "total": 7,
+      "informative": 7,
+      "top3": "air",
+      "p": 0.8161,
+      "adjusted": 1.0
+    },
+    "?E": {
+      "vote": "s",
+      "wins": 6,
+      "vote_p": 0.0193,
+      "vote_adjusted": 0.8492,
+      "total": 16,
+      "informative": 15,
+      "top3": "sen",
+      "p": 0.5892,
+      "adjusted": 1.0
+    },
+    "?H": {
+      "vote": "a",
+      "wins": 1,
+      "vote_p": 1.0,
+      "vote_adjusted": 1.0,
+      "total": 4,
+      "informative": 4,
+      "top3": "rao",
+      "p": 0.84,
+      "adjusted": 1.0
+    },
+    "?K": {
+      "vote": "n",
+      "wins": 4,
+      "vote_p": 0.0664,
+      "vote_adjusted": 1.0,
+      "total": 11,
+      "informative": 9,
+      "top3": "nsa",
+      "p": 0.0198,
+      "adjusted": 0.8712
+    },
+    "?S": {
+      "vote": "a",
+      "wins": 3,
+      "vote_p": 0.0733,
+      "vote_adjusted": 1.0,
+      "total": 6,
+      "informative": 5,
+      "top3": "aei",
+      "p": 0.469,
+      "adjusted": 1.0
+    },
+    "?b": {
+      "vote": "n",
+      "wins": 2,
+      "vote_p": 0.4133,
+      "vote_adjusted": 1.0,
+      "total": 4,
+      "informative": 4,
+      "top3": "nla",
+      "p": 0.8731,
+      "adjusted": 1.0
+    },
+    "?c1": {
+      "vote": "l",
+      "wins": 3,
+      "vote_p": 0.1265,
+      "vote_adjusted": 1.0,
+      "total": 9,
+      "informative": 6,
+      "top3": "lna",
+      "p": 0.121,
+      "adjusted": 1.0
+    },
+    "?n": {
+      "vote": "n",
+      "wins": 2,
+      "vote_p": 0.8436,
+      "vote_adjusted": 1.0,
+      "total": 13,
+      "informative": 7,
+      "top3": "gui",
+      "p": 0.6702,
+      "adjusted": 1.0
+    },
+    "?p": {
+      "vote": "a",
+      "wins": 6,
+      "vote_p": 0.3597,
+      "vote_adjusted": 1.0,
+      "total": 34,
+      "informative": 27,
+      "top3": "ane",
+      "p": 0.0955,
+      "adjusted": 1.0
+    },
+    "?tri": {
+      "vote": "c",
+      "wins": 2,
+      "vote_p": 0.9227,
+      "vote_adjusted": 1.0,
+      "total": 13,
+      "informative": 8,
+      "top3": "dra",
+      "p": 0.9216,
+      "adjusted": 1.0
+    }
+  },
+  "italian": {
+    "?4": {
+      "vote": "l",
+      "wins": 1,
+      "vote_p": 1.0,
+      "vote_adjusted": 1.0,
+      "total": 5,
+      "informative": 3,
+      "top3": "toe",
+      "p": 0.7784,
+      "adjusted": 1.0
+    },
+    "?9": {
+      "vote": "c",
+      "wins": 1,
+      "vote_p": 1.0,
+      "vote_adjusted": 1.0,
+      "total": 7,
+      "informative": 7,
+      "top3": "alr",
+      "p": 0.9267,
+      "adjusted": 1.0
+    },
+    "?E": {
+      "vote": "s",
+      "wins": 6,
+      "vote_p": 0.0173,
+      "vote_adjusted": 0.7612,
+      "total": 16,
+      "informative": 15,
+      "top3": "sen",
+      "p": 0.3198,
+      "adjusted": 1.0
+    },
+    "?H": {
+      "vote": "r",
+      "wins": 2,
+      "vote_p": 0.399,
+      "vote_adjusted": 1.0,
+      "total": 4,
+      "informative": 4,
+      "top3": "srl",
+      "p": 0.8835,
+      "adjusted": 1.0
+    },
+    "?K": {
+      "vote": "n",
+      "wins": 4,
+      "vote_p": 0.0563,
+      "vote_adjusted": 1.0,
+      "total": 11,
+      "informative": 9,
+      "top3": "sne",
+      "p": 0.0273,
+      "adjusted": 1.0
+    },
+    "?S": {
+      "vote": "a",
+      "wins": 3,
+      "vote_p": 0.0619,
+      "vote_adjusted": 1.0,
+      "total": 6,
+      "informative": 5,
+      "top3": "oae",
+      "p": 0.3054,
+      "adjusted": 1.0
+    },
+    "?b": {
+      "vote": "i",
+      "wins": 1,
+      "vote_p": 1.0,
+      "vote_adjusted": 1.0,
+      "total": 4,
+      "informative": 4,
+      "top3": "nlr",
+      "p": 0.8188,
+      "adjusted": 1.0
+    },
+    "?c1": {
+      "vote": "l",
+      "wins": 4,
+      "vote_p": 0.0086,
+      "vote_adjusted": 0.3784,
+      "total": 9,
+      "informative": 6,
+      "top3": "lns",
+      "p": 0.1129,
+      "adjusted": 1.0
+    },
+    "?n": {
+      "vote": "u",
+      "wins": 3,
+      "vote_p": 0.181,
+      "vote_adjusted": 1.0,
+      "total": 13,
+      "informative": 7,
+      "top3": "tsg",
+      "p": 0.6009,
+      "adjusted": 1.0
+    },
+    "?p": {
+      "vote": "n",
+      "wins": 6,
+      "vote_p": 0.3145,
+      "vote_adjusted": 1.0,
+      "total": 34,
+      "informative": 27,
+      "top3": "ans",
+      "p": 0.1968,
+      "adjusted": 1.0
+    },
+    "?tri": {
+      "vote": "b",
+      "wins": 2,
+      "vote_p": 0.9211,
+      "vote_adjusted": 1.0,
+      "total": 13,
+      "informative": 8,
+      "top3": "nia",
+      "p": 0.9661,
+      "adjusted": 1.0
+    }
+  }
+}

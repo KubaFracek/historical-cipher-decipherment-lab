@@ -1,0 +1,54 @@
+# Leaf:line (5r including salutation, 14r counting cipher rows) | shape labels | proposed alignment
+136:2|box d s b0 rr Q s C dd c z theta p1|e i n te so qua n to tu s c ri vi
+136:2|a0 e q0 t1 G y s w G|de l do ve re ma n da re
+136:2|z 3 d theta z 3 d g a0 c loop|c h i ri c h i e de s si
+136:2-3|a0 e x f0 s m4|de l le ge n ti
+136:3|r c 24 z bb s q0|a s pe c ta n do
+136:3|aa 3 q ss d s 3 q ss 3 r p1 r y1|di h o ra i n h o ra h a vi a mo
+136:3|aa b delta theta C|di f fe ri to
+136:3|O G c bar c bb box m0|la re s po s ta e lo
+136:4|c z theta t1 8 m4 r bar c bb|s c ri ve r ti a po s ta
+136:4|plus hook loop hash G|che non si sa re
+136:5|sl b0 phi s b0|con te ne n te
+136:4|X2 z C 24 8 m0 8 aa|fa c to pe r lo r di
+136:4-5|t1 ff C|ve nu to
+136:5|r 30 z b0|a no c te
+136:5|box bar 8 bb C IX arch H|e po r ta to ci u na
+136:5|x n b0 ss|le t te ra
+136:5|rr m0 O theta z 3 d g c bb|so lo la ri c h i e s ta
+136:6|f0 s b0|ge n te
+136:6|plus IX loop r y1 G rr p2 m4|che ci si a mo re so lu ti
+136:6|box d s X2 z C r i0 e m0|e i n fa c to a que l lo
+136:7|aa G y1|di re mo
+136:7|G t1 X4 s b0|re ve me n te
+136:7|i0 e m0 plus Pi phi q z 20 8 G|que l lo che ce ne o c co r re
+136:7|O p0 y1 box O G rr p2 m4 q phi 30 c n ss|la ni mo e la re so lu ti o ne no s t ra
+136:8|y s 40 G d s r e wave|ma n ca re i n a l cu
+136:8|y1 q0|mo do
+136:8|aa tail Gamma p0 30 d s X2 z C|di se g ni no i n fa c to
+136:9|r w 8 p1 c0 30 q 8 aa phi r IX q plus|a da r vi bo no o r di ne a ci o che
+136:11|Pi phi q 20 8 G|ce ne o co r re
+136:11|theta Pi 8 40 i0 c b0 f0 s b0 box 30 d|ri ce r ca que s te ge n te e no i
+136:12|B rr Gamma 30 aa 30 d phi phi bar c hash|bi so g no di no i ne ne po s sa
+136:18|w 30 d phi f 8 dollar r y1|da no i ne pa r li a mo
+136:18|c2 IX r y1|du ci a mo
+136:19|r tt y m0 r h A c IX r|a ro ma lo a m ba s ci a
+136:19|G t1 z 3 d q|re ve c h i o
+136:19|plus p1 g box aa|che vi e e di
+136:19|phi f 8 m4|ne pa r ti
+136:20|w 30 d rr m0 24 8 i0 c C|da no i so lo pe r que s to
+136:20|oo c loop q phi aa f 8 O G|mi s si o ne di pa r la re
+136:21|m0 8 aa phi|lo r di ne
+136:21|d e plus g b0 s bb G|i l che e te n ta re
+136:21|w 20 8 q0|da co r do
+130:1|box i0 c bb aa O m4 q phi 30 Pi ss IX|e que s ta di la ti o ne no ce ra ci
+130:3|i0 c bb X4 a0 loop y 40 J q phi|que s ta me de si ma ca gi o ne
+130:5|aa f0 30 r0|di ge no va
+130:7|O 8 y bb aa IX p1 bb|la r ma ta di ci vi ta
+130:15|t1 8 rr tt y a0 e O 8 y bb d p0 oo 40|ve r so ro ma de l la r ma ta i ni mi ca
+130:15|box 30 d d s i0 c bb f 8 b0|e no i i n que s ta pa r te
+136:8|hook 8h x G|non vo le re
+136:18|tail sl q0|se con do
+136:9|loop 20 oo s Pi ss|si co mi n ce ra
+136:11|hook t1 aa r y1|non ve di a mo
+136:18|30 m4 m4 r|no ti ti a

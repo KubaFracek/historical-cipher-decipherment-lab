@@ -1,0 +1,13 @@
+2a J q r0 s p0 J tt O oo
+2b plus d s b0 s aa r y1
+3 x ?longF x g p1 p0 m4 r phi d s ff X4 tt ?numeral loop n tt r0 30 r IX p1 bb t1 z 3 d ?hh 8 b0 d s bar 8 C box w f0 30 r0
+4 IX g plus O 8 y bb b ss s ?overstrike ?crossTail d s Gamma tt c hash bb r c hash d ?ink Gamma H r s w 8 O r n tt r0 G O bar d
+5 plus a0 z b0 ?longF x g p1 p0 m4 r phi ?crossB tt 30 r e O C 8 G r hash s p1 s Pi s m4 hash s ?eq0 r X2 G r e n tt loop theta m4
+6 tt tt 30 r phi q h B 30 aa bar d r IX p1 bb phi loop t1 a0 plus 24 8 3 q ss loop g 30 24 8 X2 G r e n ss X2 z m4 q
+7 phi ?D w tt y hook IX rr 30 r p1 loop y1 e n ?ink ?D a0 e x 20 tail aa tt y Gamma H d s b0 s aa r y1 plus
+8 r r0 s m4 3 d g theta d e c2 40 aa arch 8 B 30 sl ?curly3 oo O s Pi box n G oo O IX s i0 Pi s C X2 s m4
+9 O c IX r C sl t1 p0 g s b0 Gamma r0 8 aa r d s i0 ?e dollar p2 q Gamma 3 d 3 G loop tail phi C 8 30 d s c0 m0 Gamma H r e wave p0
+10 z G q0 30 24 8 m4 y1 G box y1 e m4 r e n theta 24 8 phi Gamma dollar r G d e c0 s a0 30 box y1 e m4 r e n theta p2 q Gamma 3 d
+11 d s bb e bar aa i0 c bb f 8 b0 phi a0 ?sharp q ?o ?fork g G O X4 a0 loop y 30 m4 m4 r 20 c m4 ?D ?7 8 40 s
+12 C p0 q loop n tt r0 phi e hash phi ?crossTail r ss tail n bb G x f0 s b0 box 24 8 ?L hook loop t1 a0 r plus f 8 b0 loop r 24 8 8h e
+13 ?f1 8 loop

@@ -1,14 +1,14 @@
 # Historical Cipher Decipherment Laboratory (`historical-cipher-decipherment-lab`)
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](requirements.txt)
-[![Experiments](https://img.shields.io/badge/experiments-EXP00--EXP17-111111.svg)](REPORT.md)
+[![Experiments](https://img.shields.io/badge/experiments-EXP00--EXP18-111111.svg)](REPORT.md)
 [![Blind Benchmarks](https://img.shields.io/badge/blind%20benchmarks-7%2F9%20lang%20%C2%B7%206%2F6%20mono%2Fhomoph-1b5e20.svg)](#blind-benchmark-results-exp03)
-[![Machiavelli 1510 Breakthrough](https://img.shields.io/badge/Machiavelli%201510%20V%2F134-98.7%25%20held--out%20%C2%B7%20%2B20.1%CF%83-8b1e3f.svg)](#machiavelli-1510-rosetta-decipherment-exp17-bncf-carte-machiavelli-v134)
+[![Machiavelli 1510](https://img.shields.io/badge/Machiavelli%201510-two%20partial%20decodes-8b1e3f.svg)](docs/cyphersolver_submission_machiavelli_1510.md)
 [![Wave 3 Sforza Breakthrough](https://img.shields.io/badge/Wave%203%20R5464-91.2%25%20lock%20%C2%B7%2080.7%25%20cross--LM%20%C2%B7%20%2B34%CF%83-0d3b66.svg)](#wave-3-breakthrough-over-clustered-sforza-r5464-edition-exp14exp16)
-[![Unit Tests](https://img.shields.io/badge/tests-38%2F38%20passing-2a7b6f.svg)](tests/test_historical_ciphers_lab.py)
+[![Unit Tests](https://img.shields.io/badge/tests-46%2F46%20passing-2a7b6f.svg)](tests/)
 [![License: MIT](https://img.shields.io/badge/code%20license-MIT-lightgrey.svg)](LICENSE)
 
-**By [Jakub Frąckiewicz](https://github.com/KubaFracek)** · *Zero-leakage computational cryptanalysis of 15th–19th century European archival ciphers (monoalphabetic, homophonic, null-augmented, and diplomatic nomenclators) — with strict negative controls and zero hallucinated readings.*
+**By [Jakub Frąckiewicz](https://github.com/KubaFracek)** · *Computational cryptanalysis of 15th–19th century European archival ciphers (monoalphabetic, homophonic, null-augmented, and diplomatic nomenclators) — with negative controls and explicit transcription doubts.*
 
 > **Monochrome Academic Monograph (English PDF):** [Historical_Cipher_Decipherment_Lab_Monograph.pdf](Historical_Cipher_Decipherment_Lab_Monograph.pdf) · **Full Technical Report:** [REPORT.md](REPORT.md)
 
@@ -73,21 +73,22 @@
 ### Plate 6 — Original Public-Domain Manuscript Scan vs. Blind Decipherment & Translation (`Copiale Cipher`, 1740s)
 [![Plate 6](assets/plate6_manuscript_scans_and_translations.png)](assets/plate6_manuscript_scans_and_translations.png)
 
-### Plate 7 — Original 1510 Manuscript Scan vs. Decipherment & Translation: Unread Dispatch to Niccolò Machiavelli (`EXP17`, `BNCF Carte Machiavelli V/134`)
-[![Plate 7](assets/plate7_machiavelli_1510_v134_decipherment.png)](assets/plate7_machiavelli_1510_v134_decipherment.png)
+### Plate 7 — The Florentine dispatches of August 1510
 
----
+[![Mapped and unresolved groups in V/134 and V/125](assets/plate7_machiavelli_1510_v134_decipherment.png)](assets/plate7_machiavelli_1510_v134_decipherment.png)
 
-## Machiavelli 1510 Rosetta Decipherment (`EXP17`, `BNCF Carte Machiavelli V/134`)
+## Machiavelli correspondence · EXP18
 
-Using open-access full-resolution 1510 manuscript scans from the **Biblioteca Nazionale Centrale di Firenze (`teca.bncf.firenze.sbn.it`)**, we reconstructed the **67-entry August 1510 *Dieci di Balìa* syllabic-homophonic cipher key** from two Rosetta leaves in the exact same folder (`V/136` cipher ↔ transcription and `V/130` carrying **Niccolò Machiavelli's own handwritten interlinear decipherment**) and applied it deterministically to the previously **completely unread 17 August 1510 secret dispatch to Niccolò Machiavelli (`Carte Machiavelli V/134`, `cyphersolver #2911`)**:
+One provisional key of 72 signs derived from BNCF Carte Machiavelli V/136 and V/130 gives two partial decodes. The [edition for review](docs/cyphersolver_submission_machiavelli_1510.md) includes every cipher row, the unedited output, the key, control texts and parallel Italian, English and Polish passages. See also the [transcription log](docs/NOTES.md).
 
-- **Held-Out `V/136` Rosetta Validation (`158` unseen chars):** **`98.73%` exact character accuracy (`CER = 0.0127`)**
-- **Blind 6-Language Showdown on Unread `V/134`:** **`renaissance_italian` #1 (`PPL5 = 15.09`, `lex3 = 53.9%`, `lex4 = 40.7%`, margin `+0.5387 nats/char`** over Spanish `25.87`, Latin `26.64`, French `32.34`, Polish `41.78`, German `67.32`)
-- **Null Controls:** 1,000-permutation **`z = +20.08σ` (`BH-FDR q = 3.08 × 10⁻⁸⁹`)**; 1,000-key-shuffle **`z = +4.19σ`** (real `15.09` vs shuffled-key mean `56.03`)
-- **Recovered Historical Content (`PARTIALLY_DECRYPTED`):** Secret August 1510 intelligence report from the Florentine War Council (*Dieci di Balìa*) to Machiavelli at King Louis XII's court regarding **Pope Julius II's Venetian galleys at Civitavecchia and Torre di San Vincenzo** (`galee ve[ni]tiane erano a la Torre a San Vincenti`, `di poi a Civita`), **Genoa and the French fleet** (`in porto e da Genova`, `che la armata francese`), **Roman affairs** (`delle cose di Roma`), and the **Duke of Urbino** (`avanti hieri il Duca di Urbino ... lasciato ... guardia ... se ne torno ... per timore`). See **Plate 7** for the original 1510 manuscript photo paired side-by-side with our Polish & English translation.
+| Dispatch | Groups mapped | What can be read |
+|---|---:|---|
+| V/134 · 17 August · #2911 | 398/420 | Giovanni Girolami, news from Rome, affairs in Romagna and the Duke of Urbino’s return to Bologna. The tentative segmentation leaves 17 conjectures and five gaps. |
+| V/125 · 22 August · #2910 | 538/709 | A summary of a letter of the 18th. The phrases about sending troops are legible in part. The argument remains uncertain. |
 
----
+Both remain **PARTIALLY_DECRYPTED**. Group counts cannot establish 95% coherent word coverage. The retrospective V/136 control gives 94 edits in 473 reference characters (1 − CER = 80.13%). The 98.73% figure from EXP17 reused key examples. Neither test establishes blind accuracy.
+
+Su concessione del Ministero della Cultura / Biblioteca Nazionale Centrale di Firenze — vietata l'ulteriore riproduzione a scopo di lucro
 
 ## Wave 3 Breakthrough: Over-Clustered Sforza `R5464` Edition (`EXP14`–`EXP16`)
 
@@ -169,12 +170,18 @@ python src/cipher_lab.py --analyze --verify-nulls --target-id unsolved_nevers159
 # 2. Strictly blind multi-language decipherment with recovered key table:
 python src/cipher_lab.py --solve --benchmark-id bench_wasowicz_1662_pl --restarts 8 --steps 35000
 
-# 3. Verify all 28 unit tests (~8s):
+# 3. Verify all 46 unit tests:
 python -m unittest discover -s tests -v
 
 # 4. Reproduce the entire EXP00-EXP08 pipeline:
 python run_all.py           # full reproduction (~10 min on single CPU)
 python run_all.py --fast    # validate catalog, forensics, LMs, EXP05, tests & plates (<30s)
+
+# 5. Replay EXP18, test V/125 variants and build Plate 7:
+python -u experiments/exp18_machiavelli_1510/run.py
+python -u experiments/exp18_machiavelli_1510/variants.py
+python -u experiments/exp18_machiavelli_1510/render_plate7.py
+python -u experiments/exp08_visual_plates_monochrome_pdf_and_github/build_pdf_monograph.py
 ```
 
 ---

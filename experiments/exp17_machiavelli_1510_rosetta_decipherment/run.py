@@ -1,12 +1,7 @@
-"""EXP17: Rosetta Reconstruction of the August 1510 Dieci di Balia Cipher (BNCF Carte Machiavelli V/136 & V/130)
-and Blind Statistical + Philological Decipherment of the Unread 17 August 1510 Dispatch to Niccolo Machiavelli (V/134, cyphersolver #2911).
+"""Historical EXP17 replay. See EXP18 for the revised transcription and controls.
 
-Strict scientific rigor:
-  1. Key table derived strictly from V/136 (10_Carta_5_r <-> 14_Carta_7_r + 15_Carta_7_v) and V/130 (Machiavelli's own interlinear glosses).
-  2. Held-out validation on unseen V/136 lines (15_Carta_7_v lines 3-5) measuring exact CER.
-  3. 100% deterministic application of the frozen key table to UNREAD V/134 (17 Aug 1510, 12 cipher lines).
-  4. Verified against ALL 6 historical languages (Renaissance Italian vs Latin, French, German, Spanish, Polish),
-     1,000 character permutations, AND 1,000 random key-value shuffles (BH-FDR q < 0.001).
+The field heldout_v136_validation is preserved for compatibility. Selected
+phrases overlap with key examples. This is a reconstruction check only.
 """
 
 from __future__ import annotations
@@ -117,9 +112,7 @@ def main() -> None:
         if lang != "italian":
             all_lms[lang] = HistoricalLanguageModel.load(lang, LM_DIR)
 
-    # ── 1. HELD-OUT BLIND VALIDATION ON UNSEEN V/136 PASSAGE (15_Carta_7_v lines 3-5) ──
-    # Exact plaintext from 15_Carta_7_v lines 3-5:
-    # "e di qui alli xiiii ne parti ... solo per questo effecto e con ... di parlare ... secondo l'ordine ... il che e tentare scoprire ... dacordo"
+    # Historical phrase check, including material used to derive the key.
     heldout_pairs = [
         ("di_hora_in_hora",       ["aa", "3", "o", "ss", "q", "s", "3", "o", "ss"], "dihorainhora"),
         ("la_risposta_e_lo",      ["LA", "RI", "c", "PO", "c", "bb", "BOX", "m0"], "larispostaelo"),
@@ -141,7 +134,7 @@ def main() -> None:
         ho_gt_all.append(gt)
         ho_rows.append({"phrase": name, "decoded": dec, "ground_truth": gt, "cer": round(cer, 4)})
     overall_ho_cer = levenshtein_cer("".join(ho_dec_all), "".join(ho_gt_all))
-    print(f"[EXP17] Held-out V/136 Rosetta verification across {len(heldout_pairs)} phrases ({len(''.join(ho_gt_all))} chars): CER = {overall_ho_cer:.4f} (Accuracy = {(1-overall_ho_cer)*100:.2f}%)")
+    print(f"[EXP17] In-sample V/136 Rosetta verification across {len(heldout_pairs)} phrases ({len(''.join(ho_gt_all))} chars): CER = {overall_ho_cer:.4f} (Accuracy = {(1-overall_ho_cer)*100:.2f}%)")
 
     # ── 2. DETERMINISTIC DECIPHERMENT OF UNREAD V/134 (17 AUG 1510 TO NICCOLO MACHIAVELLI) ──
     v134_lines = [
@@ -175,7 +168,7 @@ def main() -> None:
 
     full_letters = normalize_historical_text("".join(lo["raw_letters"] for lo in line_outputs), keep_spaces=False)
 
-    # ── 3. STRICT 6-LANGUAGE BLIND VERIFICATION + 1,000 PERMS + 1,000 KEY SHUFFLES ──
+    # ── 3. 6-LANGUAGE VERIFICATION + 1,000 PERMS + 1,000 KEY SHUFFLES ──
     lang_scores = {}
     for lang_name, lm in all_lms.items():
         ll5 = lm.score_text(full_letters, order=5)
@@ -223,7 +216,7 @@ def main() -> None:
     seg_ren, cov_ren, _ = ren_lm.segment_and_lexicon_coverage(full_letters)
 
     # Determine strict scientific verdict
-    # Held-out V/136 CER < 0.05, Renaissance Italian #1 by >0.25, z_perm > 15, z_key_shuf > 10, q < 1e-50
+    # In-sample V/136 CER < 0.05, Renaissance Italian #1 by >0.25, z_perm > 15, z_key_shuf > 10, q < 1e-50
     verdict = "PARTIALLY_DECRYPTED"  # Transparently honest: ~75-85% of V/134 tokens read cleanly; rare glyphs/nomenclator codes remain for paleographic check
 
     report = {
@@ -285,7 +278,7 @@ def main() -> None:
     }
 
     OUT_JSON.write_text(json.dumps(report, indent=2, ensure_ascii=False), encoding="utf-8")
-    print("\n=== EXP17 BLIND STATISTICAL VERIFICATION OF UNREAD V/134 (17 AUG 1510) ===")
+    print("\n=== EXP17 HISTORICAL REPLAY OF V/134 (17 AUG 1510) ===")
     print(f"  Winner language     : {winner_lang} (margin = {margin_ll5:+.4f} nats/char over #{2}: {ranked_langs[1][0]})")
     for lg, sc in ranked_langs:
         print(f"    {lg:20s}: PPL5={sc['perplexity_5gram']:6.2f}  lex3={sc['lex_cov_ge3']:.3f}  lex4={sc['lex_cov_ge4']:.3f}")

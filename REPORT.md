@@ -1,4 +1,4 @@
-# Historical Cipher Decipherment Lab — Technical Report (`EXP00`–`EXP08`)
+# Historical Cipher Decipherment Lab — Technical Report (`EXP00`–`EXP18`)
 
 **Author:** Jakub Frąckiewicz · **Frozen Seed:** `20261215` · **Date:** 15 December 2026
 
@@ -6,7 +6,7 @@
 
 ## Overview
 
-This report documents the complete `EXP00`–`EXP08` experimental pipeline of `historical-cipher-decipherment-lab`. Every quantitative claim is directly reproducible from the committed JSON metrics in `experiments/exp0*/metrics.json` and `data/processed/`.
+This report documents the complete `EXP00`–`EXP18` experimental pipeline of `historical-cipher-decipherment-lab`. Every quantitative claim is directly reproducible from the committed JSON metrics in `experiments/exp0*/metrics.json` and `data/processed/`.
 
 ## EXP00 — Archival Research & Disjoint Catalog (`experiments/exp00_research_and_target_catalog/metrics.json`)
 
@@ -67,8 +67,8 @@ This report documents the complete `EXP00`–`EXP08` experimental pipeline of `h
 ## EXP07–EXP08 — CLI, Tests, Visual Plates & Monochrome Monograph
 
 - **CLI (`src/cipher_lab.py`):** Verified `--analyze`, `--solve`, `--verify-nulls` modes.
-- **Unit Tests (`tests/test_historical_ciphers_lab.py`):** **36/36 tests passing** (`compileall` clean, zero stray PDFs outside `scratch/`).
-- **Plates & Monograph:** 6 high-DPI visual plates in `assets/` (visually audited) and a 12-page strictly monochrome English academic PDF monograph [`Historical_Cipher_Decipherment_Lab_Monograph.pdf`](Historical_Cipher_Decipherment_Lab_Monograph.pdf).
+- **Unit Tests (`tests/`):** **46/46 tests passing** (`compileall` clean, zero stray PDFs outside `scratch/`).
+- **Plates & Monograph:** 7 high-DPI visual plates in `assets/` (visually audited) and a 14-page strictly monochrome English academic PDF monograph [`Historical_Cipher_Decipherment_Lab_Monograph.pdf`](Historical_Cipher_Decipherment_Lab_Monograph.pdf).
 
 ---
 
@@ -95,12 +95,27 @@ This report documents the complete `EXP00`–`EXP08` experimental pipeline of `h
 
 ---
 
-## Wave 4 Breakthrough (`EXP17`): Rosetta Decipherment of Unread 1510 Secret Dispatch to Niccolò Machiavelli (`BNCF Carte Machiavelli V/134`)
+## EXP17 and EXP18 · Carte Machiavelli, August 1510
 
-- **Target:** `Firenze, BNCF, Autografi Palatini, Carte Machiavelli V/134` (`17 August 1510`, `Dieci di Balìa → Niccolò Machiavelli`, `cyphersolver #2911` open / 0% previously worked).
-- **Rosetta Key Extraction:** Reconstructed 67-entry August 1510 *Dieci di Balìa* syllabic-homophonic key table strictly from sibling leaves `V/136` (cipher ↔ transcription) and `V/130` (Machiavelli's own interlinear hand).
-- **Held-Out Validation (`V/136`, 158 unseen chars):** **`98.73%` exact character accuracy (`CER = 0.0127`)**.
-- **Blind Verification on Unread `V/134` (`data/processed/exp17_machiavelli_1510_v134.json`):** `renaissance_italian` #1 (`PPL5 = 15.09`, `margin = +0.5387`, `lex3 = 53.9%`, `lex4 = 40.7%`), 1,000-perm **`z = +20.08σ` (`BH-FDR q = 3.08e-89`)**, 1,000-key-shuffle **`z = +4.19σ`** (real `15.09` vs `56.03`), verdict **`PARTIALLY_DECRYPTED`**.
-- **Plate 7:** [`assets/plate7_machiavelli_1510_v134_decipherment.png`](assets/plate7_machiavelli_1510_v134_decipherment.png) pairs the full-resolution 1510 BNCF manuscript scan side-by-side with the verified key and Polish/English diplomatic translation.
-- **Unit Tests:** **38/38 passing** (`compileall` clean).
+**Revision of the earlier claim.** The [EXP17 output](data/processed/exp17_machiavelli_1510_v134.json) preserves the 67-entry experiment. Its 158-character phrase check includes `a nocte` and `di hora in hora`, both used as evidence in the key. We withdraw the description of that 98.73% score as blind validation. The historical permutation and shuffled-key results apply only to the EXP17 transcription. They do not measure intelligible words.
 
+**Reconstruction.** [EXP18](experiments/exp18_machiavelli_1510/run.py) compiles 72 provisional values from [aligned segments](experiments/exp18_machiavelli_1510/anchors.txt) in V/136 and V/130. Every label has one expansion. The decoder rejects conflicting anchors and retains doubts in brackets. Labels were reassigned after image comparison. For example, `tt` gives *ro* and `hash` gives *sa*. The manual grouping can still be wrong. [Plate 7](assets/plate7_machiavelli_1510_v134_decipherment.png) shows all 1,129 groups in order.
+
+**Local control.** The retrospective [V/136 comparison](experiments/exp18_machiavelli_1510/control.txt) uses three spans outside the aligned key examples. The clear copy is discontinuous and both sides were visible. No prospective registry timestamp exists. Each unknown group costs one question mark in the prediction. The edit distance also penalizes differences of spelling and omissions.
+
+| V/136 5r | Reference characters | Edit distance | Unknown groups |
+|---|---:|---:|---:|
+| 9b–11a | 137 | 32 | 11 |
+| 12b–14a | 142 | 16 | 8 |
+| 16b–18a | 194 | 46 | 13 |
+| **Total** | **473** | **94** | **32** |
+
+The pooled CER is 19.87% (1 − CER = 80.13%). The 98% target remains unmet. [Machine-readable results](data/processed/exp18_machiavelli_1510.json).
+
+**V/134 (#2911), 17 August.** Line 2a gives *Giovanni Girolami*, supported by [Le opere, VI, p. 72](https://resources.warburg.sas.ac.uk/pdf/hnh3000b2480588v6.pdf#page=81) and [p. 76](https://resources.warburg.sas.ac.uk/pdf/hnh3000b2480588v6.pdf#page=85). Line 7 separates Rome from Romagna. Lines 8–9 give *tre mila cinquecento fanti* and *se ne torno in Bologna*. Of 420 groups, 22 remain flagged. Even under the tentative minimum gap sizes, only 130 of 154 Italian positions (84.4%) are unmarked. This counts editorial tokens, including fragments, and cannot certify a reading.
+
+**V/125 (#2910), 22 August.** The clear heading refers to a letter of the 18th. The subscription gives the 22nd, consistent with the [covering dispatch, pp. 76–78](https://resources.warburg.sas.ac.uk/pdf/hnh3000b2480588v6.pdf#page=85). The unchanged key leaves 171 of 709 groups unresolved. The 17 lines contain phrases such as *mandare le genti*. The extent of 45 gaps is unknown. A [supplementary test](experiments/exp18_machiavelli_1510/variants.py) examined 11 frequent unresolved labels with two Italian language models, two statistics and 9,999 randomizations. None of the [44 comparisons](data/processed/exp18_variant_checks.json) passed a corrected 0.05 threshold. No value was promoted.
+
+Both documents remain **PARTIALLY_DECRYPTED**. The [review package](docs/cyphersolver_submission_machiavelli_1510.md) lists the evidence, readings and translations. The [doubt log](docs/NOTES.md) locates every unresolved label. The next useful evidence would be an independent collation of the ambiguous strokes and a fresh, prospectively reserved control.
+
+Su concessione del Ministero della Cultura / Biblioteca Nazionale Centrale di Firenze — vietata l'ulteriore riproduzione a scopo di lucro

@@ -59,13 +59,10 @@ on Public Domain prose (raw corpus files are excluded from git via `.gitignore`)
   `File:Simonetta decrypting rules.JPG` (CC BY-SA 3.0).
 - Copiale Cipher Manuscript (ca. 1740s, pp. 16-17): Wikimedia Commons
   `File:Copiale-cipher09s.png` (Public Domain).
-- Niccolò Machiavelli 1510 Diplomatic Archive (Plate 7): Biblioteca Nazionale
-  Centrale di Firenze (BNCF), Autografi Palatini, Carte Machiavelli V/134
-  (`BNCF0003856982`, 17 August 1510; Rosetta sibling leaves V/136 `BNCF0003856990`,
-  `BNCF0003856994-95` and V/130 `BNCF0003856958`), served openly via
-  `teca.bncf.firenze.sbn.it`. Su concessione del Ministero della Cultura / BNCF —
-  non-commercial scholarly research reproduction; vietata l'ulteriore riproduzione
-  a scopo di lucro.
+- BNCF, Autografi Palatini, Carte Machiavelli (EXP17–18, Plate 7).
+  V/124, V/125, V/130, V/134, V/135 and V/136. See the edition in docs/
+  for the image identifiers and links. Plate 7 visualizes transcription data.
+  Su concessione del Ministero della Cultura / Biblioteca Nazionale Centrale di Firenze — vietata l'ulteriore riproduzione a scopo di lucro
 - Provenance note on DECODE R5463/R5464/R5465 (`ASMi Carteggio Sforzesco scat. 1597
   nos. 163-165`): automated glyph cluster transcriptions originate from
   `dbourdeau/cyphersolver` (MIT License); prior independent partial ciphertext-only
