@@ -17,7 +17,7 @@ EXP_DIR = pathlib.Path(__file__).resolve().parent
 
 
 def main() -> None:
-    for script in ("render_plates.py", "build_pdf_monograph.py"):
+    for script in ("render_plates.py", "render_plate4.py", "build_pdf_monograph.py"):
         proc = subprocess.run([sys.executable, str(EXP_DIR / script)], capture_output=True, text=True, timeout=120)
         print(proc.stdout)
         if proc.returncode != 0:

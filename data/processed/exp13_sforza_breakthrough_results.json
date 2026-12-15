@@ -1,0 +1,679 @@
+{
+  "experiment": "exp13_sforza_r5463_r5464_edition",
+  "seed": 20261215,
+  "targets": [
+    {
+      "id": "sforza_R5463_q63",
+      "archive": "ASMi Carteggio Sforzesco cart. 1597, DECODE R5463 (15th c. Milanese Chancery — previously UNREAD)",
+      "n_tokens": 1372,
+      "vocab_size": 50,
+      "ioc": 0.0275,
+      "verdict": "PARTIALLY_DECRYPTED",
+      "best_language": "italian",
+      "second_language": "french",
+      "language_margin": 0.3161,
+      "wrong_language_z": 2.47,
+      "matched_noise_control": {
+        "noise_ppl5": 25.95,
+        "noise_ll5": -3.25619,
+        "noise_lex4": 0.1181,
+        "dLL_over_noise": 0.4584,
+        "dLex4_over_noise": 0.2165
+      },
+      "best_language_details": {
+        "language": "italian",
+        "ll5_per_char": -2.79783,
+        "ppl5": 16.409,
+        "selection_score": -2.08543,
+        "lex3": 0.5793,
+        "lex4": 0.3346,
+        "lex5": 0.1579,
+        "z_perm": 22.84,
+        "p_norm": 9.118e-116,
+        "locked_top5_consensus": 43,
+        "locked_sample": [
+          [
+            "s00",
+            "a",
+            5,
+            86
+          ],
+          [
+            "s01",
+            "r",
+            5,
+            72
+          ],
+          [
+            "s02",
+            "i",
+            5,
+            70
+          ],
+          [
+            "s03",
+            "r",
+            5,
+            69
+          ],
+          [
+            "s04",
+            "t",
+            5,
+            47
+          ],
+          [
+            "s05",
+            "e",
+            5,
+            46
+          ],
+          [
+            "s06",
+            "c",
+            5,
+            43
+          ],
+          [
+            "s07",
+            "o",
+            5,
+            43
+          ],
+          [
+            "s08",
+            "e",
+            5,
+            42
+          ],
+          [
+            "s09",
+            "s",
+            5,
+            42
+          ],
+          [
+            "s10",
+            "n",
+            5,
+            37
+          ],
+          [
+            "s11",
+            "e",
+            5,
+            36
+          ],
+          [
+            "s12",
+            "o",
+            5,
+            35
+          ],
+          [
+            "s13",
+            "i",
+            5,
+            34
+          ],
+          [
+            "s14",
+            "e",
+            5,
+            34
+          ],
+          [
+            "s15",
+            "l",
+            5,
+            32
+          ],
+          [
+            "s16",
+            "n",
+            5,
+            31
+          ],
+          [
+            "s17",
+            "s",
+            5,
+            29
+          ],
+          [
+            "s18",
+            "i",
+            5,
+            29
+          ],
+          [
+            "s19",
+            "h",
+            5,
+            28
+          ]
+        ],
+        "null_symbols": [
+          "s36",
+          "s44",
+          "s47"
+        ],
+        "crib_hits": [
+          "anno",
+          "perche"
+        ],
+        "long_words_ge6": [
+          "anonimo",
+          "pianura",
+          "perche",
+          "desideroso",
+          "mestier",
+          "perche",
+          "operar",
+          "inteso",
+          "errore",
+          "regola",
+          "trenta",
+          "chiodo",
+          "honest",
+          "intendere",
+          "diritta"
+        ],
+        "best_readable_spans": [
+          {
+            "pos_word": 432,
+            "good_ge4_ratio": 0.588,
+            "text": "c el errore de it par suo o l chi dice che gliel regola credi time"
+          },
+          {
+            "pos_word": 284,
+            "good_ge4_ratio": 0.587,
+            "text": "o a c ill arca ria reno come di no certo darlo ss poi m eaves"
+          },
+          {
+            "pos_word": 460,
+            "good_ge4_ratio": 0.58,
+            "text": "trenta r anno chiodo eam ester o non gi iii di mani rane to ne ni"
+          },
+          {
+            "pos_word": 312,
+            "good_ge4_ratio": 0.571,
+            "text": "a perche o en es c rio arr operar tre on poco pio diss lici less"
+          },
+          {
+            "pos_word": 536,
+            "good_ge4_ratio": 0.535,
+            "text": "miss honest o modo pe o intendere pio co te l r g er li ei"
+          },
+          {
+            "pos_word": 64,
+            "good_ge4_ratio": 0.535,
+            "text": "a alti si modi o mar perche co d nosco chi a v real mar ti"
+          }
+        ],
+        "full_segmented_text": "mo e pesa s ch an ne n tonio se tr li i il mi dose i tar it anonimo api to ardi l sta le armi ci ci a arno t s la vi arco e pianura l le in par a e ti ci pan retto il a r poi ha r suo a ti anche me h l don ai tar a alti si modi o mar perche co d nosco chi a v real mar ti sing il ara v m c n te per to stava r ho mar rii tan ss ch el si da nor e e desideroso i m p a ven di a reso el mestier ode si d r arr ei op a vi man pero o e dire la r etc el lenti an soar pl i per dan re cosa sur art an ne d t mar to g mar ss i mai a magni ti co io et staro pan tr ell diana e ho tar n ti o sai g ho che non me e par ria n va o si o i us l ti i is sara r lo in armi i e si man par r te de a se ne parlo to a vece o its l che spero re ce ier eh r del i el er arto in sul d n arr i op n ti e star g a ne seri an tito ti ello che arm o sia a io e ti si le pe o o i e man n do in arli era r s c r i p tar in si o e a van leg ieri si mar o a c ill arca ria reno come di no certo darlo ss poi m eaves c rii a to pesa e di e tan me deep ma a perche o en es c rio arr operar tre on poco pio diss lici less me r di est la ni i a ro e dar s rie t per to nel misto ero senta re cord o di del men e se che o e io s la li an ti e so er cit arr e on s c roi e re an sali in si d rance r tito can n do io come o e ho di c to che non ce regi la r in cari arr le sen ond tele haro li inteso mar sol om per long a rete r cit arti one let per i en ti arde c ogn st c el errore de it par suo o l chi dice che gliel regola credi time ch re ss li i si su an n a r le trenta r anno chiodo eam ester o non gi iii di mani rane to ne ni re suo la le pe dice i co che so han near n tonio da paro i a han certe re dole ond c r i p top re suoi ii ed or s arti o ed er let a o an c to c hull a e sa r ci art oar n cor an i e de rea miss honest o modo pe o intendere pio co te l r g er li ei se e a e a o i e e e ss v sa a ave v diritta ti r rio i a",
+        "key_table": {
+          "s00": "a",
+          "s01": "r",
+          "s02": "i",
+          "s03": "r",
+          "s04": "t",
+          "s05": "e",
+          "s06": "c",
+          "s07": "o",
+          "s08": "e",
+          "s09": "s",
+          "s10": "n",
+          "s11": "e",
+          "s12": "o",
+          "s13": "i",
+          "s14": "e",
+          "s15": "l",
+          "s16": "n",
+          "s17": "s",
+          "s18": "i",
+          "s19": "h",
+          "s20": "t",
+          "s21": "p",
+          "s22": "n",
+          "s23": "e",
+          "s24": "o",
+          "s25": "d",
+          "s26": "m",
+          "s27": "l",
+          "s28": "a",
+          "s29": "m",
+          "s30": "a",
+          "s31": "o",
+          "s32": "c",
+          "s33": "d",
+          "s34": "a",
+          "s35": "o",
+          "s36": "NULL",
+          "s37": "l",
+          "s38": "i",
+          "s39": "i",
+          "s40": "v",
+          "s41": "g",
+          "s42": "s",
+          "s43": "d",
+          "s44": "NULL",
+          "s45": "p",
+          "s46": "a",
+          "s47": "NULL",
+          "s48": "u",
+          "s49": "t"
+        },
+        "bh_fdr_q": 5.471e-115
+      },
+      "all_6_languages": {
+        "italian": {
+          "ppl5": 16.409,
+          "ll5": -2.79783,
+          "selection_score": -2.08543,
+          "lex3": 0.5793,
+          "lex4": 0.3346,
+          "z_perm": 22.84,
+          "bh_fdr_q": 5.471e-115,
+          "locked_top5": 43
+        },
+        "french": {
+          "ppl5": 17.586,
+          "ll5": -2.86711,
+          "selection_score": -2.40154,
+          "lex3": 0.3962,
+          "lex4": 0.2128,
+          "z_perm": 21.654,
+          "bh_fdr_q": 8.43e-104,
+          "locked_top5": 14
+        },
+        "latin": {
+          "ppl5": 17.052,
+          "ll5": -2.83627,
+          "selection_score": -2.42002,
+          "lex3": 0.4198,
+          "lex4": 0.1684,
+          "z_perm": 20.155,
+          "bh_fdr_q": 1.814e-90,
+          "locked_top5": 15
+        },
+        "spanish": {
+          "ppl5": 17.591,
+          "ll5": -2.86739,
+          "selection_score": -2.43017,
+          "lex3": 0.3743,
+          "lex4": 0.1991,
+          "z_perm": 19.521,
+          "bh_fdr_q": 4.409e-85,
+          "locked_top5": 15
+        },
+        "german": {
+          "ppl5": 18.154,
+          "ll5": -2.8989,
+          "selection_score": -2.46231,
+          "lex3": 0.3885,
+          "lex4": 0.1939,
+          "z_perm": 19.178,
+          "bh_fdr_q": 2.81e-82,
+          "locked_top5": 14
+        },
+        "polish": {
+          "ppl5": 24.461,
+          "ll5": -3.19709,
+          "selection_score": -2.80379,
+          "lex3": 0.4057,
+          "lex4": 0.1561,
+          "z_perm": 21.583,
+          "bh_fdr_q": 2.57e-103,
+          "locked_top5": 13
+        }
+      },
+      "runtime_sec": 181.6
+    },
+    {
+      "id": "sforza_R5464_h64",
+      "archive": "ASMi Carteggio Sforzesco cart. 1597, DECODE R5464 (15th c. Milanese Chancery — previously 27% partial)",
+      "n_tokens": 3160,
+      "vocab_size": 60,
+      "ioc": 0.0205,
+      "verdict": "PARTIALLY_DECRYPTED",
+      "best_language": "italian",
+      "second_language": "german",
+      "language_margin": 0.1888,
+      "wrong_language_z": 1.63,
+      "matched_noise_control": {
+        "noise_ppl5": 32.528,
+        "noise_ll5": -3.4821,
+        "noise_lex4": 0.1291,
+        "dLL_over_noise": 0.4859,
+        "dLex4_over_noise": 0.1327
+      },
+      "best_language_details": {
+        "language": "italian",
+        "ll5_per_char": -2.99622,
+        "ppl5": 20.01,
+        "selection_score": -2.44137,
+        "lex3": 0.4476,
+        "lex4": 0.2618,
+        "lex5": 0.1216,
+        "z_perm": 26.363,
+        "p_norm": 1.839e-153,
+        "locked_top5_consensus": 40,
+        "locked_sample": [
+          [
+            "s00",
+            "o",
+            5,
+            133
+          ],
+          [
+            "s01",
+            "e",
+            5,
+            133
+          ],
+          [
+            "s02",
+            "i",
+            5,
+            123
+          ],
+          [
+            "s03",
+            "t",
+            5,
+            98
+          ],
+          [
+            "s04",
+            "e",
+            5,
+            93
+          ],
+          [
+            "s05",
+            "r",
+            5,
+            90
+          ],
+          [
+            "s06",
+            "i",
+            5,
+            83
+          ],
+          [
+            "s07",
+            "a",
+            5,
+            81
+          ],
+          [
+            "s08",
+            "i",
+            5,
+            78
+          ],
+          [
+            "s09",
+            "a",
+            5,
+            74
+          ],
+          [
+            "s10",
+            "e",
+            5,
+            73
+          ],
+          [
+            "s11",
+            "s",
+            5,
+            73
+          ],
+          [
+            "s12",
+            "o",
+            4,
+            68
+          ],
+          [
+            "s13",
+            "c",
+            5,
+            68
+          ],
+          [
+            "s15",
+            "r",
+            5,
+            65
+          ],
+          [
+            "s16",
+            "s",
+            5,
+            60
+          ],
+          [
+            "s17",
+            "m",
+            5,
+            60
+          ],
+          [
+            "s18",
+            "a",
+            5,
+            60
+          ],
+          [
+            "s19",
+            "l",
+            5,
+            59
+          ],
+          [
+            "s20",
+            "o",
+            5,
+            58
+          ]
+        ],
+        "null_symbols": [
+          "s39",
+          "s40"
+        ],
+        "crib_hits": [
+          "lega"
+        ],
+        "long_words_ge6": [
+          "idioti",
+          "ragione",
+          "sperare",
+          "person",
+          "desiderio",
+          "liscia",
+          "succia",
+          "misera",
+          "fendere",
+          "settima",
+          "informato",
+          "nostro",
+          "pensare",
+          "secret",
+          "fidato",
+          "aspect",
+          "mandato",
+          "ferire",
+          "ragiona",
+          "parole",
+          "tornata",
+          "molesta",
+          "respect",
+          "niente"
+        ],
+        "best_readable_spans": [
+          {
+            "pos_word": 980,
+            "good_ge4_ratio": 0.674,
+            "text": "ed nostro sieno ridi o lara e me so al seni a atta asta san c"
+          },
+          {
+            "pos_word": 356,
+            "good_ge4_ratio": 0.633,
+            "text": "do l li sino lieto person ad di gent tese lo orti del atro au in"
+          },
+          {
+            "pos_word": 1320,
+            "good_ge4_ratio": 0.614,
+            "text": "a tornata umil a non fo se molesta un g a rendo di fors a a"
+          },
+          {
+            "pos_word": 888,
+            "good_ge4_ratio": 0.6,
+            "text": "r ell sia tenea utile se ti e e mare prima la o el unta loro"
+          },
+          {
+            "pos_word": 1244,
+            "good_ge4_ratio": 0.564,
+            "text": "a de parole me d re come dead nere ne in a orma to c t"
+          },
+          {
+            "pos_word": 664,
+            "good_ge4_ratio": 0.538,
+            "text": "i se e la no facci on uo i rete lega amor o ma stan ou"
+          }
+        ],
+        "full_segmented_text": "si o en ti e a e ne io o o i si u or seno atee ci i ero elice do e e si c ni iii ci li is si io ne de old i on u tra ti cio li r mi idioti o e a es c r i u e lei c ni cos neo i ita reo to ei e p i co o a el ci pen li rio i negra ei in i ten u i ei io ser it ren lo piu o t a e io io e no o come e li i cu o ai to it tu ad la io ire a to lo on io o lo seri ir torra re t ti tear act o pas mi ii ti ria a o o ieri te o ci or ni eu on r a molt ti o nell orto r cui a la r on p isn ti si ti ore se tu er st in elice a and ali la di c cio l ti er se en re di si sa rito amici ci at in i urli ai ti e li e e ne ii an er cat io ne deaf iii u i per ad o en n l li lei rotti in gli tien m ti a e el sia o cu r st i con a la r in i mi est torna di sposi ci it in e for sali it t il me la li ir io et te e e mole i e ragione sei rie ir ad rat i e de si misti si ci it ne e ni de rio l la r si miri t a dai on t panca ed ci en ti de u en ire de p rii ser ti ali gain ti i e eri it n a se e sa del in t a till al n parti ci p et n d du c c la mi i peu ire od lo o lo ire di sperare se nell su d te noi ape do l li sino lieto person ad di gent tese lo orti del atro au in ir it ire p ire la seri ii ren u i io e iii e coin iti a ses il sa a ii e se a farei m tr i si salio ci er ci i se si io io i al mo uo casi i dar i pure agi ti ne uo le pio ei air o e re e se iii di ii pe to si i up r r i poni ci on ti no e o as ti e la o ad as cet iii si e li ii so e ni del o a o ti m da li denti si o a se ou o le e par an i cani ci ii lo l me pare se si ara e tract o i a ai fact n as cu on io e ser certa muri to iti c te p a de re cose sei do l ti desiderio lo o od un mi au on r al no co a a mise la sa ore ier e e al ii end o al ii a e or il e dan ci i ren ce i u d add st mi ni i e near ei to eri c ti r c in nin stiam e nei erri ca iti a me lo a dita u on tu la se si ice se pl d n r in o e mo don io t a ind t sa on tolse io io tr il oca e er in i a e ren t tai o ier pone c re tr d la it ero o in lit sol n so mai en io la u e se po marca cio ne act o del etsi i se e la no facci on uo i rete lega amor o ma stan ou a in ti di e en ti ausi a r liscia cut el n succia m tan ni or i a e se rei ei or n ci s loro ma de si misera i ai u reo io tu ti esci i il c in di ma gi or p rude n ci i an r il i e a fa t st en tiro n pro li r i scesi ci e in te di e e te ii a e de fensi one si sta ci i ci rio al cieli a se o aire se c re ci a fin c in cut iii i oar era e a rat au le se di e tr t de m la ro le o el n cura e arte de e et it li g a ti on i del on fendere e e adice ed sa ten la rio t d sui nel e lenti am ser c ro u au l p ire settima e se tre re can ton se fa riani an i st se ce m ti er d n n n ca e la in po si so e la uo l unta si e ma cio li la r ell sia tenea utile se ti e e mare prima la o el unta loro al r do do ro cen curi ne no a lor ni a o del ir era ren l te col at lo er co unita da f r r se u a lei m pare se sei do sia e lo e el so is all le and e o o i ara maid er sto sia cert an naso note ne informato de da o io l un ci ad ed re nol c ed nostro sieno ridi o lara e me so al seni a atta asta san c tai noi e li e en ti an lor a mis por il n sole e m in al ne cos ed ro o i a nei io reel utili da si ci irta se d stato su oca e ti am me ad ne doue ce sia lo oro i a rio in mie rese de n se ne au l cuna noi a pur ti ti o la r ita in as to caso la r ni pensare a a reso a c li la i a non eu are des c li pure a la no a sei are secret i a si ai fidato al una parte al altra in io l r meno uo de si d l s r me u i si tar e fire de io e ren ti a un li creda al peso i in fare p s cio cio in imo io la ria od in dio e oar a o i e ser dan aspect aria d r i co ira o nomi e o i a si sopra si ti ti ca iron ali cent ti a io o l un coi es el re spero sian ti ci pari te no o da o ora sai al ai ria mandato i io l untie re pier n fe dig e ai e a poco e se le ferire a ad au de en go i m tu c c ti di ragiona in mia a de parole me d re come dead nere ne in a orma to c t le ci i a o l ss e o are io au ti dei ne cesar io ma e sermo ii en u to a ci la no a poi an m da mo o an a po le a cu si me pare o i fo sen l riso g nol te i ita cio a da si i a tornata umil a non fo se molesta un g a rendo di fors a a da fu se coro pome must r a cui on g an respect od ed rea e nel ai ieri a fact o poco ca son a in la u fare niente d do ro e o se l t par era un al io en gi mie ne ne mi m man mare e an io rito el n ai e arca meno ne m mo e di man ma men t de n al u l del e o mi de ir te tu mira i m mo al n r dei op lo e ill l p",
+        "key_table": {
+          "s00": "o",
+          "s01": "e",
+          "s02": "i",
+          "s03": "t",
+          "s04": "e",
+          "s05": "r",
+          "s06": "i",
+          "s07": "a",
+          "s08": "i",
+          "s09": "a",
+          "s10": "e",
+          "s11": "s",
+          "s12": "o",
+          "s13": "c",
+          "s14": "t",
+          "s15": "r",
+          "s16": "s",
+          "s17": "m",
+          "s18": "a",
+          "s19": "l",
+          "s20": "o",
+          "s21": "c",
+          "s22": "l",
+          "s23": "r",
+          "s24": "n",
+          "s25": "a",
+          "s26": "d",
+          "s27": "i",
+          "s28": "n",
+          "s29": "n",
+          "s30": "u",
+          "s31": "i",
+          "s32": "a",
+          "s33": "o",
+          "s34": "e",
+          "s35": "i",
+          "s36": "i",
+          "s37": "s",
+          "s38": "n",
+          "s39": "NULL",
+          "s40": "NULL",
+          "s41": "p",
+          "s42": "d",
+          "s43": "u",
+          "s44": "e",
+          "s45": "e",
+          "s46": "l",
+          "s47": "a",
+          "s48": "l",
+          "s49": "t",
+          "s50": "i",
+          "s51": "i",
+          "s52": "d",
+          "s53": "n",
+          "s54": "e",
+          "s55": "f",
+          "s56": "m",
+          "s57": "r",
+          "s58": "p",
+          "s59": "g"
+        },
+        "bh_fdr_q": 1.103e-152
+      },
+      "all_6_languages": {
+        "italian": {
+          "ppl5": 20.01,
+          "ll5": -2.99622,
+          "selection_score": -2.44137,
+          "lex3": 0.4476,
+          "lex4": 0.2618,
+          "z_perm": 26.363,
+          "bh_fdr_q": 1.103e-152,
+          "locked_top5": 40
+        },
+        "german": {
+          "ppl5": 21.772,
+          "ll5": -3.08064,
+          "selection_score": -2.63015,
+          "lex3": 0.3699,
+          "lex4": 0.2104,
+          "z_perm": 23.9,
+          "bh_fdr_q": 3.048e-126,
+          "locked_top5": 32
+        },
+        "spanish": {
+          "ppl5": 22.621,
+          "ll5": -3.11889,
+          "selection_score": -2.71259,
+          "lex3": 0.3827,
+          "lex4": 0.1734,
+          "z_perm": 22.946,
+          "bh_fdr_q": 1.215e-116,
+          "locked_top5": 32
+        },
+        "french": {
+          "ppl5": 21.628,
+          "ll5": -3.07401,
+          "selection_score": -2.76288,
+          "lex3": 0.3122,
+          "lex4": 0.1264,
+          "z_perm": 22.342,
+          "bh_fdr_q": 8.586e-111,
+          "locked_top5": 20
+        },
+        "latin": {
+          "ppl5": 22.523,
+          "ll5": -3.11453,
+          "selection_score": -2.76407,
+          "lex3": 0.3618,
+          "lex4": 0.139,
+          "z_perm": 21.896,
+          "bh_fdr_q": 1.419e-106,
+          "locked_top5": 10
+        },
+        "polish": {
+          "ppl5": 33.786,
+          "ll5": -3.52005,
+          "selection_score": -3.22134,
+          "lex3": 0.3269,
+          "lex4": 0.1123,
+          "z_perm": 24.221,
+          "bh_fdr_q": 2.008e-129,
+          "locked_top5": 8
+        }
+      },
+      "runtime_sec": 317.5
+    }
+  ]
+}

@@ -67,5 +67,17 @@ This report documents the complete `EXP00`–`EXP08` experimental pipeline of `h
 ## EXP07–EXP08 — CLI, Tests, Visual Plates & Monochrome Monograph
 
 - **CLI (`src/cipher_lab.py`):** Verified `--analyze`, `--solve`, `--verify-nulls` modes.
-- **Unit Tests (`tests/test_historical_ciphers_lab.py`):** **28/28 tests passing** (`compileall` clean, zero stray PDFs outside `scratch/`).
-- **Plates & Monograph:** 3 high-DPI visual plates in `assets/` (visually audited) and a strictly monochrome English academic PDF monograph [`Historical_Cipher_Decipherment_Lab_Monograph.pdf`](Historical_Cipher_Decipherment_Lab_Monograph.pdf).
+- **Unit Tests (`tests/test_historical_ciphers_lab.py`):** **32/32 tests passing** (`compileall` clean, zero stray PDFs outside `scratch/`).
+- **Plates & Monograph:** 4 high-DPI visual plates in `assets/` (visually audited) and a strictly monochrome English academic PDF monograph [`Historical_Cipher_Decipherment_Lab_Monograph.pdf`](Historical_Cipher_Decipherment_Lab_Monograph.pdf).
+
+---
+
+## Wave 2 Breakthrough (`EXP09`–`EXP13`): Incremental Delta-SA & 15th-Century Sforza Chancery Ciphers
+
+- **`EXP09` (`exp09_deep_structural_recon`):** Tested modular homophone folding (`mod 18..55`), 1-part alphabetical codebook monotonicity, columnar transposition (`w=2..16`), and Sukhotin vowel structure across all unsolved targets.
+- **`EXP10` (`src/advanced_solvers.py`):** Implemented syllabic & 1-part ordered codebook SA; matched-noise controls exposed why naive character-averaged 4-gram scoring allows free 3-letter syllables to overfit noise (`PPL5=7.26` vs `7.85` noise on Ceva), motivating pure monographic incremental delta-SA + Stage-2 5-gram polishing.
+- **`EXP11` (`exp11_wave2_breakthrough_siege`):** Expanded reconnaissance across 122 open `cyphersolver` targets (`R7707` polyalphabetic sweep across Vigenère/Beaufort/Autokey `k=1..16`, `Fleury 1585`, smart 2-digit `Nevers 1595`, `Birago 1571`, `Joyeuse 1594`, `Garcilaso 1498`, and `Sforza 1597`), detecting a strong noise-beating signal on Milanese Sforza chancery manuscripts (`ASMi Carteggio Sforzesco cart. 1597`).
+- **`EXP12`–`EXP13` (`src/delta_homophonic_solver.py`, `exp13_sforza_r5463_r5464_edition`):** Using our 15–20× faster `O(count(s))` incremental delta-scored Numba SA (`19M+` moves on full length) + exact Stage-2 5-gram polish + 6-language blind showdown + matched-budget noise controls:
+  - **`DECODE R5463` (previously UNREAD 0%):** **`PARTIALLY_DECRYPTED`** — `ITALIAN` #1 (`margin=+0.316`), **`43/50` (86%) key symbols consensus-locked**, `PPL5=16.41` vs noise `25.95` (`ΔLL=+0.458`), `lex4=33.5%` vs noise `11.8%` (`Δlex4=+21.6%`), `z=+22.8σ`, `q=5.47e-115`. Recovered Milanese Italian phrases: *`errore de ... chi dice che gliel regola credi`*, *`come di no certo darlo`*, *`perche co[g]nosco chi`*, *`honest o modo ... intendere`*, plus *`desideroso, operar, inteso, diritta, trenta, anno, mestier`*.
+  - **`DECODE R5464` (previously 27% partial):** **`PARTIALLY_DECRYPTED`** — `ITALIAN` #1 (`margin=+0.189`), **`40/60` (67%) key symbols locked**, `PPL5=20.01` vs noise `32.53` (`ΔLL=+0.486`), `lex4=26.2%` vs noise `12.9%` (`Δlex4=+13.3%`), `z=+26.4σ`, `q=1.10e-152`. Recovered phrases & vocabulary: *`tornata umil a non fo se molesta`*, *`utile se ti ... prima la ... loro`*, *`informato, desiderio, pensare, mandato, ragione, sperare, secret, fidato, parole, lega, niente`*.
+

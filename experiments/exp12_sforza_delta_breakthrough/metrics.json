@@ -1,0 +1,1516 @@
+{
+  "experiment": "exp12_sforza_delta_breakthrough",
+  "seed": 20261215,
+  "runtime_sec": 772.35,
+  "verdict_counts": {
+    "SOLVED": 0,
+    "PARTIALLY_DECRYPTED": 1,
+    "UNBROKEN": 13
+  },
+  "results": [
+    {
+      "id": "sforza_R5464_x64_60",
+      "archive": "ASMi Cart. Sforzesco 1597, DECODE R5464 (x64_60)",
+      "language": "italian",
+      "n_tokens": 3160,
+      "vocab_size": 60,
+      "ioc": 0.02685,
+      "verdict": "UNBROKEN",
+      "ppl5": 21.253,
+      "noise_ppl5": 33.642,
+      "dLL_over_noise": 0.4593,
+      "lex3": 0.4269,
+      "lex4": 0.219,
+      "noise_lex4": 0.1383,
+      "dLex4_over_noise": 0.0807,
+      "z_perm": 24.721,
+      "p_norm": 3.196e-135,
+      "locked_top5_consensus_count": 32,
+      "locked_top5_sample": [
+        [
+          "s00",
+          "o",
+          5,
+          194
+        ],
+        [
+          "s01",
+          "s",
+          5,
+          134
+        ],
+        [
+          "s02",
+          "e",
+          4,
+          128
+        ],
+        [
+          "s03",
+          "i",
+          5,
+          119
+        ],
+        [
+          "s04",
+          "l",
+          5,
+          117
+        ],
+        [
+          "s06",
+          "n",
+          5,
+          113
+        ],
+        [
+          "s07",
+          "a",
+          5,
+          112
+        ],
+        [
+          "s08",
+          "a",
+          5,
+          110
+        ],
+        [
+          "s09",
+          "t",
+          5,
+          102
+        ],
+        [
+          "s11",
+          "r",
+          5,
+          91
+        ],
+        [
+          "s12",
+          "e",
+          5,
+          88
+        ],
+        [
+          "s13",
+          "r",
+          5,
+          88
+        ],
+        [
+          "s14",
+          "e",
+          5,
+          85
+        ],
+        [
+          "s15",
+          "i",
+          5,
+          77
+        ],
+        [
+          "s16",
+          "a",
+          5,
+          72
+        ],
+        [
+          "s17",
+          "i",
+          4,
+          71
+        ],
+        [
+          "s18",
+          "c",
+          4,
+          68
+        ],
+        [
+          "s20",
+          "m",
+          5,
+          68
+        ],
+        [
+          "s24",
+          "p",
+          5,
+          47
+        ],
+        [
+          "s25",
+          "u",
+          4,
+          46
+        ]
+      ],
+      "null_symbols": [],
+      "diplomatic_crib_hits": [
+        "roma"
+      ],
+      "long_words_ge6_sample": [
+        "tornare",
+        "sperare",
+        "persona",
+        "parole",
+        "impero",
+        "nostro",
+        "pensar",
+        "mandato"
+      ],
+      "segmented_excerpt_500": "ti o t si e to esti u u ei sa ho it e no ai etc ii ero o da col o e e si cui api c ad un ni stia one no e pl i e su era ti cio di omai da e in a te i es c r i u e rea c n a cos le o e e it are e ne e e e p i co ogn ed ce p non li ai e e so era te i si il su io ii e stia ti d n d t piu o t a eu e a el no o com el di echo a e atti ii calda e e un roi se de e si o ero sor i un s n tornare ii ai tar act om as mia it in a e a op a eri e et ci orna t ho eu r a molti no so altre nor ch a al ai on pas l",
+      "key_table": {},
+      "runtime_sec": 76.9,
+      "bh_fdr_q": 2.237e-134
+    },
+    {
+      "id": "sforza_R5464_x64_60",
+      "archive": "ASMi Cart. Sforzesco 1597, DECODE R5464 (x64_60)",
+      "language": "latin",
+      "n_tokens": 3160,
+      "vocab_size": 60,
+      "ioc": 0.02685,
+      "verdict": "UNBROKEN",
+      "ppl5": 21.744,
+      "noise_ppl5": 35.962,
+      "dLL_over_noise": 0.5031,
+      "lex3": 0.332,
+      "lex4": 0.1611,
+      "noise_lex4": 0.1019,
+      "dLex4_over_noise": 0.0592,
+      "z_perm": 22.883,
+      "p_norm": 3.44e-116,
+      "locked_top5_consensus_count": 14,
+      "locked_top5_sample": [
+        [
+          "s01",
+          "n",
+          4,
+          134
+        ],
+        [
+          "s03",
+          "i",
+          4,
+          119
+        ],
+        [
+          "s05",
+          "i",
+          4,
+          115
+        ],
+        [
+          "s06",
+          "s",
+          5,
+          113
+        ],
+        [
+          "s10",
+          "i",
+          4,
+          101
+        ],
+        [
+          "s14",
+          "e",
+          4,
+          85
+        ],
+        [
+          "s17",
+          "i",
+          4,
+          71
+        ],
+        [
+          "s18",
+          "t",
+          4,
+          68
+        ],
+        [
+          "s20",
+          "t",
+          4,
+          68
+        ],
+        [
+          "s21",
+          "t",
+          4,
+          65
+        ],
+        [
+          "s23",
+          "d",
+          4,
+          58
+        ],
+        [
+          "s37",
+          "s",
+          4,
+          30
+        ],
+        [
+          "s43",
+          "r",
+          4,
+          23
+        ],
+        [
+          "s59",
+          "n",
+          4,
+          2
+        ]
+      ],
+      "null_symbols": [],
+      "diplomatic_crib_hits": [],
+      "long_words_ge6_sample": [
+        "minori",
+        "insitam",
+        "erutae"
+      ],
+      "segmented_excerpt_500": "ti e in i id i en di a a i i m a i est in ea i e c dii e re et a te se eum i to i a sit atus s a m ti a en u rei m si in o ira c i ti et i at a ita is s ni u u u m trio u r u at s a te m si e iii c o r u i diu ius a te e c set dis s est a u i i u ne ira di in i iano a e iii m is ac s t s ti si o e c o i u i a i a se et et u at i i die a i ac iii id os to i ius neu niti in a ei rem e r ius n s cerno r u sin id a r at c e tum ti a ac an ac u e m auri iii di en s a diei orat et c in e me ut in i se",
+      "key_table": {},
+      "runtime_sec": 59.7,
+      "bh_fdr_q": 1.605e-115
+    },
+    {
+      "id": "sforza_R5464_g64",
+      "archive": "ASMi Cart. Sforzesco 1597, DECODE R5464 (g64)",
+      "language": "italian",
+      "n_tokens": 3198,
+      "vocab_size": 60,
+      "ioc": 0.0213,
+      "verdict": "UNBROKEN",
+      "ppl5": 26.782,
+      "noise_ppl5": 34.102,
+      "dLL_over_noise": 0.2416,
+      "lex3": 0.3999,
+      "lex4": 0.1842,
+      "noise_lex4": 0.1245,
+      "dLex4_over_noise": 0.0597,
+      "z_perm": 19.198,
+      "p_norm": 1.915e-82,
+      "locked_top5_consensus_count": 8,
+      "locked_top5_sample": [
+        [
+          "s02",
+          "s",
+          5,
+          114
+        ],
+        [
+          "s04",
+          "r",
+          5,
+          106
+        ],
+        [
+          "s14",
+          "i",
+          5,
+          78
+        ],
+        [
+          "s15",
+          "a",
+          4,
+          71
+        ],
+        [
+          "s16",
+          "o",
+          5,
+          67
+        ],
+        [
+          "s31",
+          "n",
+          4,
+          45
+        ],
+        [
+          "s35",
+          "i",
+          4,
+          43
+        ],
+        [
+          "s49",
+          "p",
+          5,
+          25
+        ]
+      ],
+      "null_symbols": [],
+      "diplomatic_crib_hits": [
+        "anno"
+      ],
+      "long_words_ge6_sample": [
+        "portati",
+        "romita",
+        "credere",
+        "ornato",
+        "crespe"
+      ],
+      "segmented_excerpt_500": "rii a r d t ci i el io o i ci so o o at a no a de da o i ei on a cat ed o e e la ti i op i to sai i u sta u on ed od ni d t n din co ti ti o sir neo du r piu ce i a e trip e ce o t d noto sa e ecc i ci p u i in e e e si te od piu c n ce i en si ai cose ero io il a all ita to di si m ut p s n ci pii o te cadea in noi to ne c s c c no o e su ti i a a r i d sa c ca ir eh r r ca c lion li seria in it or ne run a udia rotto p r s neo iti nei si lu e ripa a io ira o io old ro nel tar o la r li i p n r",
+      "key_table": {},
+      "runtime_sec": 57.3,
+      "bh_fdr_q": 3.83e-82
+    },
+    {
+      "id": "sforza_R5464_g64",
+      "archive": "ASMi Cart. Sforzesco 1597, DECODE R5464 (g64)",
+      "language": "latin",
+      "n_tokens": 3198,
+      "vocab_size": 60,
+      "ioc": 0.0213,
+      "verdict": "UNBROKEN",
+      "ppl5": 26.705,
+      "noise_ppl5": 35.191,
+      "dLL_over_noise": 0.2759,
+      "lex3": 0.328,
+      "lex4": 0.1263,
+      "noise_lex4": 0.1116,
+      "dLex4_over_noise": 0.0147,
+      "z_perm": 18.214,
+      "p_norm": 2.014e-74,
+      "locked_top5_consensus_count": 11,
+      "locked_top5_sample": [
+        [
+          "s01",
+          "s",
+          5,
+          115
+        ],
+        [
+          "s05",
+          "u",
+          5,
+          100
+        ],
+        [
+          "s06",
+          "i",
+          5,
+          95
+        ],
+        [
+          "s09",
+          "i",
+          4,
+          81
+        ],
+        [
+          "s12",
+          "i",
+          4,
+          79
+        ],
+        [
+          "s22",
+          "i",
+          4,
+          56
+        ],
+        [
+          "s24",
+          "i",
+          4,
+          55
+        ],
+        [
+          "s33",
+          "t",
+          5,
+          44
+        ],
+        [
+          "s35",
+          "i",
+          4,
+          43
+        ],
+        [
+          "s37",
+          "i",
+          4,
+          41
+        ],
+        [
+          "s38",
+          "r",
+          4,
+          41
+        ]
+      ],
+      "null_symbols": [],
+      "diplomatic_crib_hits": [],
+      "long_words_ge6_sample": [
+        "comite",
+        "inparem",
+        "dictis",
+        "minimo",
+        "mensae",
+        "maesta"
+      ],
+      "segmented_excerpt_500": "ni a is t n a a a e m a eui a i me eo in usu et et e ei ea u de r i cos u eo mi c i i e r i c e sua i i m ni i o sed et das n s t id me ti c i o sin ne e d in p i i a ea ei c r i ro m o e c d se comite a a i mare auso to sic i o d pa e r nata es si ac a e me e reae i m iit mi ne ne tam ac i t p s s rari i uti aut ei id sua c uno r s a an eo e sit a iii sis si a a u a s o r n n r iam ius i u me r i u a s atus s tres i et a u re c tu r r m no eat is eis uti o r i p u i a ea r i eae ut t re ni t ti",
+      "key_table": {},
+      "runtime_sec": 59.1,
+      "bh_fdr_q": 2.82e-74
+    },
+    {
+      "id": "sforza_R5464_h64",
+      "archive": "ASMi Cart. Sforzesco 1597, DECODE R5464 (h64)",
+      "language": "italian",
+      "n_tokens": 3160,
+      "vocab_size": 60,
+      "ioc": 0.0205,
+      "verdict": "UNBROKEN",
+      "ppl5": 21.743,
+      "noise_ppl5": 31.657,
+      "dLL_over_noise": 0.3756,
+      "lex3": 0.4497,
+      "lex4": 0.2256,
+      "noise_lex4": 0.1348,
+      "dLex4_over_noise": 0.0908,
+      "z_perm": 25.351,
+      "p_norm": 4.363e-142,
+      "locked_top5_consensus_count": 35,
+      "locked_top5_sample": [
+        [
+          "s00",
+          "o",
+          5,
+          133
+        ],
+        [
+          "s01",
+          "e",
+          5,
+          133
+        ],
+        [
+          "s02",
+          "i",
+          5,
+          123
+        ],
+        [
+          "s03",
+          "t",
+          5,
+          98
+        ],
+        [
+          "s04",
+          "e",
+          5,
+          93
+        ],
+        [
+          "s05",
+          "r",
+          5,
+          90
+        ],
+        [
+          "s06",
+          "i",
+          5,
+          83
+        ],
+        [
+          "s07",
+          "a",
+          5,
+          81
+        ],
+        [
+          "s08",
+          "i",
+          5,
+          78
+        ],
+        [
+          "s09",
+          "a",
+          5,
+          74
+        ],
+        [
+          "s10",
+          "e",
+          5,
+          73
+        ],
+        [
+          "s11",
+          "s",
+          5,
+          73
+        ],
+        [
+          "s13",
+          "c",
+          5,
+          68
+        ],
+        [
+          "s15",
+          "r",
+          5,
+          65
+        ],
+        [
+          "s16",
+          "s",
+          5,
+          60
+        ],
+        [
+          "s17",
+          "m",
+          5,
+          60
+        ],
+        [
+          "s18",
+          "a",
+          5,
+          60
+        ],
+        [
+          "s20",
+          "o",
+          5,
+          58
+        ],
+        [
+          "s21",
+          "c",
+          5,
+          57
+        ],
+        [
+          "s22",
+          "l",
+          5,
+          57
+        ]
+      ],
+      "null_symbols": [],
+      "diplomatic_crib_hits": [],
+      "long_words_ge6_sample": [
+        "tornare",
+        "elette",
+        "ragione",
+        "desiderio",
+        "misera",
+        "nostro",
+        "carita",
+        "pensare",
+        "aspect",
+        "mandato",
+        "ragiona",
+        "respect",
+        "niente"
+      ],
+      "segmented_excerpt_500": "pio i tu i e a e te i a ali si i on po no au ei ci i eroe lece do e e si c ti i si ci li o o is po e one del c del tu tra ti cio l in mi i del too a e a es c r i u e rei c ni co ss nel ii tar el t le se p i co o a o el ci po en li ni lite g r a e ii ti u e tu i ei il si net nin la piu o t a e il i a e no o come e li i cio a ne tai u u i ad la il io re au l l alti o l rose ro io no tornare tuo u ear act op es mi i it in i a e o a e e rito a ci or ni ei on tra molt uso te r la r to or ci i a la no",
+      "key_table": {},
+      "runtime_sec": 56.3,
+      "bh_fdr_q": 6.108e-141
+    },
+    {
+      "id": "sforza_R5464_h64",
+      "archive": "ASMi Cart. Sforzesco 1597, DECODE R5464 (h64)",
+      "language": "latin",
+      "n_tokens": 3160,
+      "vocab_size": 60,
+      "ioc": 0.0205,
+      "verdict": "UNBROKEN",
+      "ppl5": 22.52,
+      "noise_ppl5": 36.394,
+      "dLL_over_noise": 0.48,
+      "lex3": 0.3541,
+      "lex4": 0.1491,
+      "noise_lex4": 0.1297,
+      "dLex4_over_noise": 0.0194,
+      "z_perm": 22.402,
+      "p_norm": 1.9e-111,
+      "locked_top5_consensus_count": 15,
+      "locked_top5_sample": [
+        [
+          "s02",
+          "i",
+          5,
+          123
+        ],
+        [
+          "s03",
+          "t",
+          5,
+          98
+        ],
+        [
+          "s05",
+          "r",
+          4,
+          90
+        ],
+        [
+          "s08",
+          "i",
+          4,
+          78
+        ],
+        [
+          "s12",
+          "i",
+          4,
+          68
+        ],
+        [
+          "s14",
+          "i",
+          4,
+          65
+        ],
+        [
+          "s15",
+          "r",
+          5,
+          65
+        ],
+        [
+          "s20",
+          "u",
+          4,
+          58
+        ],
+        [
+          "s27",
+          "i",
+          5,
+          50
+        ],
+        [
+          "s28",
+          "n",
+          4,
+          50
+        ],
+        [
+          "s32",
+          "i",
+          4,
+          43
+        ],
+        [
+          "s39",
+          "s",
+          4,
+          39
+        ],
+        [
+          "s44",
+          "i",
+          5,
+          35
+        ],
+        [
+          "s52",
+          "t",
+          4,
+          29
+        ],
+        [
+          "s58",
+          "s",
+          4,
+          18
+        ]
+      ],
+      "null_symbols": [],
+      "diplomatic_crib_hits": [],
+      "long_words_ge6_sample": [
+        "doceri",
+        "natura",
+        "cursum",
+        "certis",
+        "nudant"
+      ],
+      "segmented_excerpt_500": "l i u d mi iiii mi iiii in i a ei l os u u i id ti i ire et i se cuius a s mi in i sit iii an l o i es ut e in c i i m ac tuti s a et a id i i c i i c ioi u ius s r a a u suis m is es r se iii tot u i c iun ut a se e u iit titi in m a iiii me m tui iam i iam a a ei a is d iit id s titi aut o iiii i a seu sed u at i ita e u sit i a i i a octo iiii rei iit i i m a eis e sero i i iit uri o r u c ioi i ut u s te c u n dii at a iii u ei i uri c o i ti u r ni i aes m tu dem ti num es mi r c i u r ta i",
+      "key_table": {},
+      "runtime_sec": 64.4,
+      "bh_fdr_q": 6.65e-111
+    },
+    {
+      "id": "sforza_R5465_g65",
+      "archive": "ASMi Cart. Sforzesco 1597, DECODE R5465 (g65, 5737 tok)",
+      "language": "italian",
+      "n_tokens": 5737,
+      "vocab_size": 60,
+      "ioc": 0.02475,
+      "verdict": "UNBROKEN",
+      "ppl5": 29.755,
+      "noise_ppl5": 38.241,
+      "dLL_over_noise": 0.2509,
+      "lex3": 0.3631,
+      "lex4": 0.1837,
+      "noise_lex4": 0.11,
+      "dLex4_over_noise": 0.0737,
+      "z_perm": 20.77,
+      "p_norm": 4.023e-96,
+      "locked_top5_consensus_count": 15,
+      "locked_top5_sample": [
+        [
+          "s00",
+          "s",
+          4,
+          471
+        ],
+        [
+          "s06",
+          "i",
+          4,
+          141
+        ],
+        [
+          "s08",
+          "u",
+          5,
+          134
+        ],
+        [
+          "s12",
+          "i",
+          5,
+          129
+        ],
+        [
+          "s13",
+          "n",
+          5,
+          122
+        ],
+        [
+          "s16",
+          "a",
+          5,
+          116
+        ],
+        [
+          "s17",
+          "i",
+          5,
+          112
+        ],
+        [
+          "s20",
+          "i",
+          4,
+          103
+        ],
+        [
+          "s21",
+          "r",
+          4,
+          101
+        ],
+        [
+          "s26",
+          "o",
+          4,
+          91
+        ],
+        [
+          "s30",
+          "i",
+          4,
+          76
+        ],
+        [
+          "s31",
+          "e",
+          4,
+          75
+        ],
+        [
+          "s32",
+          "e",
+          4,
+          74
+        ],
+        [
+          "s45",
+          "i",
+          4,
+          56
+        ],
+        [
+          "s56",
+          "i",
+          5,
+          31
+        ]
+      ],
+      "null_symbols": [],
+      "diplomatic_crib_hits": [
+        "roma"
+      ],
+      "long_words_ge6_sample": [
+        "ideali",
+        "romance",
+        "usciro",
+        "arresta",
+        "socero",
+        "taluno",
+        "notaro"
+      ],
+      "segmented_excerpt_500": "du ii es d s rat i ir si i al s n so or di l nere il e is al ni as sole so i asse lutti se e o is d r i sur m di tai di e si i e at a mi it d ti e da et cria del ci is ss or ii set de re rie lo e se c m de e e so i e to e in t m noi te i a st te a e teti tre e e ss el ressa ei so en l ti e et mie e li e en ss o il at a e me eu lei tane m lu m n a neo le n u il io e m un e e a ii tue ei se list ss t ti nuda o e oso e osso am ti so rea e la or d ss r so ss te e darsi ier u e e a a o e en n ti ss i",
+      "key_table": {},
+      "runtime_sec": 105.3,
+      "bh_fdr_q": 1.126e-95
+    },
+    {
+      "id": "sforza_R5465_g65",
+      "archive": "ASMi Cart. Sforzesco 1597, DECODE R5465 (g65, 5737 tok)",
+      "language": "latin",
+      "n_tokens": 5737,
+      "vocab_size": 60,
+      "ioc": 0.02475,
+      "verdict": "UNBROKEN",
+      "ppl5": 29.297,
+      "noise_ppl5": 41.144,
+      "dLL_over_noise": 0.3396,
+      "lex3": 0.3092,
+      "lex4": 0.1241,
+      "noise_lex4": 0.1023,
+      "dLex4_over_noise": 0.0218,
+      "z_perm": 18.773,
+      "p_norm": 6.287e-79,
+      "locked_top5_consensus_count": 3,
+      "locked_top5_sample": [
+        [
+          "s00",
+          "i",
+          4,
+          471
+        ],
+        [
+          "s17",
+          "i",
+          5,
+          112
+        ],
+        [
+          "s37",
+          "i",
+          4,
+          66
+        ]
+      ],
+      "null_symbols": [],
+      "diplomatic_crib_hits": [],
+      "long_words_ge6_sample": [
+        "timere",
+        "initur",
+        "maeres",
+        "sortis",
+        "censui",
+        "mutari"
+      ],
+      "segmented_excerpt_500": "se i i a i sit o id s mi id i iit i i ita s n ta ta si o di en t ne iiii a iii a i i a i en u i i o ni dis m di et m a in iis i e iii a e r u m si isti a se et i mi is a et e ei i iit iii a u a o tot e ac in ioi m an o i i id o r i os r n m c e in ad o i ira in re r di mona i i ac m o iii o die o r i in i in mi a ei sint i i id ni u a a mi o e c o iri t iri e m re ro in ac e se i iam ero a is si eo e ni eis in i in rite a a i o ei in ei i iam r i i et a in i i e m si i ti ei in ea sum id s a me ",
+      "key_table": {},
+      "runtime_sec": 104.3,
+      "bh_fdr_q": 1.1e-78
+    },
+    {
+      "id": "sforza_R5463_q63",
+      "archive": "ASMi Cart. Sforzesco 1597, DECODE R5463 (q63, 1372 tok)",
+      "language": "italian",
+      "n_tokens": 1372,
+      "vocab_size": 50,
+      "ioc": 0.0275,
+      "verdict": "PARTIALLY_DECRYPTED",
+      "ppl5": 16.532,
+      "noise_ppl5": 29.14,
+      "dLL_over_noise": 0.5668,
+      "lex3": 0.5322,
+      "lex4": 0.2949,
+      "noise_lex4": 0.137,
+      "dLex4_over_noise": 0.1579,
+      "z_perm": 20.503,
+      "p_norm": 1.007e-93,
+      "locked_top5_consensus_count": 27,
+      "locked_top5_sample": [
+        [
+          "s00",
+          "a",
+          4,
+          86
+        ],
+        [
+          "s01",
+          "r",
+          5,
+          72
+        ],
+        [
+          "s02",
+          "i",
+          4,
+          70
+        ],
+        [
+          "s04",
+          "t",
+          4,
+          47
+        ],
+        [
+          "s05",
+          "e",
+          5,
+          46
+        ],
+        [
+          "s06",
+          "c",
+          4,
+          43
+        ],
+        [
+          "s07",
+          "o",
+          4,
+          43
+        ],
+        [
+          "s08",
+          "e",
+          5,
+          42
+        ],
+        [
+          "s09",
+          "s",
+          5,
+          42
+        ],
+        [
+          "s10",
+          "n",
+          5,
+          37
+        ],
+        [
+          "s11",
+          "e",
+          4,
+          36
+        ],
+        [
+          "s12",
+          "o",
+          4,
+          35
+        ],
+        [
+          "s13",
+          "i",
+          4,
+          34
+        ],
+        [
+          "s14",
+          "e",
+          4,
+          34
+        ],
+        [
+          "s16",
+          "n",
+          4,
+          31
+        ],
+        [
+          "s19",
+          "h",
+          4,
+          28
+        ],
+        [
+          "s20",
+          "t",
+          4,
+          27
+        ],
+        [
+          "s21",
+          "p",
+          4,
+          27
+        ],
+        [
+          "s22",
+          "n",
+          4,
+          25
+        ],
+        [
+          "s23",
+          "a",
+          4,
+          24
+        ]
+      ],
+      "null_symbols": [
+        "s27"
+      ],
+      "diplomatic_crib_hits": [
+        "perche"
+      ],
+      "long_words_ge6_sample": [
+        "perche",
+        "cognosco",
+        "desideroso",
+        "mestier",
+        "perche",
+        "operar",
+        "inteso",
+        "sarete",
+        "errore",
+        "trenta",
+        "regole",
+        "honest",
+        "intendere",
+        "diritta"
+      ],
+      "segmented_excerpt_500": "mia pel al ci han ne in tonio se tr li ii migo se ita rito nin i mi api ti a r gil sta e armi ci ci a arno t s le di arco api od n di ira le in parea ti ci pan retto il a r po ih arli o a ti anche me h l don ai tar ad alti si modi omor perche cognosco chi ad dream arti sin si la red m c n te per to st e dar ho ma rari i tan l l ch el si g a nor e e desideroso i m pe de andi ara si el mestier ode si g r arr e io pe di mon pero o e dire la r etc el lenti an soar pl i per g on reco salir art on ne ",
+      "key_table": {
+        "s00": "a",
+        "s01": "r",
+        "s02": "i",
+        "s03": "r",
+        "s04": "t",
+        "s05": "e",
+        "s06": "c",
+        "s07": "o",
+        "s08": "e",
+        "s09": "s",
+        "s10": "n",
+        "s11": "e",
+        "s12": "o",
+        "s13": "i",
+        "s14": "e",
+        "s15": "l",
+        "s16": "n",
+        "s17": "l",
+        "s18": "i",
+        "s19": "h",
+        "s20": "t",
+        "s21": "p",
+        "s22": "n",
+        "s23": "a",
+        "s24": "i",
+        "s25": "g",
+        "s26": "m",
+        "s27": "NULL",
+        "s28": "o",
+        "s29": "m",
+        "s30": "a",
+        "s31": "o",
+        "s32": "c",
+        "s33": "d",
+        "s34": "a",
+        "s35": "o",
+        "s36": "i",
+        "s37": "l",
+        "s38": "i",
+        "s39": "i",
+        "s40": "d",
+        "s41": "s",
+        "s42": "s",
+        "s43": "d",
+        "s44": "a",
+        "s45": "p",
+        "s46": "e",
+        "s47": "d",
+        "s48": "i",
+        "s49": "t",
+        "<GAP>": "[CODE-<GAP>]"
+      },
+      "runtime_sec": 28.5,
+      "bh_fdr_q": 2.35e-93
+    },
+    {
+      "id": "sforza_R5463_q63",
+      "archive": "ASMi Cart. Sforzesco 1597, DECODE R5463 (q63, 1372 tok)",
+      "language": "latin",
+      "n_tokens": 1372,
+      "vocab_size": 50,
+      "ioc": 0.0275,
+      "verdict": "UNBROKEN",
+      "ppl5": 17.854,
+      "noise_ppl5": 26.34,
+      "dLL_over_noise": 0.3889,
+      "lex3": 0.4031,
+      "lex4": 0.1713,
+      "noise_lex4": 0.1414,
+      "dLex4_over_noise": 0.0299,
+      "z_perm": 18.649,
+      "p_norm": 6.446e-78,
+      "locked_top5_consensus_count": 14,
+      "locked_top5_sample": [
+        [
+          "s01",
+          "r",
+          5,
+          72
+        ],
+        [
+          "s04",
+          "t",
+          5,
+          47
+        ],
+        [
+          "s05",
+          "e",
+          4,
+          46
+        ],
+        [
+          "s09",
+          "s",
+          5,
+          42
+        ],
+        [
+          "s11",
+          "e",
+          5,
+          36
+        ],
+        [
+          "s12",
+          "a",
+          4,
+          35
+        ],
+        [
+          "s14",
+          "e",
+          4,
+          34
+        ],
+        [
+          "s15",
+          "i",
+          5,
+          32
+        ],
+        [
+          "s18",
+          "s",
+          5,
+          29
+        ],
+        [
+          "s19",
+          "r",
+          5,
+          28
+        ],
+        [
+          "s20",
+          "t",
+          4,
+          27
+        ],
+        [
+          "s25",
+          "t",
+          4,
+          21
+        ],
+        [
+          "s33",
+          "d",
+          4,
+          16
+        ],
+        [
+          "s38",
+          "i",
+          4,
+          13
+        ]
+      ],
+      "null_symbols": [],
+      "diplomatic_crib_hits": [],
+      "long_words_ge6_sample": [
+        "desideres",
+        "seiane",
+        "iterum",
+        "portas",
+        "initio",
+        "petant"
+      ],
+      "segmented_excerpt_500": "di in o iii parum a ea at a a eas o t r isset das es o et u metum i a e di ac itium s sint ut eum de p i p eui m a etsi an i u m p e in i ut m ta u r ut te ea cum ait eo e num re te a ei u mcc e r u mi u c at eum pr e de r ita a u a tum ut ait i se dc de e dum c ero re p es a e spe pr e in t me ut cum te se n t s tum an con te c e re est anum r c dum n m a i tum i i oro t si si nare e desideres ei dc an en ad eum in i et c est i ore de sis r u m ro i e c a ne cum cora a e di ro i u m et p ei te ",
+      "key_table": {},
+      "runtime_sec": 29.4,
+      "bh_fdr_q": 1.003e-77
+    },
+    {
+      "id": "sforza_R5461_h61",
+      "archive": "ASMi Cart. Sforzesco 1597, DECODE R5461 (h61, 779 tok)",
+      "language": "italian",
+      "n_tokens": 779,
+      "vocab_size": 45,
+      "ioc": 0.02403,
+      "verdict": "UNBROKEN",
+      "ppl5": 21.314,
+      "noise_ppl5": 24.076,
+      "dLL_over_noise": 0.1218,
+      "lex3": 0.4051,
+      "lex4": 0.1965,
+      "noise_lex4": 0.19,
+      "dLex4_over_noise": 0.0065,
+      "z_perm": 10.815,
+      "p_norm": 1.461e-27,
+      "locked_top5_consensus_count": 1,
+      "locked_top5_sample": [
+        [
+          "s10",
+          "l",
+          4,
+          21
+        ]
+      ],
+      "null_symbols": [
+        "s18",
+        "s35"
+      ],
+      "diplomatic_crib_hits": [],
+      "long_words_ge6_sample": [
+        "lanose"
+      ],
+      "segmented_excerpt_500": "e o il i are in soda de ci r de r di c t a eri et l neo en ti le l n a rei e mei po tre pote el on nel eri at ma at or d s di pl le an ci a e io seta se e le is pen dota a ii a co e in t a sopr m not erine in s c sia monta ne a in t erte l ss c r t a o tu ria e o en in cet se a la ro aria p pl lo a est re let in art a sa poni de u poi i a ne e dai a e seco a io l rie era o ai ei a e a la use a a a ott iii e per e it in enea de p rea a a cioe al pure no di or li ease e e e e a di i a o ed o ci il",
+      "key_table": {},
+      "runtime_sec": 19.7,
+      "bh_fdr_q": 1.461e-27
+    },
+    {
+      "id": "sforza_R5461_h61",
+      "archive": "ASMi Cart. Sforzesco 1597, DECODE R5461 (h61, 779 tok)",
+      "language": "latin",
+      "n_tokens": 779,
+      "vocab_size": 45,
+      "ioc": 0.02403,
+      "verdict": "UNBROKEN",
+      "ppl5": 21.562,
+      "noise_ppl5": 23.824,
+      "dLL_over_noise": 0.0998,
+      "lex3": 0.38,
+      "lex4": 0.1874,
+      "noise_lex4": 0.1476,
+      "dLex4_over_noise": 0.0398,
+      "z_perm": 12.037,
+      "p_norm": 1.135e-33,
+      "locked_top5_consensus_count": 15,
+      "locked_top5_sample": [
+        [
+          "s00",
+          "i",
+          5,
+          39
+        ],
+        [
+          "s02",
+          "e",
+          5,
+          29
+        ],
+        [
+          "s03",
+          "t",
+          5,
+          25
+        ],
+        [
+          "s04",
+          "i",
+          4,
+          24
+        ],
+        [
+          "s06",
+          "i",
+          4,
+          22
+        ],
+        [
+          "s07",
+          "e",
+          5,
+          22
+        ],
+        [
+          "s10",
+          "i",
+          5,
+          21
+        ],
+        [
+          "s11",
+          "s",
+          5,
+          21
+        ],
+        [
+          "s15",
+          "u",
+          4,
+          19
+        ],
+        [
+          "s16",
+          "i",
+          4,
+          19
+        ],
+        [
+          "s19",
+          "i",
+          4,
+          19
+        ],
+        [
+          "s22",
+          "u",
+          4,
+          18
+        ],
+        [
+          "s24",
+          "i",
+          5,
+          17
+        ],
+        [
+          "s26",
+          "r",
+          5,
+          15
+        ],
+        [
+          "s34",
+          "i",
+          4,
+          13
+        ]
+      ],
+      "null_symbols": [],
+      "diplomatic_crib_hits": [
+        "maius"
+      ],
+      "long_words_ge6_sample": [
+        "iniret",
+        "meriti",
+        "imbres",
+        "tribui"
+      ],
+      "segmented_excerpt_500": "e u oris de o n a edere ni t det r i iniret i c iit i o etsi r u i m ad i i u ne i tui mitis cur i m meriti a in e si l i m rari ti i c e m non si aes u s a ac i i eo at et d u b rei o r nec omine aut m n ti si di ne o n m a i a o r nonis m n c sit i l its u i a a imbres ut is c iit annus s cam a me ad o at t r i u res s t c r u sin n s t is l laete ti diu te o a a m c e rei reae i i ei ordo iit n a u a o eis u r in s u s c se eis si i i c l te meo i i te ter ret d u res n a e c situ dum odii mi",
+      "key_table": {},
+      "runtime_sec": 17.6,
+      "bh_fdr_q": 1.324e-33
+    },
+    {
+      "id": "sforza_famA_small",
+      "archive": "ASMi Cart. Sforzesco 1597, Family A (a_small, 2483 tok)",
+      "language": "italian",
+      "n_tokens": 2483,
+      "vocab_size": 60,
+      "ioc": 0.01904,
+      "verdict": "UNBROKEN",
+      "ppl5": 32.585,
+      "noise_ppl5": 32.054,
+      "dLL_over_noise": -0.0164,
+      "lex3": 0.3218,
+      "lex4": 0.1454,
+      "noise_lex4": 0.1184,
+      "dLex4_over_noise": 0.027,
+      "z_perm": 11.359,
+      "p_norm": 3.341e-30,
+      "locked_top5_consensus_count": 0,
+      "locked_top5_sample": [],
+      "null_symbols": [],
+      "diplomatic_crib_hits": [],
+      "long_words_ge6_sample": [
+        "carita"
+      ],
+      "segmented_excerpt_500": "e io iii an a e ce ir tre c rete i de r de r li sa e di alme rie c tr i dir ii ai in e tra ne n ro a onor r li ora ei e in cui io a or tr io era le e mo d si te e e ai sia anni i e e la e di et lui c le a in al e io mei do iii ii u du at si ed n tre iii ne li de r ni sa at d d l s ci si il a ma e on rida ne r noi sa o a ca er n moro u it t ti i de r el rii i a to s d ma en r n ni d ro e sia a in i teti e o e io il i se lo a ei io cui re on le ne a ci li r m u tell il in si i io e c n d or mo a d",
+      "key_table": {},
+      "runtime_sec": 49.6,
+      "bh_fdr_q": 3.598e-30
+    },
+    {
+      "id": "sforza_famA_small",
+      "archive": "ASMi Cart. Sforzesco 1597, Family A (a_small, 2483 tok)",
+      "language": "latin",
+      "n_tokens": 2483,
+      "vocab_size": 60,
+      "ioc": 0.01904,
+      "verdict": "UNBROKEN",
+      "ppl5": 31.917,
+      "noise_ppl5": 32.458,
+      "dLL_over_noise": 0.0168,
+      "lex3": 0.3026,
+      "lex4": 0.122,
+      "noise_lex4": 0.1095,
+      "dLex4_over_noise": 0.0125,
+      "z_perm": 12.446,
+      "p_norm": 7.362e-36,
+      "locked_top5_consensus_count": 2,
+      "locked_top5_sample": [
+        [
+          "s32",
+          "i",
+          5,
+          37
+        ],
+        [
+          "s43",
+          "i",
+          5,
+          31
+        ]
+      ],
+      "null_symbols": [
+        "s51"
+      ],
+      "diplomatic_crib_hits": [],
+      "long_words_ge6_sample": [
+        "senatu",
+        "adnisi",
+        "mittas"
+      ],
+      "segmented_excerpt_500": "a e u e m o u tuo c d d n c i os n a dr a o r s o sin i a r d u s reus in o irae i mi i i eos e et a eo e ut te c o i ut eas ea u i tu et e in c tot e ac a i a a r n r i es a i a emi a a eo i iis a s o arta s s ut isse m ius ait r i t r i m m m u m u r u o si maris cato meas m re c et i i in r r in c ti e m s ac a e item r a os m ti m no eat i e me r i e tum t s s u u r se i i m d u iun in r r i a id iii rei iit o i u o ita si i nati miti iii isti i c u emi i eis ei e cis t dr ut a i id i monet ",
+      "key_table": {},
+      "runtime_sec": 44.0,
+      "bh_fdr_q": 9.37e-36
+    }
+  ]
+}

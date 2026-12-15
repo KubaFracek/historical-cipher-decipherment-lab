@@ -313,11 +313,65 @@ class TestCLIAndExperimentArtifacts(unittest.TestCase):
             "exp03_solver_engine_and_blind_benchmark",
             "exp04_homophone_null_and_nomenclator_stress_test",
             "exp05_key_matching_and_archive_cross_check",
+            "exp13_sforza_r5463_r5464_edition",
         ):
             mpath = ROOT / "experiments" / exp / "metrics.json"
             self.assertTrue(mpath.exists(), f"Missing metrics.json for {exp}")
             data = json.loads(mpath.read_text(encoding="utf-8"))
             self.assertEqual(data["seed"], SEED)
+
+    def test_29_delta_sa_homophonic_convergence_and_determinism(self) -> None:
+        from src.delta_homophonic_solver import solve_ultra_deep_homophonic
+        lm_it = HistoricalLanguageModel.load("italian", LM_DIR)
+        pt = normalize_historical_text(
+            "magnifici signori miei illustrissimi scrivo questa lettera in cifra dalla corte di milano "
+            "per informare la signoria vostra della pace et della guerra in lombardia et del consiglio del duca " * 3,
+            keep_spaces=False,
+        )
+        rng = np.random.default_rng(SEED + 314)
+        # Allocate 2 homophones to top vowels (31 total symbols)
+        hom = {ch: [f"C{i:02d}"] for i, ch in enumerate(ALPHA)}
+        for idx_v, vch in enumerate("aeion"):
+            hom[vch].append(f"H{idx_v:02d}")
+        ct = [str(rng.choice(hom[c])) for c in pt]
+        r1 = solve_ultra_deep_homophonic(ct, lm_it, n_restarts=6, sa_steps=45_000, polish_with_nulls=False, seed=SEED)
+        r2 = solve_ultra_deep_homophonic(ct, lm_it, n_restarts=6, sa_steps=45_000, polish_with_nulls=False, seed=SEED)
+        self.assertEqual(r1["decoded_letters"], r2["decoded_letters"])
+        self.assertLess(levenshtein_cer(r1["decoded_letters"], pt), 0.12)
+
+    def test_30_wave2_sforza_r5463_and_r5464_verified_breakthrough(self) -> None:
+        m13 = json.loads((DATA_DIR / "exp13_sforza_breakthrough_results.json").read_text(encoding="utf-8"))
+        r63, r64 = m13["targets"][0], m13["targets"][1]
+        self.assertEqual(r63["verdict"], "PARTIALLY_DECRYPTED")
+        self.assertEqual(r63["best_language"], "italian")
+        self.assertGreaterEqual(r63["best_language_details"]["locked_top5_consensus"], 40)
+        self.assertGreaterEqual(r63["matched_noise_control"]["dLL_over_noise"], 0.40)
+        self.assertLess(r63["best_language_details"]["bh_fdr_q"], 0.001)
+        self.assertEqual(r64["verdict"], "PARTIALLY_DECRYPTED")
+        self.assertEqual(r64["best_language"], "italian")
+        self.assertGreaterEqual(r64["best_language_details"]["locked_top5_consensus"], 38)
+        self.assertLess(r64["best_language_details"]["bh_fdr_q"], 0.001)
+
+    def test_31_all_four_visual_plates_exist(self) -> None:
+        for fn in (
+            "plate1_forensics_and_phase_transition.png",
+            "plate2_blind_benchmark_validation.png",
+            "plate3_unsolved_archival_attack_and_barriers.png",
+            "plate4_wave2_sforza_breakthrough.png",
+        ):
+            p = ROOT / "assets" / fn
+            self.assertTrue(p.exists() and p.stat().st_size > 50_000, f"Missing/empty plate: {fn}")
+
+    def test_32_smart_nevers_retokenizer_logic(self) -> None:
+        from src.advanced_solvers import smart_tokenize_nevers1595
+        import tempfile
+        with tempfile.TemporaryDirectory() as td:
+            p1 = pathlib.Path(td) / "a.txt"
+            p2 = pathlib.Path(td) / "b.txt"
+            p1.write_text("o 1 9 2 o 7 2 T\n", encoding="utf-8")
+            p2.write_text("W 2 o R\n", encoding="utf-8")
+            toks = smart_tokenize_nevers1595(p1, p2)
+            self.assertEqual(toks, ["o", "N19", "N20", "N72", "T", "<GAP>", "W", "N20", "R", "<GAP>"])
 
 
 if __name__ == "__main__":
