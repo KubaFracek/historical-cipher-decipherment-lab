@@ -1,10 +1,11 @@
 # Historical Cipher Decipherment Laboratory (`historical-cipher-decipherment-lab`)
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](requirements.txt)
-[![Experiments](https://img.shields.io/badge/experiments-EXP00--EXP16-111111.svg)](REPORT.md)
+[![Experiments](https://img.shields.io/badge/experiments-EXP00--EXP17-111111.svg)](REPORT.md)
 [![Blind Benchmarks](https://img.shields.io/badge/blind%20benchmarks-7%2F9%20lang%20%C2%B7%206%2F6%20mono%2Fhomoph-1b5e20.svg)](#blind-benchmark-results-exp03)
+[![Machiavelli 1510 Breakthrough](https://img.shields.io/badge/Machiavelli%201510%20V%2F134-98.7%25%20held--out%20%C2%B7%20%2B20.1%CF%83-8b1e3f.svg)](#machiavelli-1510-rosetta-decipherment-exp17-bncf-carte-machiavelli-v134)
 [![Wave 3 Sforza Breakthrough](https://img.shields.io/badge/Wave%203%20R5464-91.2%25%20lock%20%C2%B7%2080.7%25%20cross--LM%20%C2%B7%20%2B34%CF%83-0d3b66.svg)](#wave-3-breakthrough-over-clustered-sforza-r5464-edition-exp14exp16)
-[![Unit Tests](https://img.shields.io/badge/tests-36%2F36%20passing-2a7b6f.svg)](tests/test_historical_ciphers_lab.py)
+[![Unit Tests](https://img.shields.io/badge/tests-38%2F38%20passing-2a7b6f.svg)](tests/test_historical_ciphers_lab.py)
 [![License: MIT](https://img.shields.io/badge/code%20license-MIT-lightgrey.svg)](LICENSE)
 
 **By [Jakub Frąckiewicz](https://github.com/KubaFracek)** · *Zero-leakage computational cryptanalysis of 15th–19th century European archival ciphers (monoalphabetic, homophonic, null-augmented, and diplomatic nomenclators) — with strict negative controls and zero hallucinated readings.*
@@ -71,6 +72,20 @@
 
 ### Plate 6 — Original Public-Domain Manuscript Scan vs. Blind Decipherment & Translation (`Copiale Cipher`, 1740s)
 [![Plate 6](assets/plate6_manuscript_scans_and_translations.png)](assets/plate6_manuscript_scans_and_translations.png)
+
+### Plate 7 — Original 1510 Manuscript Scan vs. Decipherment & Translation: Unread Dispatch to Niccolò Machiavelli (`EXP17`, `BNCF Carte Machiavelli V/134`)
+[![Plate 7](assets/plate7_machiavelli_1510_v134_decipherment.png)](assets/plate7_machiavelli_1510_v134_decipherment.png)
+
+---
+
+## Machiavelli 1510 Rosetta Decipherment (`EXP17`, `BNCF Carte Machiavelli V/134`)
+
+Using open-access full-resolution 1510 manuscript scans from the **Biblioteca Nazionale Centrale di Firenze (`teca.bncf.firenze.sbn.it`)**, we reconstructed the **67-entry August 1510 *Dieci di Balìa* syllabic-homophonic cipher key** from two Rosetta leaves in the exact same folder (`V/136` cipher ↔ transcription and `V/130` carrying **Niccolò Machiavelli's own handwritten interlinear decipherment**) and applied it deterministically to the previously **completely unread 17 August 1510 secret dispatch to Niccolò Machiavelli (`Carte Machiavelli V/134`, `cyphersolver #2911`)**:
+
+- **Held-Out `V/136` Rosetta Validation (`158` unseen chars):** **`98.73%` exact character accuracy (`CER = 0.0127`)**
+- **Blind 6-Language Showdown on Unread `V/134`:** **`renaissance_italian` #1 (`PPL5 = 15.09`, `lex3 = 53.9%`, `lex4 = 40.7%`, margin `+0.5387 nats/char`** over Spanish `25.87`, Latin `26.64`, French `32.34`, Polish `41.78`, German `67.32`)
+- **Null Controls:** 1,000-permutation **`z = +20.08σ` (`BH-FDR q = 3.08 × 10⁻⁸⁹`)**; 1,000-key-shuffle **`z = +4.19σ`** (real `15.09` vs shuffled-key mean `56.03`)
+- **Recovered Historical Content (`PARTIALLY_DECRYPTED`):** Secret August 1510 intelligence report from the Florentine War Council (*Dieci di Balìa*) to Machiavelli at King Louis XII's court regarding **Pope Julius II's Venetian galleys at Civitavecchia and Torre di San Vincenzo** (`galee ve[ni]tiane erano a la Torre a San Vincenti`, `di poi a Civita`), **Genoa and the French fleet** (`in porto e da Genova`, `che la armata francese`), **Roman affairs** (`delle cose di Roma`), and the **Duke of Urbino** (`avanti hieri il Duca di Urbino ... lasciato ... guardia ... se ne torno ... per timore`). See **Plate 7** for the original 1510 manuscript photo paired side-by-side with our Polish & English translation.
 
 ---
 

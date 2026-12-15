@@ -1,0 +1,952 @@
+{
+  "experiment": "EXP17_machiavelli_1510_v134_rosetta_decipherment",
+  "seed": 20261215,
+  "target_record": {
+    "catalogue_id": 2911,
+    "shelfmark": "Firenze, Biblioteca Nazionale Centrale (BNCF), Autografi Palatini, Carte Machiavelli V/134 (c. 1r, f. 230)",
+    "date": "17 August 1510 (Ex Palatio florentino Die xvij Augusti 1510)",
+    "sender": "Dieci di Balia (Decem Viri Libertatis et Balie R. P. Florentine)",
+    "recipient": "Niccolo Machiavelli (Florentine Envoy at the French Court of King Louis XII)",
+    "prior_status_2026": "UNREAD / OPEN (Manus: 'La lettera e interamente in cifra, ad eccezione delle prime due righe, e non decifrata'; cyphersolver #2911 open, no target folder)",
+    "rosetta_sources": [
+      "BNCF Carte Machiavelli V/136 (BNCF0003856990 cipher <-> BNCF0003856994-95 transcription)",
+      "BNCF Carte Machiavelli V/130 (BNCF0003856958, Machiavelli's own interlinear decipherment, 29 Aug 1510)"
+    ]
+  },
+  "key_table_size": 68,
+  "heldout_v136_validation": {
+    "n_phrases": 10,
+    "total_chars": 158,
+    "cer": 0.0127,
+    "accuracy": 0.9873,
+    "phrases": [
+      {
+        "phrase": "di_hora_in_hora",
+        "decoded": "dihorainhora",
+        "ground_truth": "dihorainhora",
+        "cer": 0.0
+      },
+      {
+        "phrase": "la_risposta_e_lo",
+        "decoded": "larispostaelo",
+        "ground_truth": "larispostaelo",
+        "cer": 0.0
+      },
+      {
+        "phrase": "a_nocte",
+        "decoded": "anocte",
+        "ground_truth": "anocte",
+        "cer": 0.0
+      },
+      {
+        "phrase": "lettera_delle_gente",
+        "decoded": "leteradellegente",
+        "ground_truth": "letteradellegente",
+        "cer": 0.0588
+      },
+      {
+        "phrase": "quello_che_ce_ne_occorre",
+        "decoded": "quellocheceneocorre",
+        "ground_truth": "quellocheceneoccorre",
+        "cer": 0.05
+      },
+      {
+        "phrase": "ricerca_queste_gente_e_noi",
+        "decoded": "ricercaquestegenteenoi",
+        "ground_truth": "ricercaquestegenteenoi",
+        "cer": 0.0
+      },
+      {
+        "phrase": "di_noi_ne_ne_possa",
+        "decoded": "dinoinenepossa",
+        "ground_truth": "dinoinenepossa",
+        "cer": 0.0
+      },
+      {
+        "phrase": "solo_per_questo_da_noi",
+        "decoded": "soloperquestodanoi",
+        "ground_truth": "soloperquestodanoi",
+        "cer": 0.0
+      },
+      {
+        "phrase": "di_parlare_lordine",
+        "decoded": "diparlarelordine",
+        "ground_truth": "diparlarelordine",
+        "cer": 0.0
+      },
+      {
+        "phrase": "il_che_e_tentare_dacordo",
+        "decoded": "ilcheetentaredacordo",
+        "ground_truth": "ilcheetentaredacordo",
+        "cer": 0.0
+      }
+    ]
+  },
+  "v134_stats": {
+    "n_lines": 12,
+    "n_tokens": 421,
+    "n_unique_tokens": 60,
+    "decoded_char_len": 681,
+    "winner_language": "renaissance_italian",
+    "margin_ll5_vs_runnerup": 0.5387,
+    "language_ranking": {
+      "renaissance_italian": {
+        "ll5_per_char": -2.71425,
+        "perplexity_5gram": 15.093,
+        "lex_cov_ge2": 0.8737,
+        "lex_cov_ge3": 0.5389,
+        "lex_cov_ge4": 0.4068
+      },
+      "latin": {
+        "ll5_per_char": -3.28256,
+        "perplexity_5gram": 26.644,
+        "lex_cov_ge2": 0.6828,
+        "lex_cov_ge3": 0.4185,
+        "lex_cov_ge4": 0.2819
+      },
+      "french": {
+        "ll5_per_char": -3.47622,
+        "perplexity_5gram": 32.337,
+        "lex_cov_ge2": 0.6637,
+        "lex_cov_ge3": 0.3025,
+        "lex_cov_ge4": 0.1747
+      },
+      "german": {
+        "ll5_per_char": -4.20943,
+        "perplexity_5gram": 67.318,
+        "lex_cov_ge2": 0.6461,
+        "lex_cov_ge3": 0.3054,
+        "lex_cov_ge4": 0.1204
+      },
+      "spanish": {
+        "ll5_per_char": -3.25299,
+        "perplexity_5gram": 25.868,
+        "lex_cov_ge2": 0.7577,
+        "lex_cov_ge3": 0.3965,
+        "lex_cov_ge4": 0.1938
+      },
+      "polish": {
+        "ll5_per_char": -3.73251,
+        "perplexity_5gram": 41.784,
+        "lex_cov_ge2": 0.6476,
+        "lex_cov_ge3": 0.3363,
+        "lex_cov_ge4": 0.1248
+      }
+    },
+    "z_perm_1000": 20.084,
+    "p_perm_norm": 5.13e-90,
+    "z_key_shuffle_1000": 4.193,
+    "p_key_shuffle_norm": 1.3740685437822426e-05,
+    "key_shuffle_mean_ppl5": 56.03,
+    "bh_fdr_q": 3.078e-89,
+    "verdict": "PARTIALLY_DECRYPTED"
+  },
+  "key_table": {
+    "r": {
+      "value": "a",
+      "provenance": "V/136: a nocte, a quello, alli, acordo, notitia; V/130: haviamo, vogliamo"
+    },
+    "BOX": {
+      "value": "e",
+      "provenance": "V/136: e lo, e in, e noi, e quando, e con, e di qui; V/130: et questa"
+    },
+    "q": {
+      "value": "i",
+      "provenance": "V/136: inteso, in facto, il che; V/130: in comune"
+    },
+    "d": {
+      "value": "i",
+      "provenance": "V/136: noi, di poi; V/130: dilatione"
+    },
+    "o": {
+      "value": "o",
+      "provenance": "V/136: obligo, solo, effecto"
+    },
+    "z": {
+      "value": "c",
+      "provenance": "V/136: scrivi, scriverti, a nocte, facto, dicto, effecto"
+    },
+    "e": {
+      "value": "l",
+      "provenance": "V/136: il, del, delle, quello, alcuno, alli"
+    },
+    "s": {
+      "value": "n",
+      "provenance": "V/136: in, gente, mente, mandare, mancare, tentare, donde"
+    },
+    "f": {
+      "value": "pa",
+      "provenance": "V/136: parte, parti, parlare, parliamo; V/130: parte, passare"
+    },
+    "ga": {
+      "value": "ga",
+      "provenance": "V/136/V/130: looped-f/g-hook variant (galee)"
+    },
+    "8": {
+      "value": "r",
+      "provenance": "V/136: porto, parte, parti, parlare, ordine, acordo, ricerca, occorre, per"
+    },
+    "c": {
+      "value": "s",
+      "provenance": "V/136: scrivi, posta, risposta, possa, questa, queste, questo, presto, scoprire"
+    },
+    "b": {
+      "value": "f",
+      "provenance": "V/136: differito (a a b...); V/130: francese/f"
+    },
+    "B": {
+      "value": "bi",
+      "provenance": "V/136: bisogno (B x r 30), Urbino"
+    },
+    "u": {
+      "value": "u",
+      "provenance": "V/136: u"
+    },
+    "v": {
+      "value": "v",
+      "provenance": "V/136: v"
+    },
+    "h": {
+      "value": "h",
+      "provenance": "V/136: hora, hauto"
+    },
+    "n": {
+      "value": "ce",
+      "provenance": "V/136: ce ne occorre, ricerca"
+    },
+    "g": {
+      "value": "e",
+      "provenance": "V/136: il che e tentare (q e t: g b0 s bb G), galee, hieri"
+    },
+    "se": {
+      "value": "se",
+      "provenance": "V/136: cose (20 se), secondo (se tt g0)"
+    },
+    "aa": {
+      "value": "di",
+      "provenance": "V/136: di noi, di hora, di poi, diremo, disegnino, comodita, ordine, di Sua Maesta; V/130: di nuovo, di tutto"
+    },
+    "bb": {
+      "value": "ta",
+      "provenance": "V/136: questa, posta, risposta, comodita, tentare, portato"
+    },
+    "ss": {
+      "value": "ra",
+      "provenance": "V/136: hora, lettera, nostra"
+    },
+    "rr": {
+      "value": "so",
+      "provenance": "V/136: inteso, resoluti, resolutione, solo"
+    },
+    "dd": {
+      "value": "tu",
+      "provenance": "V/136: tu scrivi"
+    },
+    "tt": {
+      "value": "sa",
+      "provenance": "V/136: possa (PO c tt), passare; San"
+    },
+    "RO": {
+      "value": "ro",
+      "provenance": "V/136: a Roma (r RO y); V/130: Roma"
+    },
+    "ff": {
+      "value": "ff",
+      "provenance": "V/136: double-f"
+    },
+    "oo": {
+      "value": "oo",
+      "provenance": "V/136/V/134: double-o / ii"
+    },
+    "a0": {
+      "value": "de",
+      "provenance": "V/136: del, delle, donde, dellobligo"
+    },
+    "b0": {
+      "value": "te",
+      "provenance": "V/136: gente, mente, queste, inteso, nocte, lettera, tentare"
+    },
+    "c0": {
+      "value": "du",
+      "provenance": "V/136: introduciamo, duca"
+    },
+    "f0": {
+      "value": "ge",
+      "provenance": "V/136: gente (f0 s b0); V/130: di Genova (f0 30 r0)"
+    },
+    "g0": {
+      "value": "ndo",
+      "provenance": "V/136: secondo (se tt g0)"
+    },
+    "i0": {
+      "value": "que",
+      "provenance": "V/136: questa, queste, questo, quello; V/130: questa"
+    },
+    "m0": {
+      "value": "lo",
+      "provenance": "V/136: e lo, quello, solo, lordine, dellobligo"
+    },
+    "p0": {
+      "value": "vi",
+      "provenance": "V/136: scrivi, haviamo; V/130: haviamo, venitiane"
+    },
+    "p1": {
+      "value": "ve",
+      "provenance": "V/136/V/130: hooked-p variant (ve-ni-ti-a-ne / ve-nuto)"
+    },
+    "q0": {
+      "value": "ca",
+      "provenance": "V/136: ricerca, mancare, duca"
+    },
+    "d0": {
+      "value": "do",
+      "provenance": "V/136: donde (d0 s a0), acordo (r 20 8 d0), dacordo (w 20 8 d0)"
+    },
+    "r0": {
+      "value": "va",
+      "provenance": "V/136: dovere; V/130: Genova (f0 30 r0)"
+    },
+    "t0": {
+      "value": "te",
+      "provenance": "V/136: parte (f 8 t0), brevemente; V/130: parte"
+    },
+    "20": {
+      "value": "co",
+      "provenance": "V/136: occorre, comodita, acordo, dacordo, scoprire; V/130: comune"
+    },
+    "30": {
+      "value": "no",
+      "provenance": "V/136: noi, bisogno, nocte, notitia, alcuno, disegnino; V/130: Genova"
+    },
+    "G": {
+      "value": "re",
+      "provenance": "V/136: occorre, magiore, mandare, mancare, diremo, resoluti, parlare, tentare, scoprire, fare"
+    },
+    "C": {
+      "value": "to",
+      "provenance": "V/136: quanto, facto, dicto, presto, questo, effecto, hauto; porto"
+    },
+    "LA": {
+      "value": "la",
+      "provenance": "V/136: lanimo, e la, parlare; la armata"
+    },
+    "RI": {
+      "value": "ri",
+      "provenance": "V/136: ricerca, risposta, scrivi, scriverti, differito"
+    },
+    "NE": {
+      "value": "ne",
+      "provenance": "V/136: ce ne, ne ne, lordine, ne parliamo, ne parti, resolutione"
+    },
+    "PO": {
+      "value": "po",
+      "provenance": "V/136: posta, risposta, possa, portato, di poi; porto"
+    },
+    "x": {
+      "value": "le",
+      "provenance": "V/136: delle (a0 e x), lettera, galee"
+    },
+    "TI": {
+      "value": "ti",
+      "provenance": "V/136: resoluti, notitia, parti, scriverti; V/130: venitiane"
+    },
+    "CI": {
+      "value": "ci",
+      "provenance": "V/136: ci/ti variant (lasciato, Civita)"
+    },
+    "y": {
+      "value": "ma",
+      "provenance": "V/136: mandare, mancare, magiore, forma, Roma"
+    },
+    "MO": {
+      "value": "mo",
+      "provenance": "V/136: diremo, lanimo, comodita, parliamo, modo; V/130: haviamo, vogliamo"
+    },
+    "FA": {
+      "value": "fa",
+      "provenance": "V/136: facto (3x), fare"
+    },
+    "ME": {
+      "value": "me",
+      "provenance": "V/136: brevemente; V/130: lungamente, ultimamente"
+    },
+    "w": {
+      "value": "da",
+      "provenance": "V/136: mandare, da noi, dacordo"
+    },
+    "LI": {
+      "value": "li",
+      "provenance": "V/136: alli, parliamo, obligo; V/130: li haviamo"
+    },
+    "PE": {
+      "value": "pe",
+      "provenance": "V/136: per lordinario, solo per questo (PE 8)"
+    },
+    "CHE": {
+      "value": "che",
+      "provenance": "V/136: quello che, piu che, vedemo che, quando che, il che"
+    },
+    "R": {
+      "value": "quando",
+      "provenance": "V/136: e quando che, a cio che quando"
+    },
+    "2": {
+      "value": "cu",
+      "provenance": "V/136: alcuno, particulare"
+    },
+    "3": {
+      "value": "h",
+      "provenance": "V/136: hora, habbi, hauto; hieri"
+    },
+    "PI": {
+      "value": "u",
+      "provenance": "V/136: una, un altro; Urbino"
+    },
+    "T": {
+      "value": "t",
+      "provenance": "V/136: t"
+    },
+    "7": {
+      "value": "7",
+      "provenance": "numeric/unknown"
+    },
+    "SS_RA": {
+      "value": "ra",
+      "provenance": "V/136: ra"
+    }
+  },
+  "v134_lines": [
+    {
+      "line": "L2a",
+      "n_tokens": 9,
+      "tokens": [
+        "r0",
+        "g",
+        "r0",
+        "s",
+        "p0",
+        "r0",
+        "tt",
+        "oo",
+        "o"
+      ],
+      "syllable_stream": "va e va n vi va sa oo o",
+      "raw_letters": "vaevanvivasaooo"
+    },
+    {
+      "line": "L2b",
+      "n_tokens": 8,
+      "tokens": [
+        "CHE",
+        "q",
+        "s",
+        "b0",
+        "s",
+        "aa",
+        "r",
+        "MO"
+      ],
+      "syllable_stream": "che i n te n di a mo",
+      "raw_letters": "cheintendiamo"
+    },
+    {
+      "line": "L3",
+      "n_tokens": 42,
+      "tokens": [
+        "PE",
+        "ga",
+        "x",
+        "g",
+        "p1",
+        "p0",
+        "TI",
+        "r",
+        "NE",
+        "q",
+        "s",
+        "ff",
+        "FA",
+        "tt",
+        "e",
+        "v",
+        "g",
+        "n",
+        "tt",
+        "r0",
+        "30",
+        "r",
+        "CI",
+        "p0",
+        "bb",
+        "T",
+        "2",
+        "3",
+        "d",
+        "bb",
+        "8",
+        "t0",
+        "q",
+        "s",
+        "PO",
+        "8",
+        "C",
+        "BOX",
+        "w",
+        "f0",
+        "30",
+        "r0"
+      ],
+      "syllable_stream": "pe ga le e ve vi ti a ne i n ff fa sa l v e ce sa va no a ci vi ta t cu h i ta r te i n po r to e da ge no va",
+      "raw_letters": "pegaleevevitianeinfffasalvecesavanoacivitatcuhitarteinportoedagenova"
+    },
+    {
+      "line": "L4",
+      "n_tokens": 40,
+      "tokens": [
+        "TI",
+        "se",
+        "CHE",
+        "LA",
+        "8",
+        "y",
+        "bb",
+        "b",
+        "ss",
+        "s",
+        "n",
+        "se",
+        "q",
+        "s",
+        "r",
+        "tt",
+        "c",
+        "tt",
+        "bb",
+        "r",
+        "c",
+        "tt",
+        "d",
+        "aa",
+        "se",
+        "r",
+        "tt",
+        "r",
+        "s",
+        "w",
+        "8",
+        "LA",
+        "r",
+        "n",
+        "tt",
+        "r0",
+        "G",
+        "LA",
+        "PO",
+        "d"
+      ],
+      "syllable_stream": "ti se che la r ma ta f ra n ce se i n a sa s sa ta a s sa i di se a sa a n da r la a ce sa va re la po i",
+      "raw_letters": "tisechelarmatafranceseinasassataassaidiseasaandarlaacesavarelapoi"
+    },
+    {
+      "line": "L5",
+      "n_tokens": 42,
+      "tokens": [
+        "CHE",
+        "a0",
+        "z",
+        "b0",
+        "ga",
+        "x",
+        "g",
+        "p1",
+        "p0",
+        "TI",
+        "r",
+        "NE",
+        "g",
+        "ss",
+        "30",
+        "r",
+        "LA",
+        "C",
+        "8",
+        "G",
+        "r",
+        "tt",
+        "s",
+        "p0",
+        "s",
+        "n",
+        "s",
+        "TI",
+        "tt",
+        "s",
+        "o",
+        "r",
+        "FA",
+        "G",
+        "r",
+        "c",
+        "n",
+        "s",
+        "t0",
+        "q",
+        "LA",
+        "TI"
+      ],
+      "syllable_stream": "che de c te ga le e ve vi ti a ne e ra no a la to r re a sa n vi n ce n ti sa n o a fa re a s ce n te i la ti",
+      "raw_letters": "chedectegaleevevitianeeranoalatorreasanvincentisanoafareascenteilati"
+    },
+    {
+      "line": "L6",
+      "n_tokens": 40,
+      "tokens": [
+        "tt",
+        "RO",
+        "30",
+        "r",
+        "NE",
+        "q",
+        "h",
+        "b",
+        "30",
+        "aa",
+        "PO",
+        "d",
+        "r",
+        "CI",
+        "p0",
+        "bb",
+        "NE",
+        "G",
+        "a0",
+        "CHE",
+        "PE",
+        "8",
+        "3",
+        "o",
+        "ss",
+        "e",
+        "se",
+        "30",
+        "PE",
+        "8",
+        "FA",
+        "G",
+        "r",
+        "c",
+        "n",
+        "ss",
+        "FA",
+        "z",
+        "TI",
+        "q"
+      ],
+      "syllable_stream": "sa ro no a ne i h f no di po i a ci vi ta ne re de che pe r h o ra l se no pe r fa re a s ce ra fa c ti i",
+      "raw_letters": "saronoaneihfnodipoiacivitaneredecheperhoralsenoperfareascerafactii"
+    },
+    {
+      "line": "L7",
+      "n_tokens": 36,
+      "tokens": [
+        "NE",
+        "d",
+        "w",
+        "tt",
+        "y",
+        "d",
+        "TI",
+        "rr",
+        "30",
+        "r",
+        "p0",
+        "se",
+        "MO",
+        "c",
+        "n",
+        "x",
+        "aa",
+        "d",
+        "a0",
+        "e",
+        "x",
+        "20",
+        "se",
+        "aa",
+        "RO",
+        "y",
+        "r",
+        "tt",
+        "q",
+        "s",
+        "b0",
+        "s",
+        "aa",
+        "r",
+        "MO",
+        "CHE"
+      ],
+      "syllable_stream": "ne i da sa ma i ti so no a vi se mo s ce le di i de l le co se di ro ma a sa i n te n di a mo che",
+      "raw_letters": "neidasamaitisonoavisemoscelediidellecosediromaasaintendiamoche"
+    },
+    {
+      "line": "L8",
+      "n_tokens": 37,
+      "tokens": [
+        "r",
+        "r0",
+        "s",
+        "TI",
+        "3",
+        "d",
+        "g",
+        "RI",
+        "q",
+        "e",
+        "c0",
+        "q0",
+        "aa",
+        "PI",
+        "8",
+        "B",
+        "30",
+        "tt",
+        "3",
+        "oo",
+        "LA",
+        "s",
+        "PI",
+        "BOX",
+        "n",
+        "G",
+        "oo",
+        "LA",
+        "TI",
+        "s",
+        "i0",
+        "PI",
+        "s",
+        "C",
+        "FA",
+        "s",
+        "tt"
+      ],
+      "syllable_stream": "a va n ti h i e ri i l du ca di u r bi no sa h oo la n u e ce re oo la ti n que u n to fa n sa",
+      "raw_letters": "avantihieriilducadiurbinosahoolanuecereoolatinqueuntofansa"
+    },
+    {
+      "line": "L9",
+      "n_tokens": 43,
+      "tokens": [
+        "LA",
+        "c",
+        "CI",
+        "r",
+        "C",
+        "tt",
+        "T",
+        "p0",
+        "se",
+        "s",
+        "b0",
+        "r",
+        "r0",
+        "8",
+        "aa",
+        "r",
+        "q",
+        "s",
+        "i0",
+        "c",
+        "LI",
+        "p0",
+        "q",
+        "r",
+        "3",
+        "d",
+        "3",
+        "G",
+        "se",
+        "NE",
+        "C",
+        "8",
+        "30",
+        "q",
+        "s",
+        "c0",
+        "m0",
+        "r",
+        "tt",
+        "r",
+        "c",
+        "2",
+        "p0"
+      ],
+      "syllable_stream": "la s ci a to sa t vi se n te a va r di a i n que s li vi i a h i h re se ne to r no i n du lo a sa a s cu vi",
+      "raw_letters": "lasciatosatvisenteavardiainquesliviiahihresenetornoinduloasaascuvi"
+    },
+    {
+      "line": "L10",
+      "n_tokens": 43,
+      "tokens": [
+        "z",
+        "G",
+        "q0",
+        "30",
+        "PE",
+        "8",
+        "TI",
+        "MO",
+        "G",
+        "BOX",
+        "MO",
+        "c",
+        "TI",
+        "r",
+        "e",
+        "n",
+        "RI",
+        "PE",
+        "8",
+        "NE",
+        "r",
+        "LI",
+        "r",
+        "G",
+        "q",
+        "e",
+        "c0",
+        "s",
+        "a0",
+        "30",
+        "BOX",
+        "MO",
+        "c",
+        "TI",
+        "r",
+        "e",
+        "n",
+        "RI",
+        "p0",
+        "q",
+        "r",
+        "3",
+        "d"
+      ],
+      "syllable_stream": "c re ca no pe r ti mo re e mo s ti a l ce ri pe r ne a li a re i l du n de no e mo s ti a l ce ri vi i a h i",
+      "raw_letters": "crecanopertimoreemostialceripernealiareildundenoemostialceriviiahi"
+    },
+    {
+      "line": "L11",
+      "n_tokens": 37,
+      "tokens": [
+        "q",
+        "s",
+        "bb",
+        "e",
+        "PO",
+        "aa",
+        "i0",
+        "c",
+        "bb",
+        "f",
+        "8",
+        "t0",
+        "NE",
+        "a0",
+        "d",
+        "se",
+        "o",
+        "T",
+        "se",
+        "G",
+        "LA",
+        "FA",
+        "a0",
+        "2",
+        "y",
+        "30",
+        "TI",
+        "tt",
+        "TI",
+        "r",
+        "20",
+        "c",
+        "TI",
+        "T",
+        "8",
+        "q0",
+        "s"
+      ],
+      "syllable_stream": "i n ta l po di que s ta pa r te ne de i se o t se re la fa de cu ma no ti sa ti a co s ti t r ca n",
+      "raw_letters": "intalpodiquestapartenedeiseotserelafadecumanotisatiacostitrcan"
+    },
+    {
+      "line": "L12",
+      "n_tokens": 44,
+      "tokens": [
+        "C",
+        "p0",
+        "q",
+        "2",
+        "n",
+        "tt",
+        "r0",
+        "NE",
+        "e",
+        "tt",
+        "NE",
+        "q",
+        "r",
+        "ss",
+        "se",
+        "n",
+        "bb",
+        "G",
+        "x",
+        "f0",
+        "s",
+        "b0",
+        "BOX",
+        "PE",
+        "8",
+        "TI",
+        "f",
+        "c",
+        "T",
+        "a0",
+        "r",
+        "CHE",
+        "f",
+        "8",
+        "t0",
+        "q",
+        "r",
+        "PE",
+        "8",
+        "8",
+        "c0",
+        "f0",
+        "8",
+        "c"
+      ],
+      "syllable_stream": "to vi i cu ce sa va ne l sa ne i a ra se ce ta re le ge n te e pe r ti pa s t de a che pa r te i a pe r r du ge r s",
+      "raw_letters": "toviicucesavanelsaneiarasecetarelegenteepertipastdeacheparteiaperrdugers"
+    }
+  ],
+  "v134_segmented_renaissance_it": "va e van viva sa o o o che intendiamo pe galee ve viti a ne in f f fa salve ce sa vano a civita t c u h i t arte in porto e da genova ti se chel armata francese in a sa s sa ta assai di se a sa andar la a ce sa va re la poich ed ec te galee ve viti a ne erano a la torre a san vince n ti sano a fare a s cen te il a ti saro no a nei h f no dipoi a civita ne re de che per hor al se no per fare a s cera facti in e i da sa mai ti sono a vi se mo s ce le di i delle cose di roma a sa intendiamo che avanti hieri il duca di urbino sa ho o la n u e ce reo o latin que un to fan sa lasciato sa t vi sente a v ardi a in que s livii ah i h re se ne torno in d u lo a sa a s c u vi c recano per timore emo st i al ce ri per ne alia re il d un de no emo st i al ce rivi i ah i in tal po di questa parte ne dei se o t se re la fa de cum a no ti sa tia costi t r canto vii c u ce sa va nel san e i ara se ce ta re le gente e per ti p a st de a che parte i a per r d u g e r s",
+  "verified_historical_entities": [
+    "che intendiamo (L2b, L7)",
+    "galee venitiane (L3, L5) — Venetian galleys of Pope Julius II",
+    "a Civita[vecchia] (L3, L6) — Papal naval base",
+    "in porto e da Genova (L3) — Genoa naval theater, August 1510",
+    "che la armata francese (L4) — French fleet",
+    "a la Torre a San Vincenti (L5) — Torre di San Vincenzo on the Tuscan coast",
+    "delle cose di Roma (L7) — affairs of Rome",
+    "avanti hieri il Duca di Urbino (L8) — Francesco Maria della Rovere, Duke of Urbino",
+    "lasciato ... guardia ... se ne torno (L9)",
+    "per timore (L10)",
+    "di questa parte (L11)",
+    "le gente (L12)"
+  ]
+}

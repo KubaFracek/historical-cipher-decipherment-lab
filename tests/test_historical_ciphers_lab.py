@@ -420,6 +420,24 @@ class TestCLIAndExperimentArtifacts(unittest.TestCase):
         for p in ROOT.rglob("*vatlib*"):
             self.assertIn("scratch", p.parts, f"Copyrighted Vatlib file outside scratch/: {p}")
 
+    def test_37_machiavelli_1510_rosetta_heldout_and_v134_gate(self) -> None:
+        m17 = json.loads((ROOT / "data" / "processed" / "exp17_machiavelli_1510_v134.json").read_text(encoding="utf-8"))
+        ho = m17["heldout_v136_validation"]
+        st = m17["v134_stats"]
+        self.assertGreaterEqual(ho["accuracy"], 0.95)
+        self.assertEqual(st["winner_language"], "renaissance_italian")
+        self.assertGreater(st["margin_ll5_vs_runnerup"], 0.40)
+        self.assertGreater(st["z_perm_1000"], 15.0)
+        self.assertLess(st["bh_fdr_q"], 1e-50)
+        self.assertGreater(st["z_key_shuffle_1000"], 3.5)
+        self.assertEqual(st["verdict"], "PARTIALLY_DECRYPTED")
+
+    def test_38_plate7_exists_and_no_private_decode_scans_committed(self) -> None:
+        p7 = ROOT / "assets" / "plate7_machiavelli_1510_v134_decipherment.png"
+        self.assertTrue(p7.exists() and p7.stat().st_size > 150_000)
+        for p in ROOT.rglob("*IMG_R546*"):
+            self.assertIn("scratch", p.parts, f"Private DECODE scan outside scratch/: {p}")
+
 
 if __name__ == "__main__":
     unittest.main()

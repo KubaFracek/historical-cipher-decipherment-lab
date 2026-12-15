@@ -93,3 +93,14 @@ This report documents the complete `EXP00`–`EXP08` experimental pipeline of `h
   - **`DECODE R5465` (`q65_V80`, `N=5,828`, 3 pages):** Strong noise margin (`PPL5=27.84` vs `44.93` noise, `ΔLL=+0.479`, `35/80` locked) but failed the 6-language gate (`latin` marginally beat `renaissance_italian`), strictly held as `UNBROKEN`.
 - **`EXP16` (`exp16_wave3_visual_plates`):** Rendered museum-grade Plates 5 & 6 (`plate5_sforza_r5464_breakthrough_edition.png`, `plate6_manuscript_scans_and_translations.png`) integrating open-access archival facsimiles (Cicco Simonetta 1474 CC BY-SA 3.0; Copiale 1740s Public Domain) and auditable Layer-1/Layer-2 diplomatic editions with English and Polish translations.
 
+---
+
+## Wave 4 Breakthrough (`EXP17`): Rosetta Decipherment of Unread 1510 Secret Dispatch to Niccolò Machiavelli (`BNCF Carte Machiavelli V/134`)
+
+- **Target:** `Firenze, BNCF, Autografi Palatini, Carte Machiavelli V/134` (`17 August 1510`, `Dieci di Balìa → Niccolò Machiavelli`, `cyphersolver #2911` open / 0% previously worked).
+- **Rosetta Key Extraction:** Reconstructed 67-entry August 1510 *Dieci di Balìa* syllabic-homophonic key table strictly from sibling leaves `V/136` (cipher ↔ transcription) and `V/130` (Machiavelli's own interlinear hand).
+- **Held-Out Validation (`V/136`, 158 unseen chars):** **`98.73%` exact character accuracy (`CER = 0.0127`)**.
+- **Blind Verification on Unread `V/134` (`data/processed/exp17_machiavelli_1510_v134.json`):** `renaissance_italian` #1 (`PPL5 = 15.09`, `margin = +0.5387`, `lex3 = 53.9%`, `lex4 = 40.7%`), 1,000-perm **`z = +20.08σ` (`BH-FDR q = 3.08e-89`)**, 1,000-key-shuffle **`z = +4.19σ`** (real `15.09` vs `56.03`), verdict **`PARTIALLY_DECRYPTED`**.
+- **Plate 7:** [`assets/plate7_machiavelli_1510_v134_decipherment.png`](assets/plate7_machiavelli_1510_v134_decipherment.png) pairs the full-resolution 1510 BNCF manuscript scan side-by-side with the verified key and Polish/English diplomatic translation.
+- **Unit Tests:** **38/38 passing** (`compileall` clean).
+
