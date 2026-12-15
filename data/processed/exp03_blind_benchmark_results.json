@@ -1,0 +1,895 @@
+{
+  "experiment": "exp03_solver_engine_and_blind_benchmark",
+  "seed": 20261215,
+  "zero_key_leakage": true,
+  "benchmark_count": 9,
+  "blind_language_id_correct": 7,
+  "blind_language_id_accuracy": 0.7778,
+  "mean_token_ser": 0.4168,
+  "mean_char_cer": 0.3865,
+  "verdict_counts": {
+    "SOLVED": 1,
+    "PARTIALLY_DECRYPTED": 4,
+    "UNBROKEN": 4
+  },
+  "total_runtime_sec": 298.47,
+  "benchmarks": [
+    {
+      "id": "bench_wasowicz_1662_pl",
+      "year": "1662-1663",
+      "cipher_type": "monoalphabetic",
+      "n_tokens": 625,
+      "vocab_size": 24,
+      "true_language": "polish",
+      "predicted_language": "polish",
+      "language_correct": true,
+      "language_margin": 1.2717,
+      "wrong_language_z": 5.862,
+      "verdict": "UNBROKEN",
+      "algorithm": "monoalphabetic_sa_hc",
+      "ll5_per_char": -3.11637,
+      "perplexity_5gram": 22.564,
+      "z_perm": 19.16,
+      "bh_fdr_q": 2.384e-81,
+      "lexicon_coverage_ge3": 0.4768,
+      "lexicon_coverage_ge4": 0.3616,
+      "diplomatic_crib_hits": [
+        "dwor",
+        "dzien",
+        "marszalek"
+      ],
+      "token_ser": {
+        "available": true,
+        "evaluated_tokens": 625,
+        "letter_tokens": 625,
+        "letter_accuracy": 0.8624,
+        "symbol_error_rate": 0.1376,
+        "null_tokens_gt": 0,
+        "null_recall": null
+      },
+      "char_error_rate_cer": 0.1376,
+      "decoded_preview": "w o i e w odar y uk i b la ze i owe u marszalkow i p nemo u c e ma tek i e jem b la ze i ow f tek i ej i nie ma i f ci n d i g e na ty tek i ej i p a ja tu n y sowe u tek i e je my p aj at in y sp a j",
+      "gt_preview": "woiewodaruykiblazeioweymarszalkowipnemoycematekielemblazeiowatekieliniemaiacindigenatutekielipalatynusoweytekielemupalat",
+      "all_languages_summary": {
+        "polish": {
+          "ll5_per_char": -3.11637,
+          "perplexity_5gram": 22.564,
+          "selection_score": -2.41365,
+          "lex_cov_ge3": 0.4768,
+          "lex_cov_ge4": 0.3616,
+          "z_perm": 19.16,
+          "bh_fdr_q": 2.384e-81,
+          "crib_hits": 3
+        },
+        "italian": {
+          "ll5_per_char": -3.99567,
+          "perplexity_5gram": 54.362,
+          "selection_score": -3.68535,
+          "lex_cov_ge3": 0.2768,
+          "lex_cov_ge4": 0.1376,
+          "z_perm": 13.383,
+          "bh_fdr_q": 4.57e-41,
+          "crib_hits": 0
+        },
+        "spanish": {
+          "ll5_per_char": -4.29298,
+          "perplexity_5gram": 73.184,
+          "selection_score": -4.03954,
+          "lex_cov_ge3": 0.256,
+          "lex_cov_ge4": 0.1024,
+          "z_perm": 14.089,
+          "bh_fdr_q": 6.681e-45,
+          "crib_hits": 0
+        },
+        "german": {
+          "ll5_per_char": -4.38516,
+          "perplexity_5gram": 80.251,
+          "selection_score": -4.15404,
+          "lex_cov_ge3": 0.2544,
+          "lex_cov_ge4": 0.0864,
+          "z_perm": 13.565,
+          "bh_fdr_q": 4.869e-42,
+          "crib_hits": 1
+        },
+        "french": {
+          "ll5_per_char": -4.44167,
+          "perplexity_5gram": 84.917,
+          "selection_score": -4.26815,
+          "lex_cov_ge3": 0.2224,
+          "lex_cov_ge4": 0.0544,
+          "z_perm": 14.038,
+          "bh_fdr_q": 9.1e-45,
+          "crib_hits": 0
+        },
+        "latin": {
+          "ll5_per_char": -4.67133,
+          "perplexity_5gram": 106.84,
+          "selection_score": -4.46901,
+          "lex_cov_ge3": 0.1808,
+          "lex_cov_ge4": 0.0896,
+          "z_perm": 11.581,
+          "bh_fdr_q": 2.561e-31,
+          "crib_hits": 0
+        }
+      },
+      "runtime_sec": 27.4
+    },
+    {
+      "id": "bench_borg_17c_la",
+      "year": "17th c.",
+      "cipher_type": "monoalphabetic",
+      "n_tokens": 3146,
+      "vocab_size": 57,
+      "true_language": "latin",
+      "predicted_language": "latin",
+      "language_correct": true,
+      "language_margin": 0.5449,
+      "wrong_language_z": 3.249,
+      "verdict": "PARTIALLY_DECRYPTED",
+      "algorithm": "homophonic_sa_hc",
+      "ll5_per_char": -2.49008,
+      "perplexity_5gram": 12.062,
+      "z_perm": 45.198,
+      "bh_fdr_q": 0.0,
+      "lexicon_coverage_ge3": 0.5606,
+      "lexicon_coverage_ge4": 0.4102,
+      "diplomatic_crib_hits": [
+        "dominus",
+        "roma",
+        "secretum"
+      ],
+      "token_ser": {
+        "available": false
+      },
+      "char_error_rate_cer": 0.11,
+      "decoded_preview": "i c alam en titi mi p u legi c a r d u i bene dic ti r os a r u m mente c r i spe a nam aes a nisi f e ni cul i o ni mi u r ti c e an et is s an g e l i c e f e ni cul i alte es q u ille iri dis t urb",
+      "gt_preview": "calamentithimipulegicarduibenedictirosarummenthecrispeanamiseanisifeniculioimiurthiceanetiangelicefeniculialtheesquillei",
+      "all_languages_summary": {
+        "latin": {
+          "ll5_per_char": -2.49008,
+          "perplexity_5gram": 12.062,
+          "selection_score": -1.68404,
+          "lex_cov_ge3": 0.5606,
+          "lex_cov_ge4": 0.4102,
+          "z_perm": 45.198,
+          "bh_fdr_q": 0.0,
+          "crib_hits": 3
+        },
+        "italian": {
+          "ll5_per_char": -2.88944,
+          "perplexity_5gram": 17.983,
+          "selection_score": -2.22893,
+          "lex_cov_ge3": 0.5192,
+          "lex_cov_ge4": 0.3162,
+          "z_perm": 30.554,
+          "bh_fdr_q": 7.464e-205,
+          "crib_hits": 1
+        },
+        "french": {
+          "ll5_per_char": -3.02972,
+          "perplexity_5gram": 20.691,
+          "selection_score": -2.69861,
+          "lex_cov_ge3": 0.3392,
+          "lex_cov_ge4": 0.1322,
+          "z_perm": 28.16,
+          "bh_fdr_q": 1.794e-174,
+          "crib_hits": 1
+        },
+        "german": {
+          "ll5_per_char": -3.12313,
+          "perplexity_5gram": 22.717,
+          "selection_score": -2.71134,
+          "lex_cov_ge3": 0.3754,
+          "lex_cov_ge4": 0.1799,
+          "z_perm": 27.892,
+          "bh_fdr_q": 2.518e-171,
+          "crib_hits": 0
+        },
+        "spanish": {
+          "ll5_per_char": -3.1803,
+          "perplexity_5gram": 24.054,
+          "selection_score": -2.79542,
+          "lex_cov_ge3": 0.369,
+          "lex_cov_ge4": 0.1621,
+          "z_perm": 27.634,
+          "bh_fdr_q": 2.575e-168,
+          "crib_hits": 1
+        },
+        "polish": {
+          "ll5_per_char": -3.44529,
+          "perplexity_5gram": 31.352,
+          "selection_score": -3.10851,
+          "lex_cov_ge3": 0.3566,
+          "lex_cov_ge4": 0.1306,
+          "z_perm": 25.606,
+          "bh_fdr_q": 6.517e-145,
+          "crib_hits": 0
+        }
+      },
+      "runtime_sec": 47.77
+    },
+    {
+      "id": "bench_contucio_1446_it",
+      "year": "1446",
+      "cipher_type": "homophonic",
+      "n_tokens": 225,
+      "vocab_size": 41,
+      "true_language": "italian",
+      "predicted_language": "italian",
+      "language_correct": true,
+      "language_margin": 0.2824,
+      "wrong_language_z": 2.074,
+      "verdict": "SOLVED",
+      "algorithm": "homophonic_sa_hc",
+      "ll5_per_char": -2.08333,
+      "perplexity_5gram": 8.031,
+      "z_perm": 13.135,
+      "bh_fdr_q": 2.076e-39,
+      "lexicon_coverage_ge3": 0.72,
+      "lexicon_coverage_ge4": 0.48,
+      "diplomatic_crib_hits": [],
+      "token_ser": {
+        "available": true,
+        "evaluated_tokens": 213,
+        "letter_tokens": 213,
+        "letter_accuracy": 0.723,
+        "symbol_error_rate": 0.277,
+        "null_tokens_gt": 0,
+        "null_recall": null
+      },
+      "char_error_rate_cer": 0.4066,
+      "decoded_preview": "tant orna des cat io ne della manto de n a mostra perde tar del mostro g an nord e lo resto co desso se ci fisse la pan ell apri n tan cossi lor e de ci bona r son al menti si trovi so e ali dis ca to",
+      "gt_preview": "tantoperladesfationedelducademilanoquantodelauostraperdetaetdeluostrodannoetdelorestorodessisefacesselapaceconlaqualefat",
+      "all_languages_summary": {
+        "italian": {
+          "ll5_per_char": -2.08333,
+          "perplexity_5gram": 8.031,
+          "selection_score": -1.11133,
+          "lex_cov_ge3": 0.72,
+          "lex_cov_ge4": 0.48,
+          "z_perm": 13.135,
+          "bh_fdr_q": 2.076e-39,
+          "crib_hits": 0
+        },
+        "spanish": {
+          "ll5_per_char": -2.12777,
+          "perplexity_5gram": 8.396,
+          "selection_score": -1.39377,
+          "lex_cov_ge3": 0.5778,
+          "lex_cov_ge4": 0.3511,
+          "z_perm": 13.813,
+          "bh_fdr_q": 6.408e-43,
+          "crib_hits": 1
+        },
+        "latin": {
+          "ll5_per_char": -2.19705,
+          "perplexity_5gram": 8.998,
+          "selection_score": -1.45707,
+          "lex_cov_ge3": 0.5911,
+          "lex_cov_ge4": 0.3511,
+          "z_perm": 12.38,
+          "bh_fdr_q": 2.021e-35,
+          "crib_hits": 0
+        },
+        "french": {
+          "ll5_per_char": -2.17552,
+          "perplexity_5gram": 8.807,
+          "selection_score": -1.61554,
+          "lex_cov_ge3": 0.4311,
+          "lex_cov_ge4": 0.2711,
+          "z_perm": 13.177,
+          "bh_fdr_q": 1.793e-39,
+          "crib_hits": 0
+        },
+        "german": {
+          "ll5_per_char": -2.34364,
+          "perplexity_5gram": 10.419,
+          "selection_score": -1.72763,
+          "lex_cov_ge3": 0.5022,
+          "lex_cov_ge4": 0.2889,
+          "z_perm": 12.3,
+          "bh_fdr_q": 4.549e-35,
+          "crib_hits": 0
+        },
+        "polish": {
+          "ll5_per_char": -2.51167,
+          "perplexity_5gram": 12.325,
+          "selection_score": -2.04767,
+          "lex_cov_ge3": 0.4578,
+          "lex_cov_ge4": 0.1911,
+          "z_perm": 12.559,
+          "bh_fdr_q": 2.646e-36,
+          "crib_hits": 0
+        }
+      },
+      "runtime_sec": 8.35
+    },
+    {
+      "id": "bench_esp318no95_1497_es",
+      "year": "1497",
+      "cipher_type": "homophonic_with_nulls",
+      "n_tokens": 1364,
+      "vocab_size": 58,
+      "true_language": "spanish",
+      "predicted_language": "spanish",
+      "language_correct": true,
+      "language_margin": 0.5639,
+      "wrong_language_z": 3.379,
+      "verdict": "PARTIALLY_DECRYPTED",
+      "algorithm": "homophonic_sa_hc",
+      "ll5_per_char": -2.3138,
+      "perplexity_5gram": 10.113,
+      "z_perm": 31.172,
+      "bh_fdr_q": 7.644e-213,
+      "lexicon_coverage_ge3": 0.5853,
+      "lexicon_coverage_ge4": 0.4613,
+      "diplomatic_crib_hits": [
+        "contra",
+        "dinero",
+        "enemigo",
+        "francia"
+      ],
+      "token_ser": {
+        "available": true,
+        "evaluated_tokens": 1344,
+        "letter_tokens": 1342,
+        "letter_accuracy": 0.9106,
+        "symbol_error_rate": 0.0908,
+        "null_tokens_gt": 2,
+        "null_recall": 0.0
+      },
+      "char_error_rate_cer": 0.1051,
+      "decoded_preview": "l l de lo he a su i no al se de oirle mi ti en do de a lo dicho sino su e crece cada h i a la carestia esperase dueno se podra a u em pan t o r h in e ro ni sin el l los franceses traen muchas b i tu ",
+      "gt_preview": "ydelodeaquinoalquedezirremitiendomealodichosinoquecrececadadialacarestiayesperasequenosepodraauerpanpordineronisinelylos",
+      "all_languages_summary": {
+        "spanish": {
+          "ll5_per_char": -2.3138,
+          "perplexity_5gram": 10.113,
+          "selection_score": -1.42766,
+          "lex_cov_ge3": 0.5853,
+          "lex_cov_ge4": 0.4613,
+          "z_perm": 31.172,
+          "bh_fdr_q": 7.644e-213,
+          "crib_hits": 4
+        },
+        "italian": {
+          "ll5_per_char": -2.62755,
+          "perplexity_5gram": 13.84,
+          "selection_score": -1.99152,
+          "lex_cov_ge3": 0.5221,
+          "lex_cov_ge4": 0.2971,
+          "z_perm": 23.609,
+          "bh_fdr_q": 3.082e-123,
+          "crib_hits": 1
+        },
+        "german": {
+          "ll5_per_char": -2.70727,
+          "perplexity_5gram": 14.988,
+          "selection_score": -2.17735,
+          "lex_cov_ge3": 0.4762,
+          "lex_cov_ge4": 0.2338,
+          "z_perm": 21.206,
+          "bh_fdr_q": 4.162e-100,
+          "crib_hits": 0
+        },
+        "french": {
+          "ll5_per_char": -2.67504,
+          "perplexity_5gram": 14.513,
+          "selection_score": -2.30086,
+          "lex_cov_ge3": 0.3563,
+          "lex_cov_ge4": 0.1584,
+          "z_perm": 27.146,
+          "bh_fdr_q": 4.2e-162,
+          "crib_hits": 1
+        },
+        "latin": {
+          "ll5_per_char": -2.79194,
+          "perplexity_5gram": 16.313,
+          "selection_score": -2.35634,
+          "lex_cov_ge3": 0.3854,
+          "lex_cov_ge4": 0.1942,
+          "z_perm": 22.609,
+          "bh_fdr_q": 2.132e-113,
+          "crib_hits": 0
+        },
+        "polish": {
+          "ll5_per_char": -3.10419,
+          "perplexity_5gram": 22.291,
+          "selection_score": -2.69478,
+          "lex_cov_ge3": 0.4106,
+          "lex_cov_ge4": 0.1664,
+          "z_perm": 22.673,
+          "bh_fdr_q": 6.189e-114,
+          "crib_hits": 0
+        }
+      },
+      "runtime_sec": 39.44
+    },
+    {
+      "id": "bench_saintluc_1586_fr",
+      "year": "1586",
+      "cipher_type": "nomenclator",
+      "n_tokens": 1315,
+      "vocab_size": 83,
+      "true_language": "french",
+      "predicted_language": "french",
+      "language_correct": true,
+      "language_margin": 0.6791,
+      "wrong_language_z": 3.787,
+      "verdict": "PARTIALLY_DECRYPTED",
+      "algorithm": "em_hmm_plus_homophonic_sa_hc",
+      "ll5_per_char": -2.53055,
+      "perplexity_5gram": 12.56,
+      "z_perm": 26.286,
+      "bh_fdr_q": 8.232e-152,
+      "lexicon_coverage_ge3": 0.5171,
+      "lexicon_coverage_ge4": 0.3559,
+      "diplomatic_crib_hits": [
+        "argent",
+        "entre",
+        "leurs"
+      ],
+      "token_ser": {
+        "available": true,
+        "evaluated_tokens": 1194,
+        "letter_tokens": 1168,
+        "letter_accuracy": 0.8861,
+        "symbol_error_rate": 0.1332,
+        "null_tokens_gt": 26,
+        "null_recall": 0.0
+      },
+      "char_error_rate_cer": 0.2794,
+      "decoded_preview": "s si mi eu r mes a cri u i tais la a e nui r o deux m o an as un g des liens ce nu o i ait a e pre st la d r es la l las eu r du p roc u r eu r de lac ont i e r ne ca lime l d an t s de ca fort p ri u",
+      "gt_preview": "simonsieurmescrivitiliaenvirodevxmoinsvngdesiensquienvoiaiciexpresquiladresalasevrdvprocvrevrdelaconciergequiaimeestants",
+      "all_languages_summary": {
+        "french": {
+          "ll5_per_char": -2.53055,
+          "perplexity_5gram": 12.56,
+          "selection_score": -1.81739,
+          "lex_cov_ge3": 0.5171,
+          "lex_cov_ge4": 0.3559,
+          "z_perm": 26.286,
+          "bh_fdr_q": 8.232e-152,
+          "crib_hits": 3
+        },
+        "spanish": {
+          "ll5_per_char": -2.96283,
+          "perplexity_5gram": 19.353,
+          "selection_score": -2.49645,
+          "lex_cov_ge3": 0.3938,
+          "lex_cov_ge4": 0.2142,
+          "z_perm": 19.947,
+          "bh_fdr_q": 2.391e-88,
+          "crib_hits": 0
+        },
+        "italian": {
+          "ll5_per_char": -2.98622,
+          "perplexity_5gram": 19.811,
+          "selection_score": -2.50116,
+          "lex_cov_ge3": 0.4167,
+          "lex_cov_ge4": 0.2204,
+          "z_perm": 16.252,
+          "bh_fdr_q": 1.306e-59,
+          "crib_hits": 1
+        },
+        "german": {
+          "ll5_per_char": -2.96188,
+          "perplexity_5gram": 19.334,
+          "selection_score": -2.57285,
+          "lex_cov_ge3": 0.359,
+          "lex_cov_ge4": 0.1685,
+          "z_perm": 18.514,
+          "bh_fdr_q": 1.596e-76,
+          "crib_hits": 0
+        },
+        "latin": {
+          "ll5_per_char": -3.08676,
+          "perplexity_5gram": 21.906,
+          "selection_score": -2.74026,
+          "lex_cov_ge3": 0.3275,
+          "lex_cov_ge4": 0.1475,
+          "z_perm": 15.965,
+          "bh_fdr_q": 1.12e-57,
+          "crib_hits": 0
+        },
+        "polish": {
+          "ll5_per_char": -3.35608,
+          "perplexity_5gram": 28.677,
+          "selection_score": -3.0288,
+          "lex_cov_ge3": 0.3466,
+          "lex_cov_ge4": 0.1269,
+          "z_perm": 18.202,
+          "bh_fdr_q": 3.745e-74,
+          "crib_hits": 0
+        }
+      },
+      "runtime_sec": 33.33
+    },
+    {
+      "id": "bench_copiale_1740s_de",
+      "year": "1740s",
+      "cipher_type": "homophonic_with_nulls",
+      "n_tokens": 4102,
+      "vocab_size": 95,
+      "true_language": "german",
+      "predicted_language": "german",
+      "language_correct": true,
+      "language_margin": 0.9357,
+      "wrong_language_z": 4.771,
+      "verdict": "PARTIALLY_DECRYPTED",
+      "algorithm": "homophonic_sa_hc",
+      "ll5_per_char": -2.41104,
+      "perplexity_5gram": 11.146,
+      "z_perm": 56.543,
+      "bh_fdr_q": 0.0,
+      "lexicon_coverage_ge3": 0.6203,
+      "lexicon_coverage_ge4": 0.3971,
+      "diplomatic_crib_hits": [
+        "antwort",
+        "nicht",
+        "sache",
+        "unter"
+      ],
+      "token_ser": {
+        "available": false
+      },
+      "char_error_rate_cer": 0.2,
+      "decoded_preview": "ter werfe tun do hn en wieder sp en t i g k ei t die e lehrzeit au stehe w ol en dr i ten s dies der zum v er g w eigen und dazu auf m das v er bin d lichtes ins a nh ei g i g zu man enges in et se l ",
+      "gt_preview": "terwerffenundohnewiederspenstigkeitdielehrzeitausstehenwolledrittensdiederzuverschweigenunddazuaufdasverbindlichstesicha",
+      "all_languages_summary": {
+        "german": {
+          "ll5_per_char": -2.41104,
+          "perplexity_5gram": 11.146,
+          "selection_score": -1.59582,
+          "lex_cov_ge3": 0.6203,
+          "lex_cov_ge4": 0.3971,
+          "z_perm": 56.543,
+          "bh_fdr_q": 0.0,
+          "crib_hits": 4
+        },
+        "italian": {
+          "ll5_per_char": -3.06904,
+          "perplexity_5gram": 21.521,
+          "selection_score": -2.53156,
+          "lex_cov_ge3": 0.4765,
+          "lex_cov_ge4": 0.2393,
+          "z_perm": 28.981,
+          "bh_fdr_q": 8.554e-185,
+          "crib_hits": 0
+        },
+        "french": {
+          "ll5_per_char": -3.08152,
+          "perplexity_5gram": 21.792,
+          "selection_score": -2.72661,
+          "lex_cov_ge3": 0.3435,
+          "lex_cov_ge4": 0.1484,
+          "z_perm": 26.312,
+          "bh_fdr_q": 8.447e-153,
+          "crib_hits": 0
+        },
+        "latin": {
+          "ll5_per_char": -3.16303,
+          "perplexity_5gram": 23.642,
+          "selection_score": -2.72828,
+          "lex_cov_ge3": 0.3955,
+          "lex_cov_ge4": 0.1902,
+          "z_perm": 25.638,
+          "bh_fdr_q": 2.913e-145,
+          "crib_hits": 0
+        },
+        "spanish": {
+          "ll5_per_char": -3.22916,
+          "perplexity_5gram": 25.258,
+          "selection_score": -2.83464,
+          "lex_cov_ge3": 0.3457,
+          "lex_cov_ge4": 0.177,
+          "z_perm": 29.148,
+          "bh_fdr_q": 8.854e-187,
+          "crib_hits": 0
+        },
+        "polish": {
+          "ll5_per_char": -3.52792,
+          "perplexity_5gram": 34.053,
+          "selection_score": -3.21787,
+          "lex_cov_ge3": 0.3152,
+          "lex_cov_ge4": 0.1246,
+          "z_perm": 30.914,
+          "bh_fdr_q": 1.144e-209,
+          "crib_hits": 0
+        }
+      },
+      "runtime_sec": 51.98
+    },
+    {
+      "id": "bench_rusdorff_1625_la",
+      "year": "1625",
+      "cipher_type": "nomenclator",
+      "n_tokens": 438,
+      "vocab_size": 86,
+      "true_language": "latin",
+      "predicted_language": "italian",
+      "language_correct": false,
+      "language_margin": 0.0103,
+      "wrong_language_z": 0.913,
+      "verdict": "UNBROKEN",
+      "algorithm": "homophonic_sa_hc",
+      "ll5_per_char": -2.59896,
+      "perplexity_5gram": 13.45,
+      "z_perm": 10.825,
+      "bh_fdr_q": 1.308e-27,
+      "lexicon_coverage_ge3": 0.5341,
+      "lexicon_coverage_ge4": 0.3624,
+      "diplomatic_crib_hits": [],
+      "token_ser": {
+        "available": true,
+        "evaluated_tokens": 344,
+        "letter_tokens": 344,
+        "letter_accuracy": 0.3372,
+        "symbol_error_rate": 0.6628,
+        "null_tokens_gt": 0,
+        "null_recall": null
+      },
+      "char_error_rate_cer": 0.7704,
+      "decoded_preview": "go cru tal calo g d rat i fa cera dir tuon c t ve tu vaso t in dig ro aia nato gl e diro ti lo s masso io vo a tema sit er lo n talpe se o rive i to er lassa i e nol e nel do ss ad ossa presa luce ne ",
+      "gt_preview": "secretissimispropositiointentiorexlegatusbritanicorobertoenstruvterogermaniapalatinatusprincepslegatusletendasrexsueciae",
+      "all_languages_summary": {
+        "italian": {
+          "ll5_per_char": -2.59896,
+          "perplexity_5gram": 13.45,
+          "selection_score": -1.86937,
+          "lex_cov_ge3": 0.5341,
+          "lex_cov_ge4": 0.3624,
+          "z_perm": 10.825,
+          "bh_fdr_q": 1.308e-27,
+          "crib_hits": 0
+        },
+        "latin": {
+          "ll5_per_char": -2.45421,
+          "perplexity_5gram": 11.637,
+          "selection_score": -1.87965,
+          "lex_cov_ge3": 0.4548,
+          "lex_cov_ge4": 0.274,
+          "z_perm": 12.777,
+          "bh_fdr_q": 3.285e-37,
+          "crib_hits": 0
+        },
+        "spanish": {
+          "ll5_per_char": -2.54382,
+          "perplexity_5gram": 12.728,
+          "selection_score": -2.03865,
+          "lex_cov_ge3": 0.4278,
+          "lex_cov_ge4": 0.2316,
+          "z_perm": 11.701,
+          "bh_fdr_q": 9.414e-32,
+          "crib_hits": 1
+        },
+        "french": {
+          "ll5_per_char": -2.54932,
+          "perplexity_5gram": 12.798,
+          "selection_score": -2.05328,
+          "lex_cov_ge3": 0.4309,
+          "lex_cov_ge4": 0.2238,
+          "z_perm": 11.309,
+          "bh_fdr_q": 7.091e-30,
+          "crib_hits": 0
+        },
+        "german": {
+          "ll5_per_char": -2.56106,
+          "perplexity_5gram": 12.949,
+          "selection_score": -2.07767,
+          "lex_cov_ge3": 0.4478,
+          "lex_cov_ge4": 0.2088,
+          "z_perm": 12.261,
+          "bh_fdr_q": 1.46e-34,
+          "crib_hits": 0
+        },
+        "polish": {
+          "ll5_per_char": -2.88998,
+          "perplexity_5gram": 17.993,
+          "selection_score": -2.65337,
+          "lex_cov_ge3": 0.3215,
+          "lex_cov_ge4": 0.0681,
+          "z_perm": 13.818,
+          "bh_fdr_q": 5.968e-43,
+          "crib_hits": 0
+        }
+      },
+      "runtime_sec": 11.05
+    },
+    {
+      "id": "bench_ceva_1632_it",
+      "year": "1632",
+      "cipher_type": "nomenclator",
+      "n_tokens": 1446,
+      "vocab_size": 127,
+      "true_language": "italian",
+      "predicted_language": "italian",
+      "language_correct": true,
+      "language_margin": 0.1488,
+      "wrong_language_z": 2.243,
+      "verdict": "UNBROKEN",
+      "algorithm": "homophonic_sa_hc",
+      "ll5_per_char": -2.69918,
+      "perplexity_5gram": 14.867,
+      "z_perm": 19.89,
+      "bh_fdr_q": 4.946e-88,
+      "lexicon_coverage_ge3": 0.4628,
+      "lexicon_coverage_ge4": 0.2325,
+      "diplomatic_crib_hits": [
+        "anno",
+        "pace"
+      ],
+      "token_ser": {
+        "available": true,
+        "evaluated_tokens": 1084,
+        "letter_tokens": 886,
+        "letter_accuracy": 0.4549,
+        "symbol_error_rate": 0.6162,
+        "null_tokens_gt": 198,
+        "null_recall": 0.0657
+      },
+      "char_error_rate_cer": 0.722,
+      "decoded_preview": "ce aita rie si io i u fermo re v nere le m t a e el tr o ci en pe de nos mie de sa ali mi g ci ai fide no sai u i a la vene a io du nos c rap imo tra or i a ti e il its a e nere se e uo nota po s c un",
+      "gt_preview": "levitoriediiequellaforzarenderanoperaventvrapivfacileavsilnegotioquelacomodamentedimonsieurmapivdificileasaiquelvnionepe",
+      "all_languages_summary": {
+        "italian": {
+          "ll5_per_char": -2.69918,
+          "perplexity_5gram": 14.867,
+          "selection_score": -2.17704,
+          "lex_cov_ge3": 0.4628,
+          "lex_cov_ge4": 0.2325,
+          "z_perm": 19.89,
+          "bh_fdr_q": 4.946e-88,
+          "crib_hits": 2
+        },
+        "latin": {
+          "ll5_per_char": -2.77368,
+          "perplexity_5gram": 16.017,
+          "selection_score": -2.32579,
+          "lex_cov_ge3": 0.419,
+          "lex_cov_ge4": 0.1921,
+          "z_perm": 17.874,
+          "bh_fdr_q": 9.452e-72,
+          "crib_hits": 1
+        },
+        "german": {
+          "ll5_per_char": -2.8137,
+          "perplexity_5gram": 16.671,
+          "selection_score": -2.39448,
+          "lex_cov_ge3": 0.3784,
+          "lex_cov_ge4": 0.1844,
+          "z_perm": 18.976,
+          "bh_fdr_q": 1.602e-80,
+          "crib_hits": 0
+        },
+        "french": {
+          "ll5_per_char": -2.81502,
+          "perplexity_5gram": 16.694,
+          "selection_score": -2.44674,
+          "lex_cov_ge3": 0.3402,
+          "lex_cov_ge4": 0.1594,
+          "z_perm": 19.558,
+          "bh_fdr_q": 2.667e-85,
+          "crib_hits": 0
+        },
+        "spanish": {
+          "ll5_per_char": -2.8469,
+          "perplexity_5gram": 17.234,
+          "selection_score": -2.46845,
+          "lex_cov_ge3": 0.3712,
+          "lex_cov_ge4": 0.1566,
+          "z_perm": 21.798,
+          "bh_fdr_q": 7.308e-105,
+          "crib_hits": 0
+        },
+        "polish": {
+          "ll5_per_char": -3.06851,
+          "perplexity_5gram": 21.51,
+          "selection_score": -2.66229,
+          "lex_cov_ge3": 0.4164,
+          "lex_cov_ge4": 0.1621,
+          "z_perm": 20.865,
+          "bh_fdr_q": 1.668e-96,
+          "crib_hits": 0
+        }
+      },
+      "runtime_sec": 35.46
+    },
+    {
+      "id": "bench_carpio_1677_es",
+      "year": "1677",
+      "cipher_type": "nomenclator",
+      "n_tokens": 1500,
+      "vocab_size": 164,
+      "true_language": "spanish",
+      "predicted_language": "italian",
+      "language_correct": false,
+      "language_margin": 0.0883,
+      "wrong_language_z": 1.741,
+      "verdict": "UNBROKEN",
+      "algorithm": "homophonic_sa_hc",
+      "ll5_per_char": -2.92896,
+      "perplexity_5gram": 18.708,
+      "z_perm": 16.917,
+      "bh_fdr_q": 2.538e-64,
+      "lexicon_coverage_ge3": 0.4576,
+      "lexicon_coverage_ge4": 0.2186,
+      "diplomatic_crib_hits": [],
+      "token_ser": {
+        "available": true,
+        "evaluated_tokens": 432,
+        "letter_tokens": 385,
+        "letter_accuracy": 0.0,
+        "symbol_error_rate": 1.0,
+        "null_tokens_gt": 47,
+        "null_recall": 0.0
+      },
+      "char_error_rate_cer": 0.7473,
+      "decoded_preview": "e usi reso sol us anca se le carta mien a in ci a se io noli in top e nega nati co pensee ch ir t pel di sa to a ti col dig at n d rio noli a al e ear d ni p r si e goda in g ni il la e gil od in i c ",
+      "gt_preview": "toserelasdendenciasdeestacordetesesirbeelelreynuestrosenorquediosguardepidaandienciarsusantidadyledigaloquecontinesudesp",
+      "all_languages_summary": {
+        "italian": {
+          "ll5_per_char": -2.92896,
+          "perplexity_5gram": 18.708,
+          "selection_score": -2.42793,
+          "lex_cov_ge3": 0.4576,
+          "lex_cov_ge4": 0.2186,
+          "z_perm": 16.917,
+          "bh_fdr_q": 2.538e-64,
+          "crib_hits": 0
+        },
+        "french": {
+          "ll5_per_char": -2.8916,
+          "perplexity_5gram": 18.022,
+          "selection_score": -2.51626,
+          "lex_cov_ge3": 0.3406,
+          "lex_cov_ge4": 0.1645,
+          "z_perm": 16.398,
+          "bh_fdr_q": 1.181e-60,
+          "crib_hits": 0
+        },
+        "spanish": {
+          "ll5_per_char": -2.92354,
+          "perplexity_5gram": 18.607,
+          "selection_score": -2.5725,
+          "lex_cov_ge3": 0.3019,
+          "lex_cov_ge4": 0.1594,
+          "z_perm": 17.413,
+          "bh_fdr_q": 9.927e-68,
+          "crib_hits": 0
+        },
+        "latin": {
+          "ll5_per_char": -3.00723,
+          "perplexity_5gram": 20.231,
+          "selection_score": -2.63683,
+          "lex_cov_ge3": 0.3506,
+          "lex_cov_ge4": 0.1575,
+          "z_perm": 15.451,
+          "bh_fdr_q": 3.736e-54,
+          "crib_hits": 0
+        },
+        "german": {
+          "ll5_per_char": -3.08699,
+          "perplexity_5gram": 21.911,
+          "selection_score": -2.73293,
+          "lex_cov_ge3": 0.3737,
+          "lex_cov_ge4": 0.1377,
+          "z_perm": 17.334,
+          "bh_fdr_q": 2.606e-67,
+          "crib_hits": 0
+        },
+        "polish": {
+          "ll5_per_char": -3.23432,
+          "perplexity_5gram": 25.389,
+          "selection_score": -2.85726,
+          "lex_cov_ge3": 0.3492,
+          "lex_cov_ge4": 0.1629,
+          "z_perm": 18.453,
+          "bh_fdr_q": 1.476e-75,
+          "crib_hits": 0
+        }
+      },
+      "runtime_sec": 38.57
+    }
+  ]
+}

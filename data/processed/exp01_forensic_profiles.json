@@ -1,0 +1,3385 @@
+{
+  "experiment": "exp01_cipher_forensics_and_classification",
+  "seed": 20261215,
+  "benchmark_classification_accuracy": 0.8889,
+  "benchmark_correct": 8,
+  "benchmark_total": 9,
+  "unsolved_predicted_class_counts": {
+    "homophonic": 5,
+    "monoalphabetic": 1,
+    "nomenclator": 9
+  },
+  "benchmarks": [
+    {
+      "id": "bench_wasowicz_1662_pl",
+      "n_tokens": 625,
+      "vocab_size": 24,
+      "v_over_26": 0.923,
+      "type_token_ratio": 0.0384,
+      "ioc": 0.05822,
+      "best_period": 10,
+      "max_periodic_ioc": 0.05975,
+      "periodic_ioc_ratio": 1.026,
+      "periodic_ioc_curve": {
+        "1": 0.05822,
+        "2": 0.05849,
+        "3": 0.05753,
+        "4": 0.05746,
+        "5": 0.05868,
+        "6": 0.05705,
+        "7": 0.05788,
+        "8": 0.05549,
+        "9": 0.0584,
+        "10": 0.05975,
+        "11": 0.05833,
+        "12": 0.05508,
+        "13": 0.05418,
+        "14": 0.05651,
+        "15": 0.05862,
+        "16": 0.05692,
+        "17": 0.05878,
+        "18": 0.05934,
+        "19": 0.05497,
+        "20": 0.05835
+      },
+      "h1_entropy": 4.2848,
+      "h2_entropy": 7.2704,
+      "h_cond_entropy": 2.9856,
+      "normalized_h1": 0.9345,
+      "hapax_symbol_count": 0,
+      "hapax_vocab_fraction": 0.0,
+      "hapax_token_fraction": 0.0,
+      "top5_token_mass": 0.4336,
+      "top10_symbols": [
+        [
+          "25",
+          68
+        ],
+        [
+          "90",
+          65
+        ],
+        [
+          "53",
+          50
+        ],
+        [
+          "70",
+          49
+        ],
+        [
+          "13",
+          39
+        ],
+        [
+          "72",
+          32
+        ],
+        [
+          "69",
+          32
+        ],
+        [
+          "96",
+          30
+        ],
+        [
+          "23",
+          29
+        ],
+        [
+          "52",
+          25
+        ]
+      ],
+      "repeated_ngrams": {
+        "repeat_rate_2gram": 0.83654,
+        "unique_2grams": 222,
+        "repeat_rate_3gram": 0.46388,
+        "unique_3grams": 433,
+        "repeat_rate_4gram": 0.29582,
+        "unique_4grams": 504
+      },
+      "candidate_nulls": [],
+      "nomenclator_split": {
+        "core_symbol_count": 24,
+        "nomenclator_symbol_count": 0,
+        "core_token_coverage": 1.0,
+        "nomenclator_token_fraction": 0.0,
+        "numeric_multidigit_split": false
+      },
+      "predicted_class": "monoalphabetic",
+      "classification_rationale": "Plaintext-like IoC=0.0582 (>=0.056) and H1=4.28 bits (<=4.55) consistent with 1-to-1 monoalphabetic substitution.",
+      "true_cipher_type": "monoalphabetic",
+      "true_coarse_class": "monoalphabetic",
+      "language": "polish",
+      "correct_classification": true
+    },
+    {
+      "id": "bench_borg_17c_la",
+      "n_tokens": 3146,
+      "vocab_size": 57,
+      "v_over_26": 2.192,
+      "type_token_ratio": 0.0181,
+      "ioc": 0.06067,
+      "best_period": 12,
+      "max_periodic_ioc": 0.06115,
+      "periodic_ioc_ratio": 1.008,
+      "periodic_ioc_curve": {
+        "1": 0.06067,
+        "2": 0.06065,
+        "3": 0.06089,
+        "4": 0.0607,
+        "5": 0.06046,
+        "6": 0.06085,
+        "7": 0.06051,
+        "8": 0.06059,
+        "9": 0.06096,
+        "10": 0.06037,
+        "11": 0.06103,
+        "12": 0.06115,
+        "13": 0.0599,
+        "14": 0.06085,
+        "15": 0.06086,
+        "16": 0.06078,
+        "17": 0.06098,
+        "18": 0.06058,
+        "19": 0.06043,
+        "20": 0.06095
+      },
+      "h1_entropy": 4.4136,
+      "h2_entropy": 7.826,
+      "h_cond_entropy": 3.4123,
+      "normalized_h1": 0.7567,
+      "hapax_symbol_count": 7,
+      "hapax_vocab_fraction": 0.1228,
+      "hapax_token_fraction": 0.0022,
+      "top5_token_mass": 0.4399,
+      "top10_symbols": [
+        [
+          "S009",
+          300
+        ],
+        [
+          "S006",
+          291
+        ],
+        [
+          "S012",
+          271
+        ],
+        [
+          "S008",
+          265
+        ],
+        [
+          "S003",
+          257
+        ],
+        [
+          "S019",
+          195
+        ],
+        [
+          "S015",
+          180
+        ],
+        [
+          "S005",
+          178
+        ],
+        [
+          "S018",
+          149
+        ],
+        [
+          "S014",
+          145
+        ]
+      ],
+      "repeated_ngrams": {
+        "repeat_rate_2gram": 0.94149,
+        "unique_2grams": 459,
+        "repeat_rate_3gram": 0.70738,
+        "unique_3grams": 1553,
+        "repeat_rate_4gram": 0.34648,
+        "unique_4grams": 2487
+      },
+      "candidate_nulls": [],
+      "nomenclator_split": {
+        "core_symbol_count": 33,
+        "nomenclator_symbol_count": 24,
+        "core_token_coverage": 0.9746,
+        "nomenclator_token_fraction": 0.0254,
+        "numeric_multidigit_split": false
+      },
+      "predicted_class": "monoalphabetic",
+      "classification_rationale": "Plaintext-like IoC=0.0607 (>=0.056) and H1=4.41 bits (<=4.55) consistent with 1-to-1 monoalphabetic substitution.",
+      "true_cipher_type": "monoalphabetic",
+      "true_coarse_class": "monoalphabetic",
+      "language": "latin",
+      "correct_classification": true
+    },
+    {
+      "id": "bench_contucio_1446_it",
+      "n_tokens": 225,
+      "vocab_size": 41,
+      "v_over_26": 1.577,
+      "type_token_ratio": 0.1822,
+      "ioc": 0.05528,
+      "best_period": 15,
+      "max_periodic_ioc": 0.06667,
+      "periodic_ioc_ratio": 1.206,
+      "periodic_ioc_curve": {
+        "1": 0.05528,
+        "2": 0.05386,
+        "3": 0.05189,
+        "4": 0.05314,
+        "5": 0.06404,
+        "6": 0.04846,
+        "7": 0.05698,
+        "8": 0.05852,
+        "9": 0.05593,
+        "10": 0.06266,
+        "11": 0.05568,
+        "12": 0.04621,
+        "13": 0.0636,
+        "14": 0.0584,
+        "15": 0.06667,
+        "16": 0.06094,
+        "17": 0.05042,
+        "18": 0.04286,
+        "19": 0.05167,
+        "20": 0.05273
+      },
+      "h1_entropy": 4.5633,
+      "h2_entropy": 6.9245,
+      "h_cond_entropy": 2.3613,
+      "normalized_h1": 0.8517,
+      "hapax_symbol_count": 12,
+      "hapax_vocab_fraction": 0.2927,
+      "hapax_token_fraction": 0.0533,
+      "top5_token_mass": 0.4533,
+      "top10_symbols": [
+        [
+          "e1",
+          29
+        ],
+        [
+          "s1",
+          23
+        ],
+        [
+          "a1",
+          17
+        ],
+        [
+          "o1",
+          17
+        ],
+        [
+          "t1",
+          16
+        ],
+        [
+          "d1",
+          13
+        ],
+        [
+          "e2",
+          11
+        ],
+        [
+          "l1",
+          10
+        ],
+        [
+          "r1",
+          10
+        ],
+        [
+          "a2",
+          10
+        ]
+      ],
+      "repeated_ngrams": {
+        "repeat_rate_2gram": 0.48661,
+        "unique_2grams": 150,
+        "repeat_rate_3gram": 0.2287,
+        "unique_3grams": 195,
+        "repeat_rate_4gram": 0.0991,
+        "unique_4grams": 211
+      },
+      "candidate_nulls": [
+        {
+          "symbol": "a2",
+          "count": 10,
+          "freq": 0.04444,
+          "norm_ctx_entropy": 0.9699,
+          "neighbor_uniqueness": 0.95,
+          "double_rate": 0.0,
+          "null_score": 0.9609,
+          "null_z": 1.837
+        },
+        {
+          "symbol": "u1",
+          "count": 5,
+          "freq": 0.02222,
+          "norm_ctx_entropy": 0.9139,
+          "neighbor_uniqueness": 0.9,
+          "double_rate": 0.0,
+          "null_score": 0.9076,
+          "null_z": 1.548
+        }
+      ],
+      "nomenclator_split": {
+        "core_symbol_count": 19,
+        "nomenclator_symbol_count": 22,
+        "core_token_coverage": 0.8578,
+        "nomenclator_token_fraction": 0.1422,
+        "numeric_multidigit_split": false
+      },
+      "predicted_class": "homophonic",
+      "classification_rationale": "Flattened frequency profile (IoC=0.0553, H1=4.56 bits, H_cond=2.36 bits) over |V|=41 symbols characteristic of homophonic substitution.",
+      "true_cipher_type": "homophonic",
+      "true_coarse_class": "homophonic",
+      "language": "italian",
+      "correct_classification": true
+    },
+    {
+      "id": "bench_esp318no95_1497_es",
+      "n_tokens": 1364,
+      "vocab_size": 58,
+      "v_over_26": 2.231,
+      "type_token_ratio": 0.0425,
+      "ioc": 0.04948,
+      "best_period": 17,
+      "max_periodic_ioc": 0.05142,
+      "periodic_ioc_ratio": 1.039,
+      "periodic_ioc_curve": {
+        "1": 0.04948,
+        "2": 0.05005,
+        "3": 0.0492,
+        "4": 0.04963,
+        "5": 0.04965,
+        "6": 0.04971,
+        "7": 0.04987,
+        "8": 0.04957,
+        "9": 0.0496,
+        "10": 0.04997,
+        "11": 0.0502,
+        "12": 0.0485,
+        "13": 0.04901,
+        "14": 0.05096,
+        "15": 0.04917,
+        "16": 0.05106,
+        "17": 0.05142,
+        "18": 0.05038,
+        "19": 0.04993,
+        "20": 0.04937
+      },
+      "h1_entropy": 4.7637,
+      "h2_entropy": 8.0827,
+      "h_cond_entropy": 3.319,
+      "normalized_h1": 0.8132,
+      "hapax_symbol_count": 14,
+      "hapax_vocab_fraction": 0.2414,
+      "hapax_token_fraction": 0.0103,
+      "top5_token_mass": 0.3915,
+      "top10_symbols": [
+        [
+          "X_",
+          139
+        ],
+        [
+          "=.",
+          132
+        ],
+        [
+          "77",
+          99
+        ],
+        [
+          "T:",
+          83
+        ],
+        [
+          "ct",
+          81
+        ],
+        [
+          "C.",
+          74
+        ],
+        [
+          "7+",
+          72
+        ],
+        [
+          "pi0",
+          64
+        ],
+        [
+          "7o",
+          58
+        ],
+        [
+          "n+",
+          51
+        ]
+      ],
+      "repeated_ngrams": {
+        "repeat_rate_2gram": 0.84593,
+        "unique_2grams": 437,
+        "repeat_rate_3gram": 0.40822,
+        "unique_3grams": 1006,
+        "repeat_rate_4gram": 0.14769,
+        "unique_4grams": 1247
+      },
+      "candidate_nulls": [],
+      "nomenclator_split": {
+        "core_symbol_count": 41,
+        "nomenclator_symbol_count": 17,
+        "core_token_coverage": 0.9853,
+        "nomenclator_token_fraction": 0.0147,
+        "numeric_multidigit_split": false
+      },
+      "predicted_class": "homophonic",
+      "classification_rationale": "Flattened frequency profile (IoC=0.0495, H1=4.76 bits, H_cond=3.32 bits) over |V|=58 symbols characteristic of homophonic substitution.",
+      "true_cipher_type": "homophonic_with_nulls",
+      "true_coarse_class": "homophonic",
+      "language": "spanish",
+      "correct_classification": true,
+      "null_eval": {
+        "gt_null_count": 1,
+        "pred_null_count": 0,
+        "hits": [],
+        "recall": 0.0
+      }
+    },
+    {
+      "id": "bench_saintluc_1586_fr",
+      "n_tokens": 1315,
+      "vocab_size": 83,
+      "v_over_26": 3.192,
+      "type_token_ratio": 0.0631,
+      "ioc": 0.02632,
+      "best_period": 17,
+      "max_periodic_ioc": 0.02773,
+      "periodic_ioc_ratio": 1.053,
+      "periodic_ioc_curve": {
+        "1": 0.02632,
+        "2": 0.0261,
+        "3": 0.0264,
+        "4": 0.02633,
+        "5": 0.02631,
+        "6": 0.02575,
+        "7": 0.02623,
+        "8": 0.02679,
+        "9": 0.02622,
+        "10": 0.02579,
+        "11": 0.02746,
+        "12": 0.02575,
+        "13": 0.02604,
+        "14": 0.02621,
+        "15": 0.02707,
+        "16": 0.02641,
+        "17": 0.02773,
+        "18": 0.02499,
+        "19": 0.02627,
+        "20": 0.0261
+      },
+      "h1_entropy": 5.5939,
+      "h2_entropy": 9.3632,
+      "h_cond_entropy": 3.7693,
+      "normalized_h1": 0.8775,
+      "hapax_symbol_count": 11,
+      "hapax_vocab_fraction": 0.1325,
+      "hapax_token_fraction": 0.0084,
+      "top5_token_mass": 0.2365,
+      "top10_symbols": [
+        [
+          "41",
+          94
+        ],
+        [
+          "09",
+          61
+        ],
+        [
+          "60",
+          53
+        ],
+        [
+          "38",
+          53
+        ],
+        [
+          "10",
+          50
+        ],
+        [
+          "26",
+          46
+        ],
+        [
+          "32",
+          46
+        ],
+        [
+          "67",
+          45
+        ],
+        [
+          "12",
+          43
+        ],
+        [
+          "44",
+          39
+        ]
+      ],
+      "repeated_ngrams": {
+        "repeat_rate_2gram": 0.58524,
+        "unique_2grams": 808,
+        "repeat_rate_3gram": 0.10053,
+        "unique_3grams": 1244,
+        "repeat_rate_4gram": 0.01601,
+        "unique_4grams": 1301
+      },
+      "candidate_nulls": [
+        {
+          "symbol": "22",
+          "count": 7,
+          "freq": 0.00532,
+          "norm_ctx_entropy": 1.0,
+          "neighbor_uniqueness": 1.0,
+          "double_rate": 0.0,
+          "null_score": 1.0,
+          "null_z": 2.323
+        },
+        {
+          "symbol": "24",
+          "count": 7,
+          "freq": 0.00532,
+          "norm_ctx_entropy": 1.0,
+          "neighbor_uniqueness": 1.0,
+          "double_rate": 0.0,
+          "null_score": 1.0,
+          "null_z": 2.323
+        },
+        {
+          "symbol": "45",
+          "count": 13,
+          "freq": 0.00989,
+          "norm_ctx_entropy": 0.9792,
+          "neighbor_uniqueness": 0.9615,
+          "double_rate": 0.0,
+          "null_score": 0.9713,
+          "null_z": 2.058
+        },
+        {
+          "symbol": "19",
+          "count": 7,
+          "freq": 0.00532,
+          "norm_ctx_entropy": 0.9491,
+          "neighbor_uniqueness": 0.9286,
+          "double_rate": 0.0,
+          "null_score": 0.9399,
+          "null_z": 1.767
+        },
+        {
+          "symbol": "48",
+          "count": 6,
+          "freq": 0.00456,
+          "norm_ctx_entropy": 0.9355,
+          "neighbor_uniqueness": 0.9167,
+          "double_rate": 0.0,
+          "null_score": 0.927,
+          "null_z": 1.648
+        },
+        {
+          "symbol": "82",
+          "count": 6,
+          "freq": 0.00456,
+          "norm_ctx_entropy": 0.9355,
+          "neighbor_uniqueness": 0.9167,
+          "double_rate": 0.0,
+          "null_score": 0.927,
+          "null_z": 1.648
+        },
+        {
+          "symbol": "14",
+          "count": 14,
+          "freq": 0.01065,
+          "norm_ctx_entropy": 0.9437,
+          "neighbor_uniqueness": 0.8929,
+          "double_rate": 0.0,
+          "null_score": 0.9208,
+          "null_z": 1.59
+        },
+        {
+          "symbol": "13",
+          "count": 16,
+          "freq": 0.01217,
+          "norm_ctx_entropy": 0.916,
+          "neighbor_uniqueness": 0.8438,
+          "double_rate": 0.0,
+          "null_score": 0.8835,
+          "null_z": 1.245
+        }
+      ],
+      "nomenclator_split": {
+        "core_symbol_count": 62,
+        "nomenclator_symbol_count": 21,
+        "core_token_coverage": 0.9764,
+        "nomenclator_token_fraction": 0.0236,
+        "numeric_multidigit_split": false
+      },
+      "predicted_class": "homophonic",
+      "classification_rationale": "Flattened frequency profile (IoC=0.0263, H1=5.59 bits, H_cond=3.77 bits) over |V|=83 symbols characteristic of homophonic substitution.",
+      "true_cipher_type": "nomenclator",
+      "true_coarse_class": "nomenclator",
+      "language": "french",
+      "correct_classification": false,
+      "null_eval": {
+        "gt_null_count": 10,
+        "pred_null_count": 8,
+        "hits": [
+          "82"
+        ],
+        "recall": 0.1
+      }
+    },
+    {
+      "id": "bench_copiale_1740s_de",
+      "n_tokens": 4102,
+      "vocab_size": 95,
+      "v_over_26": 3.654,
+      "type_token_ratio": 0.0232,
+      "ioc": 0.01777,
+      "best_period": 16,
+      "max_periodic_ioc": 0.01814,
+      "periodic_ioc_ratio": 1.021,
+      "periodic_ioc_curve": {
+        "1": 0.01777,
+        "2": 0.01789,
+        "3": 0.01775,
+        "4": 0.01786,
+        "5": 0.01781,
+        "6": 0.01778,
+        "7": 0.01772,
+        "8": 0.01805,
+        "9": 0.01761,
+        "10": 0.01802,
+        "11": 0.01768,
+        "12": 0.01765,
+        "13": 0.01778,
+        "14": 0.01784,
+        "15": 0.01779,
+        "16": 0.01814,
+        "17": 0.01771,
+        "18": 0.01765,
+        "19": 0.01804,
+        "20": 0.01811
+      },
+      "h1_entropy": 6.0297,
+      "h2_entropy": 10.2518,
+      "h_cond_entropy": 4.2222,
+      "normalized_h1": 0.9178,
+      "hapax_symbol_count": 12,
+      "hapax_vocab_fraction": 0.1263,
+      "hapax_token_fraction": 0.0029,
+      "top5_token_mass": 0.1638,
+      "top10_symbols": [
+        [
+          "S008",
+          151
+        ],
+        [
+          "S015",
+          149
+        ],
+        [
+          "S035",
+          138
+        ],
+        [
+          "S006",
+          121
+        ],
+        [
+          "S026",
+          113
+        ],
+        [
+          "S030",
+          108
+        ],
+        [
+          "S013",
+          96
+        ],
+        [
+          "S025",
+          94
+        ],
+        [
+          "S040",
+          92
+        ],
+        [
+          "S067",
+          92
+        ]
+      ],
+      "repeated_ngrams": {
+        "repeat_rate_2gram": 0.79639,
+        "unique_2grams": 1701,
+        "repeat_rate_3gram": 0.25537,
+        "unique_3grams": 3480,
+        "repeat_rate_4gram": 0.06904,
+        "unique_4grams": 3945
+      },
+      "candidate_nulls": [],
+      "nomenclator_split": {
+        "core_symbol_count": 73,
+        "nomenclator_symbol_count": 22,
+        "core_token_coverage": 0.9822,
+        "nomenclator_token_fraction": 0.0178,
+        "numeric_multidigit_split": false
+      },
+      "predicted_class": "homophonic",
+      "classification_rationale": "Flattened frequency profile (IoC=0.0178, H1=6.03 bits, H_cond=4.22 bits) over |V|=95 symbols characteristic of homophonic substitution.",
+      "true_cipher_type": "homophonic_with_nulls",
+      "true_coarse_class": "homophonic",
+      "language": "german",
+      "correct_classification": true
+    },
+    {
+      "id": "bench_rusdorff_1625_la",
+      "n_tokens": 438,
+      "vocab_size": 86,
+      "v_over_26": 3.308,
+      "type_token_ratio": 0.1963,
+      "ioc": 0.02726,
+      "best_period": 15,
+      "max_periodic_ioc": 0.03263,
+      "periodic_ioc_ratio": 1.197,
+      "periodic_ioc_curve": {
+        "1": 0.02726,
+        "2": 0.02784,
+        "3": 0.02815,
+        "4": 0.02779,
+        "5": 0.02892,
+        "6": 0.03025,
+        "7": 0.02798,
+        "8": 0.02834,
+        "9": 0.02725,
+        "10": 0.03121,
+        "11": 0.02722,
+        "12": 0.03026,
+        "13": 0.02694,
+        "14": 0.03121,
+        "15": 0.03263,
+        "16": 0.0283,
+        "17": 0.0292,
+        "18": 0.02816,
+        "19": 0.02964,
+        "20": 0.03004
+      },
+      "h1_entropy": 5.5921,
+      "h2_entropy": 8.1999,
+      "h_cond_entropy": 2.6078,
+      "normalized_h1": 0.8702,
+      "hapax_symbol_count": 34,
+      "hapax_vocab_fraction": 0.3953,
+      "hapax_token_fraction": 0.0776,
+      "top5_token_mass": 0.2694,
+      "top10_symbols": [
+        [
+          "25",
+          27
+        ],
+        [
+          "19",
+          26
+        ],
+        [
+          "16",
+          25
+        ],
+        [
+          "34",
+          20
+        ],
+        [
+          "22",
+          20
+        ],
+        [
+          "23",
+          20
+        ],
+        [
+          "18",
+          19
+        ],
+        [
+          "32",
+          15
+        ],
+        [
+          "49",
+          15
+        ],
+        [
+          "33",
+          14
+        ]
+      ],
+      "repeated_ngrams": {
+        "repeat_rate_2gram": 0.38215,
+        "unique_2grams": 333,
+        "repeat_rate_3gram": 0.12156,
+        "unique_3grams": 406,
+        "repeat_rate_4gram": 0.05287,
+        "unique_4grams": 423
+      },
+      "candidate_nulls": [
+        {
+          "symbol": "56",
+          "count": 5,
+          "freq": 0.01142,
+          "norm_ctx_entropy": 1.0,
+          "neighbor_uniqueness": 1.0,
+          "double_rate": 0.0,
+          "null_score": 1.0,
+          "null_z": 1.423
+        },
+        {
+          "symbol": "67",
+          "count": 6,
+          "freq": 0.0137,
+          "norm_ctx_entropy": 1.0,
+          "neighbor_uniqueness": 1.0,
+          "double_rate": 0.0,
+          "null_score": 1.0,
+          "null_z": 1.423
+        },
+        {
+          "symbol": "40",
+          "count": 5,
+          "freq": 0.01142,
+          "norm_ctx_entropy": 1.0,
+          "neighbor_uniqueness": 1.0,
+          "double_rate": 0.0,
+          "null_score": 1.0,
+          "null_z": 1.423
+        }
+      ],
+      "nomenclator_split": {
+        "core_symbol_count": 39,
+        "nomenclator_symbol_count": 47,
+        "core_token_coverage": 0.8379,
+        "nomenclator_token_fraction": 0.1621,
+        "numeric_multidigit_split": true
+      },
+      "predicted_class": "nomenclator",
+      "classification_rationale": "Distinct 1-2 digit homophonic core (39 syms) + 3+ digit nomenclator tail (47 syms, 16.2% tokens).",
+      "true_cipher_type": "nomenclator",
+      "true_coarse_class": "nomenclator",
+      "language": "latin",
+      "correct_classification": true
+    },
+    {
+      "id": "bench_ceva_1632_it",
+      "n_tokens": 1446,
+      "vocab_size": 127,
+      "v_over_26": 4.885,
+      "type_token_ratio": 0.0878,
+      "ioc": 0.01747,
+      "best_period": 12,
+      "max_periodic_ioc": 0.01819,
+      "periodic_ioc_ratio": 1.041,
+      "periodic_ioc_curve": {
+        "1": 0.01747,
+        "2": 0.01749,
+        "3": 0.01763,
+        "4": 0.01768,
+        "5": 0.0176,
+        "6": 0.01791,
+        "7": 0.01751,
+        "8": 0.01799,
+        "9": 0.01714,
+        "10": 0.01804,
+        "11": 0.01777,
+        "12": 0.01819,
+        "13": 0.01765,
+        "14": 0.01768,
+        "15": 0.01787,
+        "16": 0.01816,
+        "17": 0.01743,
+        "18": 0.01748,
+        "19": 0.01767,
+        "20": 0.01759
+      },
+      "h1_entropy": 6.1909,
+      "h2_entropy": 9.7718,
+      "h_cond_entropy": 3.5809,
+      "normalized_h1": 0.8859,
+      "hapax_symbol_count": 34,
+      "hapax_vocab_fraction": 0.2677,
+      "hapax_token_fraction": 0.0235,
+      "top5_token_mass": 0.1853,
+      "top10_symbols": [
+        [
+          "37",
+          71
+        ],
+        [
+          "59",
+          52
+        ],
+        [
+          "31",
+          50
+        ],
+        [
+          "81",
+          50
+        ],
+        [
+          "70",
+          45
+        ],
+        [
+          "47",
+          44
+        ],
+        [
+          "38",
+          38
+        ],
+        [
+          "28",
+          37
+        ],
+        [
+          "29",
+          33
+        ],
+        [
+          "19",
+          31
+        ]
+      ],
+      "repeated_ngrams": {
+        "repeat_rate_2gram": 0.47474,
+        "unique_2grams": 1018,
+        "repeat_rate_3gram": 0.08795,
+        "unique_3grams": 1379,
+        "repeat_rate_4gram": 0.02633,
+        "unique_4grams": 1424
+      },
+      "candidate_nulls": [
+        {
+          "symbol": "74",
+          "count": 6,
+          "freq": 0.00415,
+          "norm_ctx_entropy": 1.0,
+          "neighbor_uniqueness": 1.0,
+          "double_rate": 0.0,
+          "null_score": 1.0,
+          "null_z": 1.678
+        },
+        {
+          "symbol": "26",
+          "count": 7,
+          "freq": 0.00484,
+          "norm_ctx_entropy": 1.0,
+          "neighbor_uniqueness": 1.0,
+          "double_rate": 0.0,
+          "null_score": 1.0,
+          "null_z": 1.678
+        },
+        {
+          "symbol": "9",
+          "count": 7,
+          "freq": 0.00484,
+          "norm_ctx_entropy": 1.0,
+          "neighbor_uniqueness": 1.0,
+          "double_rate": 0.0,
+          "null_score": 1.0,
+          "null_z": 1.678
+        },
+        {
+          "symbol": "13",
+          "count": 12,
+          "freq": 0.0083,
+          "norm_ctx_entropy": 0.9768,
+          "neighbor_uniqueness": 0.9583,
+          "double_rate": 0.0,
+          "null_score": 0.9685,
+          "null_z": 1.415
+        },
+        {
+          "symbol": "93",
+          "count": 9,
+          "freq": 0.00622,
+          "norm_ctx_entropy": 0.9649,
+          "neighbor_uniqueness": 0.9444,
+          "double_rate": 0.0,
+          "null_score": 0.9557,
+          "null_z": 1.308
+        },
+        {
+          "symbol": "23",
+          "count": 16,
+          "freq": 0.01107,
+          "norm_ctx_entropy": 0.9688,
+          "neighbor_uniqueness": 0.9375,
+          "double_rate": 0.0,
+          "null_score": 0.9547,
+          "null_z": 1.3
+        },
+        {
+          "symbol": "51",
+          "count": 8,
+          "freq": 0.00553,
+          "norm_ctx_entropy": 0.9583,
+          "neighbor_uniqueness": 0.9375,
+          "double_rate": 0.0,
+          "null_score": 0.949,
+          "null_z": 1.252
+        }
+      ],
+      "nomenclator_split": {
+        "core_symbol_count": 78,
+        "nomenclator_symbol_count": 49,
+        "core_token_coverage": 0.9412,
+        "nomenclator_token_fraction": 0.0588,
+        "numeric_multidigit_split": true
+      },
+      "predicted_class": "nomenclator",
+      "classification_rationale": "Distinct 1-2 digit homophonic core (78 syms) + 3+ digit nomenclator tail (49 syms, 5.9% tokens).",
+      "true_cipher_type": "nomenclator",
+      "true_coarse_class": "nomenclator",
+      "language": "italian",
+      "correct_classification": true,
+      "null_eval": {
+        "gt_null_count": 10,
+        "pred_null_count": 7,
+        "hits": [
+          "23",
+          "26"
+        ],
+        "recall": 0.2
+      }
+    },
+    {
+      "id": "bench_carpio_1677_es",
+      "n_tokens": 1500,
+      "vocab_size": 164,
+      "v_over_26": 6.308,
+      "type_token_ratio": 0.1093,
+      "ioc": 0.01879,
+      "best_period": 14,
+      "max_periodic_ioc": 0.01959,
+      "periodic_ioc_ratio": 1.043,
+      "periodic_ioc_curve": {
+        "1": 0.01879,
+        "2": 0.01877,
+        "3": 0.0191,
+        "4": 0.0189,
+        "5": 0.01873,
+        "6": 0.0189,
+        "7": 0.01913,
+        "8": 0.01887,
+        "9": 0.0192,
+        "10": 0.01865,
+        "11": 0.01876,
+        "12": 0.01886,
+        "13": 0.01838,
+        "14": 0.01959,
+        "15": 0.01851,
+        "16": 0.01912,
+        "17": 0.01887,
+        "18": 0.01851,
+        "19": 0.01894,
+        "20": 0.01935
+      },
+      "h1_entropy": 6.2943,
+      "h2_entropy": 9.5681,
+      "h_cond_entropy": 3.2738,
+      "normalized_h1": 0.8555,
+      "hapax_symbol_count": 57,
+      "hapax_vocab_fraction": 0.3476,
+      "hapax_token_fraction": 0.038,
+      "top5_token_mass": 0.2247,
+      "top10_symbols": [
+        [
+          "ge",
+          72
+        ],
+        [
+          "24",
+          71
+        ],
+        [
+          "25",
+          67
+        ],
+        [
+          "20",
+          65
+        ],
+        [
+          "9",
+          62
+        ],
+        [
+          "41*",
+          46
+        ],
+        [
+          "50*",
+          37
+        ],
+        [
+          "go",
+          34
+        ],
+        [
+          "ma",
+          33
+        ],
+        [
+          "47",
+          32
+        ]
+      ],
+      "repeated_ngrams": {
+        "repeat_rate_2gram": 0.54636,
+        "unique_2grams": 946,
+        "repeat_rate_3gram": 0.18024,
+        "unique_3grams": 1341,
+        "repeat_rate_4gram": 0.07816,
+        "unique_4grams": 1431
+      },
+      "candidate_nulls": [
+        {
+          "symbol": "38",
+          "count": 7,
+          "freq": 0.00467,
+          "norm_ctx_entropy": 0.9491,
+          "neighbor_uniqueness": 0.9286,
+          "double_rate": 0.0,
+          "null_score": 0.9399,
+          "null_z": 2.357
+        },
+        {
+          "symbol": "r",
+          "count": 14,
+          "freq": 0.00933,
+          "norm_ctx_entropy": 0.925,
+          "neighbor_uniqueness": 0.8571,
+          "double_rate": 0.0,
+          "null_score": 0.8944,
+          "null_z": 1.915
+        },
+        {
+          "symbol": "116",
+          "count": 7,
+          "freq": 0.00467,
+          "norm_ctx_entropy": 0.879,
+          "neighbor_uniqueness": 0.8571,
+          "double_rate": 0.0,
+          "null_score": 0.8692,
+          "null_z": 1.67
+        },
+        {
+          "symbol": "33",
+          "count": 9,
+          "freq": 0.006,
+          "norm_ctx_entropy": 0.8948,
+          "neighbor_uniqueness": 0.8333,
+          "double_rate": 0.0,
+          "null_score": 0.8672,
+          "null_z": 1.65
+        },
+        {
+          "symbol": "31*",
+          "count": 17,
+          "freq": 0.01133,
+          "norm_ctx_entropy": 0.9028,
+          "neighbor_uniqueness": 0.8235,
+          "double_rate": 0.0,
+          "null_score": 0.8671,
+          "null_z": 1.649
+        },
+        {
+          "symbol": "31",
+          "count": 14,
+          "freq": 0.00933,
+          "norm_ctx_entropy": 0.892,
+          "neighbor_uniqueness": 0.8214,
+          "double_rate": 0.0,
+          "null_score": 0.8603,
+          "null_z": 1.583
+        }
+      ],
+      "nomenclator_split": {
+        "core_symbol_count": 80,
+        "nomenclator_symbol_count": 84,
+        "core_token_coverage": 0.92,
+        "nomenclator_token_fraction": 0.08,
+        "numeric_multidigit_split": false
+      },
+      "predicted_class": "nomenclator",
+      "classification_rationale": "Large vocabulary |V|=164, low IoC=0.0188, heavy rare-symbol tail (hapax tokens=3.8%, H1=6.29 bits).",
+      "true_cipher_type": "nomenclator",
+      "true_coarse_class": "nomenclator",
+      "language": "spanish",
+      "correct_classification": true,
+      "null_eval": {
+        "gt_null_count": 4,
+        "pred_null_count": 6,
+        "hits": [],
+        "recall": 0.0
+      }
+    }
+  ],
+  "unsolved_targets": [
+    {
+      "id": "unsolved_siena7_1450s_it",
+      "n_tokens": 363,
+      "vocab_size": 45,
+      "v_over_26": 1.731,
+      "type_token_ratio": 0.124,
+      "ioc": 0.03476,
+      "best_period": 15,
+      "max_periodic_ioc": 0.04253,
+      "periodic_ioc_ratio": 1.223,
+      "periodic_ioc_curve": {
+        "1": 0.03476,
+        "2": 0.03447,
+        "3": 0.0371,
+        "4": 0.03436,
+        "5": 0.03592,
+        "6": 0.03855,
+        "7": 0.03583,
+        "8": 0.03669,
+        "9": 0.03642,
+        "10": 0.03624,
+        "11": 0.03254,
+        "12": 0.03768,
+        "13": 0.03434,
+        "14": 0.03617,
+        "15": 0.04253,
+        "16": 0.0359,
+        "17": 0.03746,
+        "18": 0.03617,
+        "19": 0.03798,
+        "20": 0.03089
+      },
+      "h1_entropy": 5.0055,
+      "h2_entropy": 7.7844,
+      "h_cond_entropy": 2.7788,
+      "normalized_h1": 0.9114,
+      "hapax_symbol_count": 9,
+      "hapax_vocab_fraction": 0.2,
+      "hapax_token_fraction": 0.0248,
+      "top5_token_mass": 0.2975,
+      "top10_symbols": [
+        [
+          "x",
+          25
+        ],
+        [
+          "c",
+          24
+        ],
+        [
+          "4",
+          23
+        ],
+        [
+          "oo",
+          18
+        ],
+        [
+          "V",
+          18
+        ],
+        [
+          "8",
+          17
+        ],
+        [
+          "3",
+          16
+        ],
+        [
+          "o",
+          15
+        ],
+        [
+          "p",
+          15
+        ],
+        [
+          "a",
+          15
+        ]
+      ],
+      "repeated_ngrams": {
+        "repeat_rate_2gram": 0.40884,
+        "unique_2grams": 264,
+        "repeat_rate_3gram": 0.09418,
+        "unique_3grams": 341,
+        "repeat_rate_4gram": 0.04444,
+        "unique_4grams": 351
+      },
+      "candidate_nulls": [
+        {
+          "symbol": "6",
+          "count": 6,
+          "freq": 0.01653,
+          "norm_ctx_entropy": 1.0,
+          "neighbor_uniqueness": 1.0,
+          "double_rate": 0.0,
+          "null_score": 1.0,
+          "null_z": 1.32
+        },
+        {
+          "symbol": "=",
+          "count": 5,
+          "freq": 0.01377,
+          "norm_ctx_entropy": 1.0,
+          "neighbor_uniqueness": 1.0,
+          "double_rate": 0.0,
+          "null_score": 1.0,
+          "null_z": 1.32
+        },
+        {
+          "symbol": "+",
+          "count": 10,
+          "freq": 0.02755,
+          "norm_ctx_entropy": 1.0,
+          "neighbor_uniqueness": 1.0,
+          "double_rate": 0.0,
+          "null_score": 1.0,
+          "null_z": 1.32
+        }
+      ],
+      "nomenclator_split": {
+        "core_symbol_count": 32,
+        "nomenclator_symbol_count": 13,
+        "core_token_coverage": 0.9532,
+        "nomenclator_token_fraction": 0.0468,
+        "numeric_multidigit_split": false
+      },
+      "predicted_class": "homophonic",
+      "classification_rationale": "Flattened frequency profile (IoC=0.0348, H1=5.01 bits, H_cond=2.78 bits) over |V|=45 symbols characteristic of homophonic substitution.",
+      "year": "c. 1450s",
+      "region": "Italy (Siena)",
+      "status_2026": "UNSOLVED",
+      "suspected_languages": [
+        "italian",
+        "latin"
+      ]
+    },
+    {
+      "id": "unsolved_siena19_1450s_it",
+      "n_tokens": 118,
+      "vocab_size": 37,
+      "v_over_26": 1.423,
+      "type_token_ratio": 0.3136,
+      "ioc": 0.0339,
+      "best_period": 20,
+      "max_periodic_ioc": 0.045,
+      "periodic_ioc_ratio": 1.328,
+      "periodic_ioc_curve": {
+        "1": 0.0339,
+        "2": 0.03244,
+        "3": 0.03457,
+        "4": 0.03502,
+        "5": 0.03254,
+        "6": 0.03021,
+        "7": 0.03901,
+        "8": 0.03342,
+        "9": 0.03195,
+        "10": 0.03303,
+        "11": 0.03893,
+        "12": 0.03472,
+        "13": 0.02778,
+        "14": 0.03997,
+        "15": 0.04206,
+        "16": 0.03199,
+        "17": 0.02913,
+        "18": 0.02169,
+        "19": 0.03058,
+        "20": 0.045
+      },
+      "h1_entropy": 4.8512,
+      "h2_entropy": 6.5969,
+      "h_cond_entropy": 1.7457,
+      "normalized_h1": 0.9312,
+      "hapax_symbol_count": 11,
+      "hapax_vocab_fraction": 0.2973,
+      "hapax_token_fraction": 0.0932,
+      "top5_token_mass": 0.3305,
+      "top10_symbols": [
+        [
+          "7",
+          10
+        ],
+        [
+          "TRI",
+          10
+        ],
+        [
+          "5",
+          7
+        ],
+        [
+          "SI",
+          6
+        ],
+        [
+          "r",
+          6
+        ],
+        [
+          "3",
+          6
+        ],
+        [
+          "f",
+          5
+        ],
+        [
+          "B",
+          5
+        ],
+        [
+          "1",
+          5
+        ],
+        [
+          "p",
+          4
+        ]
+      ],
+      "repeated_ngrams": {
+        "repeat_rate_2gram": 0.23932,
+        "unique_2grams": 102,
+        "repeat_rate_3gram": 0.06897,
+        "unique_3grams": 112,
+        "repeat_rate_4gram": 0.01739,
+        "unique_4grams": 114
+      },
+      "candidate_nulls": [],
+      "nomenclator_split": {
+        "core_symbol_count": 17,
+        "nomenclator_symbol_count": 20,
+        "core_token_coverage": 0.7542,
+        "nomenclator_token_fraction": 0.2458,
+        "numeric_multidigit_split": false
+      },
+      "predicted_class": "homophonic",
+      "classification_rationale": "Flattened frequency profile (IoC=0.0339, H1=4.85 bits, H_cond=1.75 bits) over |V|=37 symbols characteristic of homophonic substitution.",
+      "year": "c. 1450s",
+      "region": "Italy (Siena)",
+      "status_2026": "UNSOLVED",
+      "suspected_languages": [
+        "italian",
+        "latin"
+      ]
+    },
+    {
+      "id": "unsolved_siena21_1450s_it",
+      "n_tokens": 107,
+      "vocab_size": 35,
+      "v_over_26": 1.346,
+      "type_token_ratio": 0.3271,
+      "ioc": 0.04779,
+      "best_period": 20,
+      "max_periodic_ioc": 0.09667,
+      "periodic_ioc_ratio": 2.023,
+      "periodic_ioc_curve": {
+        "1": 0.04779,
+        "2": 0.04838,
+        "3": 0.04855,
+        "4": 0.05182,
+        "5": 0.06797,
+        "6": 0.05242,
+        "7": 0.03912,
+        "8": 0.04533,
+        "9": 0.04478,
+        "10": 0.07374,
+        "11": 0.03384,
+        "12": 0.05622,
+        "13": 0.0464,
+        "14": 0.03231,
+        "15": 0.07937,
+        "16": 0.04226,
+        "17": 0.05098,
+        "18": 0.05,
+        "19": 0.07193,
+        "20": 0.09667
+      },
+      "h1_entropy": 4.5785,
+      "h2_entropy": 6.3292,
+      "h_cond_entropy": 1.7507,
+      "normalized_h1": 0.8926,
+      "hapax_symbol_count": 16,
+      "hapax_vocab_fraction": 0.4571,
+      "hapax_token_fraction": 0.1495,
+      "top5_token_mass": 0.4393,
+      "top10_symbols": [
+        [
+          "f",
+          13
+        ],
+        [
+          "o",
+          11
+        ],
+        [
+          "LAM",
+          10
+        ],
+        [
+          "+",
+          7
+        ],
+        [
+          "DC",
+          6
+        ],
+        [
+          "TTT",
+          6
+        ],
+        [
+          "J",
+          5
+        ],
+        [
+          "c",
+          4
+        ],
+        [
+          "n",
+          4
+        ],
+        [
+          "E",
+          3
+        ]
+      ],
+      "repeated_ngrams": {
+        "repeat_rate_2gram": 0.34906,
+        "unique_2grams": 86,
+        "repeat_rate_3gram": 0.05714,
+        "unique_3grams": 102,
+        "repeat_rate_4gram": 0.01923,
+        "unique_4grams": 103
+      },
+      "candidate_nulls": [],
+      "nomenclator_split": {
+        "core_symbol_count": 35,
+        "nomenclator_symbol_count": 0,
+        "core_token_coverage": 1.0,
+        "nomenclator_token_fraction": 0.0,
+        "numeric_multidigit_split": false
+      },
+      "predicted_class": "homophonic",
+      "classification_rationale": "Flattened frequency profile (IoC=0.0478, H1=4.58 bits, H_cond=1.75 bits) over |V|=35 symbols characteristic of homophonic substitution.",
+      "year": "c. 1450s",
+      "region": "Italy (Siena)",
+      "status_2026": "UNSOLVED",
+      "suspected_languages": [
+        "italian",
+        "latin"
+      ]
+    },
+    {
+      "id": "unsolved_mercoeur1586_fr",
+      "n_tokens": 217,
+      "vocab_size": 55,
+      "v_over_26": 2.115,
+      "type_token_ratio": 0.2535,
+      "ioc": 0.02505,
+      "best_period": 11,
+      "max_periodic_ioc": 0.02993,
+      "periodic_ioc_ratio": 1.195,
+      "periodic_ioc_curve": {
+        "1": 0.02505,
+        "2": 0.02499,
+        "3": 0.02194,
+        "4": 0.02385,
+        "5": 0.02295,
+        "6": 0.02169,
+        "7": 0.02396,
+        "8": 0.02177,
+        "9": 0.02507,
+        "10": 0.02411,
+        "11": 0.02993,
+        "12": 0.02161,
+        "13": 0.02677,
+        "14": 0.02509,
+        "15": 0.01929,
+        "16": 0.02495,
+        "17": 0.02393,
+        "18": 0.02344,
+        "19": 0.02935,
+        "20": 0.02646
+      },
+      "h1_entropy": 5.3882,
+      "h2_entropy": 7.6067,
+      "h_cond_entropy": 2.2185,
+      "normalized_h1": 0.932,
+      "hapax_symbol_count": 13,
+      "hapax_vocab_fraction": 0.2364,
+      "hapax_token_fraction": 0.0599,
+      "top5_token_mass": 0.2627,
+      "top10_symbols": [
+        [
+          "y",
+          16
+        ],
+        [
+          "so",
+          12
+        ],
+        [
+          "4",
+          10
+        ],
+        [
+          "9",
+          10
+        ],
+        [
+          "dag",
+          9
+        ],
+        [
+          "phi",
+          7
+        ],
+        [
+          "7",
+          7
+        ],
+        [
+          "beta",
+          7
+        ],
+        [
+          "Gam",
+          6
+        ],
+        [
+          "u",
+          6
+        ]
+      ],
+      "repeated_ngrams": {
+        "repeat_rate_2gram": 0.14815,
+        "unique_2grams": 200,
+        "repeat_rate_3gram": 0.0,
+        "unique_3grams": 215,
+        "repeat_rate_4gram": 0.0,
+        "unique_4grams": 214
+      },
+      "candidate_nulls": [
+        {
+          "symbol": "sig",
+          "count": 5,
+          "freq": 0.02304,
+          "norm_ctx_entropy": 1.0,
+          "neighbor_uniqueness": 1.0,
+          "double_rate": 0.0,
+          "null_score": 1.0,
+          "null_z": 1.547
+        },
+        {
+          "symbol": "7",
+          "count": 7,
+          "freq": 0.03226,
+          "norm_ctx_entropy": 1.0,
+          "neighbor_uniqueness": 1.0,
+          "double_rate": 0.0,
+          "null_score": 1.0,
+          "null_z": 1.547
+        },
+        {
+          "symbol": "om",
+          "count": 6,
+          "freq": 0.02765,
+          "norm_ctx_entropy": 1.0,
+          "neighbor_uniqueness": 1.0,
+          "double_rate": 0.0,
+          "null_score": 1.0,
+          "null_z": 1.547
+        },
+        {
+          "symbol": "eps",
+          "count": 6,
+          "freq": 0.02765,
+          "norm_ctx_entropy": 1.0,
+          "neighbor_uniqueness": 1.0,
+          "double_rate": 0.0,
+          "null_score": 1.0,
+          "null_z": 1.547
+        }
+      ],
+      "nomenclator_split": {
+        "core_symbol_count": 32,
+        "nomenclator_symbol_count": 23,
+        "core_token_coverage": 0.8479,
+        "nomenclator_token_fraction": 0.1521,
+        "numeric_multidigit_split": false
+      },
+      "predicted_class": "homophonic",
+      "classification_rationale": "Flattened frequency profile (IoC=0.0250, H1=5.39 bits, H_cond=2.22 bits) over |V|=55 symbols characteristic of homophonic substitution.",
+      "year": "1586",
+      "region": "France",
+      "status_2026": "UNSOLVED",
+      "suspected_languages": [
+        "french",
+        "latin"
+      ]
+    },
+    {
+      "id": "unsolved_nevers1595_fr",
+      "n_tokens": 753,
+      "vocab_size": 54,
+      "v_over_26": 2.077,
+      "type_token_ratio": 0.0717,
+      "ioc": 0.06047,
+      "best_period": 13,
+      "max_periodic_ioc": 0.06427,
+      "periodic_ioc_ratio": 1.063,
+      "periodic_ioc_curve": {
+        "1": 0.06047,
+        "2": 0.06102,
+        "3": 0.05998,
+        "4": 0.06078,
+        "5": 0.0602,
+        "6": 0.05967,
+        "7": 0.06108,
+        "8": 0.0605,
+        "9": 0.05955,
+        "10": 0.06012,
+        "11": 0.05883,
+        "12": 0.06014,
+        "13": 0.06427,
+        "14": 0.06213,
+        "15": 0.05941,
+        "16": 0.05996,
+        "17": 0.06046,
+        "18": 0.05845,
+        "19": 0.06183,
+        "20": 0.05905
+      },
+      "h1_entropy": 4.7234,
+      "h2_entropy": 7.8957,
+      "h_cond_entropy": 3.1723,
+      "normalized_h1": 0.8208,
+      "hapax_symbol_count": 8,
+      "hapax_vocab_fraction": 0.1481,
+      "hapax_token_fraction": 0.0106,
+      "top5_token_mass": 0.4582,
+      "top10_symbols": [
+        [
+          "1",
+          112
+        ],
+        [
+          "2",
+          92
+        ],
+        [
+          "o",
+          74
+        ],
+        [
+          "3",
+          35
+        ],
+        [
+          "7",
+          32
+        ],
+        [
+          "4",
+          30
+        ],
+        [
+          "9",
+          28
+        ],
+        [
+          "R",
+          25
+        ],
+        [
+          "T",
+          23
+        ],
+        [
+          "d",
+          20
+        ]
+      ],
+      "repeated_ngrams": {
+        "repeat_rate_2gram": 0.6383,
+        "unique_2grams": 385,
+        "repeat_rate_3gram": 0.25433,
+        "unique_3grams": 631,
+        "repeat_rate_4gram": 0.052,
+        "unique_4grams": 730
+      },
+      "candidate_nulls": [
+        {
+          "symbol": "D",
+          "count": 5,
+          "freq": 0.00664,
+          "norm_ctx_entropy": 1.0,
+          "neighbor_uniqueness": 1.0,
+          "double_rate": 0.0,
+          "null_score": 1.0,
+          "null_z": 1.353
+        }
+      ],
+      "nomenclator_split": {
+        "core_symbol_count": 40,
+        "nomenclator_symbol_count": 14,
+        "core_token_coverage": 0.9734,
+        "nomenclator_token_fraction": 0.0266,
+        "numeric_multidigit_split": false
+      },
+      "predicted_class": "homophonic",
+      "classification_rationale": "Flattened frequency profile (IoC=0.0605, H1=4.72 bits, H_cond=3.17 bits) over |V|=54 symbols characteristic of homophonic substitution.",
+      "year": "1595",
+      "region": "France",
+      "status_2026": "UNSOLVED",
+      "suspected_languages": [
+        "french",
+        "italian"
+      ]
+    },
+    {
+      "id": "unsolved_sirtori1604_it_es",
+      "n_tokens": 747,
+      "vocab_size": 29,
+      "v_over_26": 1.115,
+      "type_token_ratio": 0.0388,
+      "ioc": 0.07087,
+      "best_period": 5,
+      "max_periodic_ioc": 0.07159,
+      "periodic_ioc_ratio": 1.01,
+      "periodic_ioc_curve": {
+        "1": 0.07087,
+        "2": 0.07035,
+        "3": 0.07061,
+        "4": 0.06952,
+        "5": 0.07159,
+        "6": 0.06996,
+        "7": 0.06828,
+        "8": 0.06932,
+        "9": 0.06938,
+        "10": 0.07086,
+        "11": 0.07047,
+        "12": 0.06839,
+        "13": 0.07027,
+        "14": 0.06779,
+        "15": 0.07083,
+        "16": 0.07038,
+        "17": 0.07132,
+        "18": 0.0668,
+        "19": 0.0713,
+        "20": 0.06878
+      },
+      "h1_entropy": 4.1397,
+      "h2_entropy": 7.351,
+      "h_cond_entropy": 3.2113,
+      "normalized_h1": 0.8521,
+      "hapax_symbol_count": 4,
+      "hapax_vocab_fraction": 0.1379,
+      "hapax_token_fraction": 0.0054,
+      "top5_token_mass": 0.5127,
+      "top10_symbols": [
+        [
+          "N",
+          102
+        ],
+        [
+          "3",
+          85
+        ],
+        [
+          "B",
+          77
+        ],
+        [
+          "P",
+          67
+        ],
+        [
+          "F",
+          52
+        ],
+        [
+          "S",
+          40
+        ],
+        [
+          "A",
+          34
+        ],
+        [
+          "K",
+          33
+        ],
+        [
+          "L",
+          32
+        ],
+        [
+          "D",
+          32
+        ]
+      ],
+      "repeated_ngrams": {
+        "repeat_rate_2gram": 0.81635,
+        "unique_2grams": 273,
+        "repeat_rate_3gram": 0.38255,
+        "unique_3grams": 562,
+        "repeat_rate_4gram": 0.10349,
+        "unique_4grams": 703
+      },
+      "candidate_nulls": [
+        {
+          "symbol": "O",
+          "count": 7,
+          "freq": 0.00937,
+          "norm_ctx_entropy": 0.9491,
+          "neighbor_uniqueness": 0.9286,
+          "double_rate": 0.0,
+          "null_score": 0.9399,
+          "null_z": 1.665
+        },
+        {
+          "symbol": "8",
+          "count": 6,
+          "freq": 0.00803,
+          "norm_ctx_entropy": 0.9355,
+          "neighbor_uniqueness": 0.9167,
+          "double_rate": 0.0,
+          "null_score": 0.927,
+          "null_z": 1.6
+        },
+        {
+          "symbol": "Z",
+          "count": 5,
+          "freq": 0.00669,
+          "norm_ctx_entropy": 0.9139,
+          "neighbor_uniqueness": 0.9,
+          "double_rate": 0.0,
+          "null_score": 0.9076,
+          "null_z": 1.501
+        }
+      ],
+      "nomenclator_split": {
+        "core_symbol_count": 29,
+        "nomenclator_symbol_count": 0,
+        "core_token_coverage": 1.0,
+        "nomenclator_token_fraction": 0.0,
+        "numeric_multidigit_split": false
+      },
+      "predicted_class": "monoalphabetic",
+      "classification_rationale": "Plaintext-like IoC=0.0709 (>=0.056) and H1=4.14 bits (<=4.55) consistent with 1-to-1 monoalphabetic substitution.",
+      "year": "1604",
+      "region": "Italy / Spain",
+      "status_2026": "UNSOLVED",
+      "suspected_languages": [
+        "italian",
+        "spanish",
+        "latin"
+      ]
+    },
+    {
+      "id": "unsolved_catinat1702_fr",
+      "n_tokens": 591,
+      "vocab_size": 185,
+      "v_over_26": 7.115,
+      "type_token_ratio": 0.313,
+      "ioc": 0.00867,
+      "best_period": 13,
+      "max_periodic_ioc": 0.01009,
+      "periodic_ioc_ratio": 1.165,
+      "periodic_ioc_curve": {
+        "1": 0.00867,
+        "2": 0.00832,
+        "3": 0.00858,
+        "4": 0.008,
+        "5": 0.00858,
+        "6": 0.00802,
+        "7": 0.00818,
+        "8": 0.00812,
+        "9": 0.00887,
+        "10": 0.00873,
+        "11": 0.00803,
+        "12": 0.00759,
+        "13": 0.01009,
+        "14": 0.00862,
+        "15": 0.0089,
+        "16": 0.00799,
+        "17": 0.00843,
+        "18": 0.00827,
+        "19": 0.00867,
+        "20": 0.00882
+      },
+      "h1_entropy": 7.0364,
+      "h2_entropy": 8.9467,
+      "h_cond_entropy": 1.9103,
+      "normalized_h1": 0.9343,
+      "hapax_symbol_count": 63,
+      "hapax_vocab_fraction": 0.3405,
+      "hapax_token_fraction": 0.1066,
+      "top5_token_mass": 0.1286,
+      "top10_symbols": [
+        [
+          "50",
+          18
+        ],
+        [
+          "28",
+          17
+        ],
+        [
+          "13",
+          15
+        ],
+        [
+          "22",
+          14
+        ],
+        [
+          "30",
+          12
+        ],
+        [
+          "84",
+          11
+        ],
+        [
+          "393",
+          10
+        ],
+        [
+          "14",
+          10
+        ],
+        [
+          "291",
+          9
+        ],
+        [
+          "277",
+          9
+        ]
+      ],
+      "repeated_ngrams": {
+        "repeat_rate_2gram": 0.21525,
+        "unique_2grams": 520,
+        "repeat_rate_3gram": 0.09508,
+        "unique_3grams": 560,
+        "repeat_rate_4gram": 0.05102,
+        "unique_4grams": 573
+      },
+      "candidate_nulls": [
+        {
+          "symbol": "109",
+          "count": 5,
+          "freq": 0.00846,
+          "norm_ctx_entropy": 1.0,
+          "neighbor_uniqueness": 1.0,
+          "double_rate": 0.0,
+          "null_score": 1.0,
+          "null_z": 1.384
+        },
+        {
+          "symbol": "350",
+          "count": 6,
+          "freq": 0.01015,
+          "norm_ctx_entropy": 1.0,
+          "neighbor_uniqueness": 1.0,
+          "double_rate": 0.0,
+          "null_score": 1.0,
+          "null_z": 1.384
+        },
+        {
+          "symbol": "188",
+          "count": 5,
+          "freq": 0.00846,
+          "norm_ctx_entropy": 1.0,
+          "neighbor_uniqueness": 1.0,
+          "double_rate": 0.0,
+          "null_score": 1.0,
+          "null_z": 1.384
+        },
+        {
+          "symbol": "120",
+          "count": 5,
+          "freq": 0.00846,
+          "norm_ctx_entropy": 1.0,
+          "neighbor_uniqueness": 1.0,
+          "double_rate": 0.0,
+          "null_score": 1.0,
+          "null_z": 1.384
+        }
+      ],
+      "nomenclator_split": {
+        "core_symbol_count": 75,
+        "nomenclator_symbol_count": 110,
+        "core_token_coverage": 0.7343,
+        "nomenclator_token_fraction": 0.2657,
+        "numeric_multidigit_split": false
+      },
+      "predicted_class": "nomenclator",
+      "classification_rationale": "Large vocabulary |V|=185, low IoC=0.0087, heavy rare-symbol tail (hapax tokens=10.7%, H1=7.04 bits).",
+      "year": "1702",
+      "region": "France / Switzerland",
+      "status_2026": "UNSOLVED",
+      "suspected_languages": [
+        "french"
+      ]
+    },
+    {
+      "id": "unsolved_goertz1717_de",
+      "n_tokens": 809,
+      "vocab_size": 175,
+      "v_over_26": 6.731,
+      "type_token_ratio": 0.2163,
+      "ioc": 0.01746,
+      "best_period": 8,
+      "max_periodic_ioc": 0.01915,
+      "periodic_ioc_ratio": 1.097,
+      "periodic_ioc_curve": {
+        "1": 0.01746,
+        "2": 0.01757,
+        "3": 0.01784,
+        "4": 0.01802,
+        "5": 0.01727,
+        "6": 0.01787,
+        "7": 0.0163,
+        "8": 0.01915,
+        "9": 0.01836,
+        "10": 0.0172,
+        "11": 0.01752,
+        "12": 0.01819,
+        "13": 0.01724,
+        "14": 0.01647,
+        "15": 0.01858,
+        "16": 0.01881,
+        "17": 0.01595,
+        "18": 0.01818,
+        "19": 0.01578,
+        "20": 0.01695
+      },
+      "h1_entropy": 6.5719,
+      "h2_entropy": 9.0462,
+      "h_cond_entropy": 2.4743,
+      "normalized_h1": 0.882,
+      "hapax_symbol_count": 64,
+      "hapax_vocab_fraction": 0.3657,
+      "hapax_token_fraction": 0.0791,
+      "top5_token_mass": 0.2089,
+      "top10_symbols": [
+        [
+          "778",
+          67
+        ],
+        [
+          "748",
+          32
+        ],
+        [
+          "113",
+          28
+        ],
+        [
+          "687",
+          24
+        ],
+        [
+          "27",
+          18
+        ],
+        [
+          "757",
+          18
+        ],
+        [
+          "286",
+          17
+        ],
+        [
+          "792",
+          17
+        ],
+        [
+          "49",
+          17
+        ],
+        [
+          "89",
+          16
+        ]
+      ],
+      "repeated_ngrams": {
+        "repeat_rate_2gram": 0.37005,
+        "unique_2grams": 616,
+        "repeat_rate_3gram": 0.12515,
+        "unique_3grams": 749,
+        "repeat_rate_4gram": 0.02357,
+        "unique_4grams": 796
+      },
+      "candidate_nulls": [
+        {
+          "symbol": "368",
+          "count": 10,
+          "freq": 0.01236,
+          "norm_ctx_entropy": 0.9699,
+          "neighbor_uniqueness": 0.95,
+          "double_rate": 0.0,
+          "null_score": 0.9609,
+          "null_z": 1.531
+        },
+        {
+          "symbol": "394",
+          "count": 7,
+          "freq": 0.00865,
+          "norm_ctx_entropy": 0.9491,
+          "neighbor_uniqueness": 0.9286,
+          "double_rate": 0.0,
+          "null_score": 0.9399,
+          "null_z": 1.334
+        },
+        {
+          "symbol": "528",
+          "count": 7,
+          "freq": 0.00865,
+          "norm_ctx_entropy": 0.9491,
+          "neighbor_uniqueness": 0.9286,
+          "double_rate": 0.0,
+          "null_score": 0.9399,
+          "null_z": 1.334
+        },
+        {
+          "symbol": "461",
+          "count": 7,
+          "freq": 0.00865,
+          "norm_ctx_entropy": 0.9491,
+          "neighbor_uniqueness": 0.9286,
+          "double_rate": 0.0,
+          "null_score": 0.9399,
+          "null_z": 1.334
+        },
+        {
+          "symbol": "323",
+          "count": 6,
+          "freq": 0.00742,
+          "norm_ctx_entropy": 0.9355,
+          "neighbor_uniqueness": 0.9167,
+          "double_rate": 0.0,
+          "null_score": 0.927,
+          "null_z": 1.213
+        }
+      ],
+      "nomenclator_split": {
+        "core_symbol_count": 83,
+        "nomenclator_symbol_count": 92,
+        "core_token_coverage": 0.8517,
+        "nomenclator_token_fraction": 0.1483,
+        "numeric_multidigit_split": false
+      },
+      "predicted_class": "nomenclator",
+      "classification_rationale": "Large vocabulary |V|=175, low IoC=0.0175, heavy rare-symbol tail (hapax tokens=7.9%, H1=6.57 bits).",
+      "year": "1717",
+      "region": "Northern / Central Europe",
+      "status_2026": "UNSOLVED",
+      "suspected_languages": [
+        "german",
+        "french"
+      ]
+    },
+    {
+      "id": "unsolved_duran1718_es",
+      "n_tokens": 520,
+      "vocab_size": 176,
+      "v_over_26": 6.769,
+      "type_token_ratio": 0.3385,
+      "ioc": 0.01209,
+      "best_period": 16,
+      "max_periodic_ioc": 0.01445,
+      "periodic_ioc_ratio": 1.196,
+      "periodic_ioc_curve": {
+        "1": 0.01209,
+        "2": 0.01181,
+        "3": 0.01217,
+        "4": 0.01181,
+        "5": 0.01243,
+        "6": 0.01163,
+        "7": 0.01191,
+        "8": 0.01328,
+        "9": 0.0122,
+        "10": 0.01169,
+        "11": 0.01339,
+        "12": 0.01221,
+        "13": 0.01341,
+        "14": 0.0113,
+        "15": 0.01321,
+        "16": 0.01445,
+        "17": 0.01264,
+        "18": 0.01119,
+        "19": 0.01272,
+        "20": 0.01277
+      },
+      "h1_entropy": 6.7973,
+      "h2_entropy": 8.8158,
+      "h_cond_entropy": 2.0185,
+      "normalized_h1": 0.9112,
+      "hapax_symbol_count": 83,
+      "hapax_vocab_fraction": 0.4716,
+      "hapax_token_fraction": 0.1596,
+      "top5_token_mass": 0.1731,
+      "top10_symbols": [
+        [
+          "163",
+          27
+        ],
+        [
+          "544",
+          19
+        ],
+        [
+          "32",
+          16
+        ],
+        [
+          "224",
+          14
+        ],
+        [
+          "594",
+          14
+        ],
+        [
+          "328",
+          12
+        ],
+        [
+          "222",
+          12
+        ],
+        [
+          "216",
+          11
+        ],
+        [
+          "749",
+          11
+        ],
+        [
+          "551",
+          11
+        ]
+      ],
+      "repeated_ngrams": {
+        "repeat_rate_2gram": 0.1869,
+        "unique_2grams": 468,
+        "repeat_rate_3gram": 0.05405,
+        "unique_3grams": 504,
+        "repeat_rate_4gram": 0.02321,
+        "unique_4grams": 511
+      },
+      "candidate_nulls": [
+        {
+          "symbol": "219",
+          "count": 6,
+          "freq": 0.01154,
+          "norm_ctx_entropy": 1.0,
+          "neighbor_uniqueness": 1.0,
+          "double_rate": 0.0,
+          "null_score": 1.0,
+          "null_z": 1.578
+        },
+        {
+          "symbol": "102",
+          "count": 6,
+          "freq": 0.01154,
+          "norm_ctx_entropy": 1.0,
+          "neighbor_uniqueness": 1.0,
+          "double_rate": 0.0,
+          "null_score": 1.0,
+          "null_z": 1.578
+        },
+        {
+          "symbol": "105",
+          "count": 6,
+          "freq": 0.01154,
+          "norm_ctx_entropy": 1.0,
+          "neighbor_uniqueness": 1.0,
+          "double_rate": 0.0,
+          "null_score": 1.0,
+          "null_z": 1.578
+        }
+      ],
+      "nomenclator_split": {
+        "core_symbol_count": 54,
+        "nomenclator_symbol_count": 122,
+        "core_token_coverage": 0.6904,
+        "nomenclator_token_fraction": 0.3096,
+        "numeric_multidigit_split": false
+      },
+      "predicted_class": "nomenclator",
+      "classification_rationale": "Large vocabulary |V|=176, low IoC=0.0121, heavy rare-symbol tail (hapax tokens=16.0%, H1=6.80 bits).",
+      "year": "1718",
+      "region": "Spain / Italy",
+      "status_2026": "UNSOLVED",
+      "suspected_languages": [
+        "spanish",
+        "italian"
+      ]
+    },
+    {
+      "id": "unsolved_waldeck1744_de",
+      "n_tokens": 718,
+      "vocab_size": 304,
+      "v_over_26": 11.692,
+      "type_token_ratio": 0.4234,
+      "ioc": 0.00472,
+      "best_period": 7,
+      "max_periodic_ioc": 0.00559,
+      "periodic_ioc_ratio": 1.184,
+      "periodic_ioc_curve": {
+        "1": 0.00472,
+        "2": 0.00444,
+        "3": 0.00465,
+        "4": 0.0043,
+        "5": 0.00426,
+        "6": 0.00427,
+        "7": 0.00559,
+        "8": 0.00424,
+        "9": 0.00483,
+        "10": 0.00413,
+        "11": 0.00493,
+        "12": 0.00463,
+        "13": 0.00416,
+        "14": 0.00493,
+        "15": 0.00422,
+        "16": 0.00382,
+        "17": 0.00457,
+        "18": 0.0045,
+        "19": 0.00512,
+        "20": 0.00429
+      },
+      "h1_entropy": 7.8103,
+      "h2_entropy": 9.3739,
+      "h_cond_entropy": 1.5636,
+      "normalized_h1": 0.9469,
+      "hapax_symbol_count": 145,
+      "hapax_vocab_fraction": 0.477,
+      "hapax_token_fraction": 0.2019,
+      "top5_token_mass": 0.0905,
+      "top10_symbols": [
+        [
+          "19",
+          14
+        ],
+        [
+          "141",
+          14
+        ],
+        [
+          "38",
+          13
+        ],
+        [
+          "341",
+          13
+        ],
+        [
+          "24",
+          11
+        ],
+        [
+          "937",
+          10
+        ],
+        [
+          "7",
+          10
+        ],
+        [
+          "447",
+          9
+        ],
+        [
+          "283",
+          9
+        ],
+        [
+          "298",
+          8
+        ]
+      ],
+      "repeated_ngrams": {
+        "repeat_rate_2gram": 0.09902,
+        "unique_2grams": 679,
+        "repeat_rate_3gram": 0.01536,
+        "unique_3grams": 710,
+        "repeat_rate_4gram": 0.0028,
+        "unique_4grams": 714
+      },
+      "candidate_nulls": [],
+      "nomenclator_split": {
+        "core_symbol_count": 85,
+        "nomenclator_symbol_count": 219,
+        "core_token_coverage": 0.5919,
+        "nomenclator_token_fraction": 0.4081,
+        "numeric_multidigit_split": false
+      },
+      "predicted_class": "nomenclator",
+      "classification_rationale": "Large vocabulary |V|=304, low IoC=0.0047, heavy rare-symbol tail (hapax tokens=20.2%, H1=7.81 bits).",
+      "year": "1744",
+      "region": "Germany",
+      "status_2026": "UNSOLVED",
+      "suspected_languages": [
+        "german",
+        "french"
+      ]
+    },
+    {
+      "id": "unsolved_hellen1752_fr",
+      "n_tokens": 1349,
+      "vocab_size": 650,
+      "v_over_26": 25.0,
+      "type_token_ratio": 0.4818,
+      "ioc": 0.00183,
+      "best_period": 7,
+      "max_periodic_ioc": 0.00209,
+      "periodic_ioc_ratio": 1.139,
+      "periodic_ioc_curve": {
+        "1": 0.00183,
+        "2": 0.00178,
+        "3": 0.00174,
+        "4": 0.00178,
+        "5": 0.00193,
+        "6": 0.00162,
+        "7": 0.00209,
+        "8": 0.00163,
+        "9": 0.00176,
+        "10": 0.00199,
+        "11": 0.00181,
+        "12": 0.0017,
+        "13": 0.00186,
+        "14": 0.00174,
+        "15": 0.00203,
+        "16": 0.00142,
+        "17": 0.00168,
+        "18": 0.00161,
+        "19": 0.00199,
+        "20": 0.00186
+      },
+      "h1_entropy": 8.9764,
+      "h2_entropy": 10.2907,
+      "h_cond_entropy": 1.3143,
+      "normalized_h1": 0.9606,
+      "hapax_symbol_count": 354,
+      "hapax_vocab_fraction": 0.5446,
+      "hapax_token_fraction": 0.2624,
+      "top5_token_mass": 0.0378,
+      "top10_symbols": [
+        [
+          "540",
+          11
+        ],
+        [
+          "1040",
+          10
+        ],
+        [
+          "1514",
+          10
+        ],
+        [
+          "1272",
+          10
+        ],
+        [
+          "405",
+          10
+        ],
+        [
+          "376",
+          9
+        ],
+        [
+          "1119",
+          9
+        ],
+        [
+          "1426",
+          9
+        ],
+        [
+          "1020",
+          9
+        ],
+        [
+          "1501",
+          8
+        ]
+      ],
+      "repeated_ngrams": {
+        "repeat_rate_2gram": 0.1046,
+        "unique_2grams": 1277,
+        "repeat_rate_3gram": 0.06236,
+        "unique_3grams": 1305,
+        "repeat_rate_4gram": 0.05201,
+        "unique_4grams": 1311
+      },
+      "candidate_nulls": [
+        {
+          "symbol": "1408",
+          "count": 6,
+          "freq": 0.00445,
+          "norm_ctx_entropy": 1.0,
+          "neighbor_uniqueness": 1.0,
+          "double_rate": 0.0,
+          "null_score": 1.0,
+          "null_z": 1.38
+        },
+        {
+          "symbol": "625",
+          "count": 6,
+          "freq": 0.00445,
+          "norm_ctx_entropy": 1.0,
+          "neighbor_uniqueness": 1.0,
+          "double_rate": 0.0,
+          "null_score": 1.0,
+          "null_z": 1.38
+        },
+        {
+          "symbol": "1030",
+          "count": 6,
+          "freq": 0.00445,
+          "norm_ctx_entropy": 1.0,
+          "neighbor_uniqueness": 1.0,
+          "double_rate": 0.0,
+          "null_score": 1.0,
+          "null_z": 1.38
+        },
+        {
+          "symbol": "979",
+          "count": 6,
+          "freq": 0.00445,
+          "norm_ctx_entropy": 1.0,
+          "neighbor_uniqueness": 1.0,
+          "double_rate": 0.0,
+          "null_score": 1.0,
+          "null_z": 1.38
+        },
+        {
+          "symbol": "376",
+          "count": 9,
+          "freq": 0.00667,
+          "norm_ctx_entropy": 1.0,
+          "neighbor_uniqueness": 1.0,
+          "double_rate": 0.0,
+          "null_score": 1.0,
+          "null_z": 1.38
+        },
+        {
+          "symbol": "999",
+          "count": 7,
+          "freq": 0.00519,
+          "norm_ctx_entropy": 1.0,
+          "neighbor_uniqueness": 1.0,
+          "double_rate": 0.0,
+          "null_score": 1.0,
+          "null_z": 1.38
+        }
+      ],
+      "nomenclator_split": {
+        "core_symbol_count": 95,
+        "nomenclator_symbol_count": 555,
+        "core_token_coverage": 0.3877,
+        "nomenclator_token_fraction": 0.6123,
+        "numeric_multidigit_split": false
+      },
+      "predicted_class": "nomenclator",
+      "classification_rationale": "Large vocabulary |V|=650, low IoC=0.0018, heavy rare-symbol tail (hapax tokens=26.2%, H1=8.98 bits).",
+      "year": "1752",
+      "region": "Prussia / Netherlands",
+      "status_2026": "UNSOLVED",
+      "suspected_languages": [
+        "french",
+        "german"
+      ]
+    },
+    {
+      "id": "unsolved_affry1757c_fr",
+      "n_tokens": 761,
+      "vocab_size": 357,
+      "v_over_26": 13.731,
+      "type_token_ratio": 0.4691,
+      "ioc": 0.00409,
+      "best_period": 20,
+      "max_periodic_ioc": 0.00546,
+      "periodic_ioc_ratio": 1.336,
+      "periodic_ioc_curve": {
+        "1": 0.00409,
+        "2": 0.0041,
+        "3": 0.00409,
+        "4": 0.00405,
+        "5": 0.00492,
+        "6": 0.00388,
+        "7": 0.00412,
+        "8": 0.00377,
+        "9": 0.004,
+        "10": 0.00507,
+        "11": 0.00397,
+        "12": 0.0042,
+        "13": 0.00438,
+        "14": 0.00449,
+        "15": 0.0043,
+        "16": 0.0035,
+        "17": 0.00426,
+        "18": 0.00377,
+        "19": 0.0039,
+        "20": 0.00546
+      },
+      "h1_entropy": 8.0285,
+      "h2_entropy": 9.4784,
+      "h_cond_entropy": 1.4499,
+      "normalized_h1": 0.9468,
+      "hapax_symbol_count": 197,
+      "hapax_vocab_fraction": 0.5518,
+      "hapax_token_fraction": 0.2589,
+      "top5_token_mass": 0.0802,
+      "top10_symbols": [
+        [
+          "232",
+          15
+        ],
+        [
+          "648",
+          13
+        ],
+        [
+          "89",
+          12
+        ],
+        [
+          "599",
+          11
+        ],
+        [
+          "414",
+          10
+        ],
+        [
+          "712",
+          10
+        ],
+        [
+          "745",
+          9
+        ],
+        [
+          "669",
+          9
+        ],
+        [
+          "1068",
+          8
+        ],
+        [
+          "912",
+          8
+        ]
+      ],
+      "repeated_ngrams": {
+        "repeat_rate_2gram": 0.08684,
+        "unique_2grams": 726,
+        "repeat_rate_3gram": 0.01318,
+        "unique_3grams": 754,
+        "repeat_rate_4gram": 0.00264,
+        "unique_4grams": 757
+      },
+      "candidate_nulls": [],
+      "nomenclator_split": {
+        "core_symbol_count": 77,
+        "nomenclator_symbol_count": 280,
+        "core_token_coverage": 0.523,
+        "nomenclator_token_fraction": 0.477,
+        "numeric_multidigit_split": false
+      },
+      "predicted_class": "nomenclator",
+      "classification_rationale": "Large vocabulary |V|=357, low IoC=0.0041, heavy rare-symbol tail (hapax tokens=25.9%, H1=8.03 bits).",
+      "year": "1757",
+      "region": "France / Austria",
+      "status_2026": "UNSOLVED",
+      "suspected_languages": [
+        "french"
+      ]
+    },
+    {
+      "id": "unsolved_zeschau1841_fr",
+      "n_tokens": 1309,
+      "vocab_size": 190,
+      "v_over_26": 7.308,
+      "type_token_ratio": 0.1451,
+      "ioc": 0.01256,
+      "best_period": 11,
+      "max_periodic_ioc": 0.01362,
+      "periodic_ioc_ratio": 1.085,
+      "periodic_ioc_curve": {
+        "1": 0.01256,
+        "2": 0.01258,
+        "3": 0.01258,
+        "4": 0.01256,
+        "5": 0.01251,
+        "6": 0.01245,
+        "7": 0.01245,
+        "8": 0.01218,
+        "9": 0.01295,
+        "10": 0.01221,
+        "11": 0.01362,
+        "12": 0.01233,
+        "13": 0.01176,
+        "14": 0.01205,
+        "15": 0.01246,
+        "16": 0.01204,
+        "17": 0.0123,
+        "18": 0.0121,
+        "19": 0.01238,
+        "20": 0.01289
+      },
+      "h1_entropy": 6.7707,
+      "h2_entropy": 9.8004,
+      "h_cond_entropy": 3.0297,
+      "normalized_h1": 0.8944,
+      "hapax_symbol_count": 48,
+      "hapax_vocab_fraction": 0.2526,
+      "hapax_token_fraction": 0.0367,
+      "top5_token_mass": 0.1604,
+      "top10_symbols": [
+        [
+          "248",
+          50
+        ],
+        [
+          "216",
+          46
+        ],
+        [
+          "294",
+          42
+        ],
+        [
+          "06",
+          40
+        ],
+        [
+          "298",
+          32
+        ],
+        [
+          "593",
+          31
+        ],
+        [
+          "11",
+          27
+        ],
+        [
+          "02",
+          26
+        ],
+        [
+          "01",
+          24
+        ],
+        [
+          "764",
+          23
+        ]
+      ],
+      "repeated_ngrams": {
+        "repeat_rate_2gram": 0.39526,
+        "unique_2grams": 998,
+        "repeat_rate_3gram": 0.11094,
+        "unique_3grams": 1229,
+        "repeat_rate_4gram": 0.03828,
+        "unique_4grams": 1280
+      },
+      "candidate_nulls": [
+        {
+          "symbol": "0092",
+          "count": 6,
+          "freq": 0.00458,
+          "norm_ctx_entropy": 1.0,
+          "neighbor_uniqueness": 1.0,
+          "double_rate": 0.0,
+          "null_score": 1.0,
+          "null_z": 2.286
+        },
+        {
+          "symbol": "916",
+          "count": 7,
+          "freq": 0.00535,
+          "norm_ctx_entropy": 1.0,
+          "neighbor_uniqueness": 1.0,
+          "double_rate": 0.0,
+          "null_score": 1.0,
+          "null_z": 2.286
+        },
+        {
+          "symbol": "07",
+          "count": 14,
+          "freq": 0.0107,
+          "norm_ctx_entropy": 0.9625,
+          "neighbor_uniqueness": 0.9286,
+          "double_rate": 0.0,
+          "null_score": 0.9472,
+          "null_z": 1.74
+        },
+        {
+          "symbol": "5581",
+          "count": 7,
+          "freq": 0.00535,
+          "norm_ctx_entropy": 0.9491,
+          "neighbor_uniqueness": 0.9286,
+          "double_rate": 0.0,
+          "null_score": 0.9399,
+          "null_z": 1.665
+        },
+        {
+          "symbol": "964",
+          "count": 14,
+          "freq": 0.0107,
+          "norm_ctx_entropy": 0.9437,
+          "neighbor_uniqueness": 0.8929,
+          "double_rate": 0.0,
+          "null_score": 0.9208,
+          "null_z": 1.467
+        },
+        {
+          "symbol": "913",
+          "count": 9,
+          "freq": 0.00688,
+          "norm_ctx_entropy": 0.9299,
+          "neighbor_uniqueness": 0.8889,
+          "double_rate": 0.0,
+          "null_score": 0.9114,
+          "null_z": 1.37
+        },
+        {
+          "symbol": "924",
+          "count": 9,
+          "freq": 0.00688,
+          "norm_ctx_entropy": 0.9299,
+          "neighbor_uniqueness": 0.8889,
+          "double_rate": 0.0,
+          "null_score": 0.9114,
+          "null_z": 1.37
+        },
+        {
+          "symbol": "64",
+          "count": 9,
+          "freq": 0.00688,
+          "norm_ctx_entropy": 0.9167,
+          "neighbor_uniqueness": 0.8889,
+          "double_rate": 0.0,
+          "null_score": 0.9042,
+          "null_z": 1.296
+        },
+        {
+          "symbol": "7786",
+          "count": 8,
+          "freq": 0.00611,
+          "norm_ctx_entropy": 0.9167,
+          "neighbor_uniqueness": 0.875,
+          "double_rate": 0.0,
+          "null_score": 0.8979,
+          "null_z": 1.231
+        },
+        {
+          "symbol": "703",
+          "count": 8,
+          "freq": 0.00611,
+          "norm_ctx_entropy": 0.9167,
+          "neighbor_uniqueness": 0.875,
+          "double_rate": 0.0,
+          "null_score": 0.8979,
+          "null_z": 1.231
+        }
+      ],
+      "nomenclator_split": {
+        "core_symbol_count": 95,
+        "nomenclator_symbol_count": 95,
+        "core_token_coverage": 0.8778,
+        "nomenclator_token_fraction": 0.1222,
+        "numeric_multidigit_split": false
+      },
+      "predicted_class": "nomenclator",
+      "classification_rationale": "Large vocabulary |V|=190, low IoC=0.0126, heavy rare-symbol tail (hapax tokens=3.7%, H1=6.77 bits).",
+      "year": "1841",
+      "region": "Central Europe (Saxony / Russia)",
+      "status_2026": "UNSOLVED",
+      "suspected_languages": [
+        "french",
+        "german"
+      ]
+    },
+    {
+      "id": "partial_castelcicala1816_it",
+      "n_tokens": 969,
+      "vocab_size": 344,
+      "v_over_26": 13.231,
+      "type_token_ratio": 0.355,
+      "ioc": 0.00669,
+      "best_period": 18,
+      "max_periodic_ioc": 0.00713,
+      "periodic_ioc_ratio": 1.065,
+      "periodic_ioc_curve": {
+        "1": 0.00669,
+        "2": 0.00699,
+        "3": 0.00669,
+        "4": 0.00709,
+        "5": 0.00669,
+        "6": 0.00694,
+        "7": 0.00654,
+        "8": 0.00671,
+        "9": 0.00633,
+        "10": 0.00687,
+        "11": 0.00635,
+        "12": 0.0071,
+        "13": 0.00676,
+        "14": 0.0064,
+        "15": 0.00664,
+        "16": 0.00698,
+        "17": 0.00667,
+        "18": 0.00713,
+        "19": 0.00632,
+        "20": 0.00706
+      },
+      "h1_entropy": 7.737,
+      "h2_entropy": 9.6634,
+      "h_cond_entropy": 1.9264,
+      "normalized_h1": 0.9182,
+      "hapax_symbol_count": 172,
+      "hapax_vocab_fraction": 0.5,
+      "hapax_token_fraction": 0.1775,
+      "top5_token_mass": 0.1218,
+      "top10_symbols": [
+        [
+          "224",
+          28
+        ],
+        [
+          "294",
+          27
+        ],
+        [
+          "1043",
+          24
+        ],
+        [
+          "1698",
+          21
+        ],
+        [
+          "784",
+          18
+        ],
+        [
+          "319",
+          18
+        ],
+        [
+          "269",
+          15
+        ],
+        [
+          "101",
+          15
+        ],
+        [
+          "710",
+          13
+        ],
+        [
+          "485",
+          13
+        ]
+      ],
+      "repeated_ngrams": {
+        "repeat_rate_2gram": 0.19731,
+        "unique_2grams": 859,
+        "repeat_rate_3gram": 0.05067,
+        "unique_3grams": 941,
+        "repeat_rate_4gram": 0.02174,
+        "unique_4grams": 955
+      },
+      "candidate_nulls": [
+        {
+          "symbol": "436",
+          "count": 5,
+          "freq": 0.00516,
+          "norm_ctx_entropy": 1.0,
+          "neighbor_uniqueness": 1.0,
+          "double_rate": 0.0,
+          "null_score": 1.0,
+          "null_z": 1.359
+        },
+        {
+          "symbol": "425",
+          "count": 5,
+          "freq": 0.00516,
+          "norm_ctx_entropy": 1.0,
+          "neighbor_uniqueness": 1.0,
+          "double_rate": 0.0,
+          "null_score": 1.0,
+          "null_z": 1.359
+        },
+        {
+          "symbol": "286",
+          "count": 5,
+          "freq": 0.00516,
+          "norm_ctx_entropy": 1.0,
+          "neighbor_uniqueness": 1.0,
+          "double_rate": 0.0,
+          "null_score": 1.0,
+          "null_z": 1.359
+        },
+        {
+          "symbol": "870",
+          "count": 5,
+          "freq": 0.00516,
+          "norm_ctx_entropy": 1.0,
+          "neighbor_uniqueness": 1.0,
+          "double_rate": 0.0,
+          "null_score": 1.0,
+          "null_z": 1.359
+        },
+        {
+          "symbol": "617",
+          "count": 5,
+          "freq": 0.00516,
+          "norm_ctx_entropy": 1.0,
+          "neighbor_uniqueness": 1.0,
+          "double_rate": 0.0,
+          "null_score": 1.0,
+          "null_z": 1.359
+        },
+        {
+          "symbol": "483",
+          "count": 5,
+          "freq": 0.00516,
+          "norm_ctx_entropy": 1.0,
+          "neighbor_uniqueness": 1.0,
+          "double_rate": 0.0,
+          "null_score": 1.0,
+          "null_z": 1.359
+        },
+        {
+          "symbol": "581",
+          "count": 6,
+          "freq": 0.00619,
+          "norm_ctx_entropy": 1.0,
+          "neighbor_uniqueness": 1.0,
+          "double_rate": 0.0,
+          "null_score": 1.0,
+          "null_z": 1.359
+        },
+        {
+          "symbol": "493",
+          "count": 6,
+          "freq": 0.00619,
+          "norm_ctx_entropy": 1.0,
+          "neighbor_uniqueness": 1.0,
+          "double_rate": 0.0,
+          "null_score": 1.0,
+          "null_z": 1.359
+        },
+        {
+          "symbol": "456",
+          "count": 9,
+          "freq": 0.00929,
+          "norm_ctx_entropy": 1.0,
+          "neighbor_uniqueness": 1.0,
+          "double_rate": 0.0,
+          "null_score": 1.0,
+          "null_z": 1.359
+        },
+        {
+          "symbol": "499",
+          "count": 7,
+          "freq": 0.00722,
+          "norm_ctx_entropy": 1.0,
+          "neighbor_uniqueness": 1.0,
+          "double_rate": 0.0,
+          "null_score": 1.0,
+          "null_z": 1.359
+        }
+      ],
+      "nomenclator_split": {
+        "core_symbol_count": 95,
+        "nomenclator_symbol_count": 249,
+        "core_token_coverage": 0.6543,
+        "nomenclator_token_fraction": 0.3457,
+        "numeric_multidigit_split": false
+      },
+      "predicted_class": "nomenclator",
+      "classification_rationale": "Large vocabulary |V|=344, low IoC=0.0067, heavy rare-symbol tail (hapax tokens=17.8%, H1=7.74 bits).",
+      "year": "1816",
+      "region": "Italy (Naples)",
+      "status_2026": "PARTIALLY_SOLVED",
+      "suspected_languages": [
+        "italian",
+        "french"
+      ]
+    },
+    {
+      "id": "partial_deboli1786_pl_fr",
+      "n_tokens": 227,
+      "vocab_size": 145,
+      "v_over_26": 5.577,
+      "type_token_ratio": 0.6388,
+      "ioc": 0.00772,
+      "best_period": 12,
+      "max_periodic_ioc": 0.01273,
+      "periodic_ioc_ratio": 1.649,
+      "periodic_ioc_curve": {
+        "1": 0.00772,
+        "2": 0.00871,
+        "3": 0.00778,
+        "4": 0.00981,
+        "5": 0.00791,
+        "6": 0.00955,
+        "7": 0.00989,
+        "8": 0.00974,
+        "9": 0.00766,
+        "10": 0.0077,
+        "11": 0.01089,
+        "12": 0.01273,
+        "13": 0.00842,
+        "14": 0.00984,
+        "15": 0.0054,
+        "16": 0.00815,
+        "17": 0.0042,
+        "18": 0.00667,
+        "19": 0.00941,
+        "20": 0.00742
+      },
+      "h1_entropy": 6.8436,
+      "h2_entropy": 7.7372,
+      "h_cond_entropy": 0.8936,
+      "normalized_h1": 0.9532,
+      "hapax_symbol_count": 105,
+      "hapax_vocab_fraction": 0.7241,
+      "hapax_token_fraction": 0.4626,
+      "top5_token_mass": 0.163,
+      "top10_symbols": [
+        [
+          "2084",
+          10
+        ],
+        [
+          "509",
+          8
+        ],
+        [
+          "1102",
+          7
+        ],
+        [
+          "100",
+          7
+        ],
+        [
+          "9",
+          5
+        ],
+        [
+          "977",
+          5
+        ],
+        [
+          "640",
+          5
+        ],
+        [
+          "109",
+          4
+        ],
+        [
+          "2102",
+          4
+        ],
+        [
+          "119",
+          3
+        ]
+      ],
+      "repeated_ngrams": {
+        "repeat_rate_2gram": 0.07522,
+        "unique_2grams": 217,
+        "repeat_rate_3gram": 0.00889,
+        "unique_3grams": 224,
+        "repeat_rate_4gram": 0.0,
+        "unique_4grams": 224
+      },
+      "candidate_nulls": [
+        {
+          "symbol": "9",
+          "count": 5,
+          "freq": 0.02203,
+          "norm_ctx_entropy": 1.0,
+          "neighbor_uniqueness": 1.0,
+          "double_rate": 0.0,
+          "null_score": 1.0,
+          "null_z": 1.704
+        }
+      ],
+      "nomenclator_split": {
+        "core_symbol_count": 14,
+        "nomenclator_symbol_count": 131,
+        "core_token_coverage": 0.3084,
+        "nomenclator_token_fraction": 0.6916,
+        "numeric_multidigit_split": false
+      },
+      "predicted_class": "nomenclator",
+      "classification_rationale": "Large vocabulary |V|=145, low IoC=0.0077, heavy rare-symbol tail (hapax tokens=46.3%, H1=6.84 bits).",
+      "year": "1786",
+      "region": "Poland (AGAD Warsaw)",
+      "status_2026": "PARTIALLY_SOLVED",
+      "suspected_languages": [
+        "french",
+        "polish"
+      ]
+    }
+  ]
+}

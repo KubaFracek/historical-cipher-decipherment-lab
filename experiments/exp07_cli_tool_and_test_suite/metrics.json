@@ -1,0 +1,8 @@
+{
+  "experiment": "exp07_cli_tool_and_test_suite",
+  "seed": 20261215,
+  "cli_smoke_test_passed": true,
+  "unittest_passed": true,
+  "unittest_count": 28,
+  "runtime_sec": 12.64
+}

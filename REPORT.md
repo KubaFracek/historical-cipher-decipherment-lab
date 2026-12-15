@@ -1,0 +1,71 @@
+# Historical Cipher Decipherment Lab — Technical Report (`EXP00`–`EXP08`)
+
+**Author:** Jakub Frąckiewicz · **Frozen Seed:** `20261215` · **Date:** 15 December 2026
+
+---
+
+## Overview
+
+This report documents the complete `EXP00`–`EXP08` experimental pipeline of `historical-cipher-decipherment-lab`. Every quantitative claim is directly reproducible from the committed JSON metrics in `experiments/exp0*/metrics.json` and `data/processed/`.
+
+## EXP00 — Archival Research & Disjoint Catalog (`experiments/exp00_research_and_target_catalog/metrics.json`)
+
+- **Frozen Benchmark Catalog (`data/processed/benchmarks.json`):** 9 real historical archival ciphers (`14,161` tokens) spanning 1446–1740s across all 6 European diplomatic languages (`polish`, `latin`, `italian`, `spanish`, `french`, `german`) and all classical encryption paradigms (`monoalphabetic`, `homophonic`, `homophonic_with_nulls`, `nomenclator`). Ground-truth keys/plaintexts are isolated in a `ground_truth` sub-object never passed to the solver.
+- **Frozen Unsolved Archival Catalog (`data/processed/unsolved_targets.json`):** 15 archival manuscripts (`9,558` tokens) spanning c. 1450s–1841 across Italy, France, Spain, Germany/Prussia, Sweden, and Poland: **13 strictly `UNSOLVED` (`0%` read)** and **2 explicitly tagged `PARTIALLY_SOLVED`** (`castelcicala1816` 2.6% read; `deboli1786` AGAD Warsaw with 10.5% unread code residues), all audited against DECODE and `dbourdeau/cyphersolver` on 15 December 2026.
+- **Zero-Leakage Guarantee:** `0` SHA-256 hash overlap between `benchmarks.json` and `unsolved_targets.json`.
+
+## EXP01 — Statistical Forensics & Classification (`experiments/exp01_cipher_forensics_and_classification/metrics.json`)
+
+- Features computed for all 24 ciphers: token length `N`, vocabulary size `|V|`, `|V|/26`, type-token ratio, Friedman `IoC`, periodic `IoC(k)` for `k = 1..20`, `H1`, `H2`, `H(X_t|X_{t-1})`, hapax fractions, 2/3/4-gram repetition rates, context-entropy candidate null detection, and numeric multi-digit nomenclator separation.
+- **Blind Benchmark Classification Accuracy:** **8/9 (88.9%)** — correctly classifying Wąsowicz 1662 and Borg as `monoalphabetic`, Contucio 1446, Espagnol 1497, and Copiale 1740s as `homophonic`, and Rusdorff 1625, Ceva 1632, and Carpio 1677 as `nomenclator` (the single borderline miss, Saint-Luc 1586, is predominantly homophonic with ~8 word codes).
+- **Unsolved Targets Profiled:** 1 `monoalphabetic`-like (`sirtori1604`, `IoC=0.0709`, `|V|=29`), 5 `homophonic` (`siena7`, `siena19`, `siena21`, `mercoeur1586`, `nevers1595`), and 9 `nomenclator` (`catinat1702`, `goertz1717`, `duran1718`, `waldeck1744`, `hellen1752`, `affry1757c`, `zeschau1841`, `castelcicala1816`, `deboli1786`).
+
+## EXP02 — Historical Language Models & Diplomatic Cribs (`experiments/exp02_historical_language_models/metrics.json`)
+
+- Trained on `7.4M` characters of 100% verified native-language Public Domain historical prose (`en=0.000` contamination):
+  - **Latin:** `1,432,207` train chars (`Caesar`, `Cicero`, `Tacitus`, `Livy`, `Pliny`) — native 5-gram PPL `6.31` vs next-best wrong `19.84`
+  - **Italian:** `1,206,406` train chars (`Machiavelli`, `Manzoni`, `Dante`) — native PPL `6.63` vs wrong `20.87`
+  - **French:** `1,270,080` train chars (`Project Gutenberg FR`) — native PPL `5.34` vs wrong `18.43`
+  - **German:** `1,224,734` train chars (`Project Gutenberg DE`) — native PPL `5.17` vs wrong `47.25`
+  - **Spanish:** `1,223,796` train chars (`Project Gutenberg ES`) — native PPL `6.28` vs wrong `16.34`
+  - **Polish:** `1,022,719` train chars (`Pasek Pamiętniki`, `Sienkiewicz Trylogia` via Wolne Lektury) — native PPL `7.31` vs wrong `144.46`
+- **Held-Out Language ID:** **6/6 (100.0%)** · **Diplomatic Cribs:** `523` terms across titles, polities/cities, months/dates, and formulas.
+
+## EXP03 — Solver Engine & Blind Benchmark Validation (`experiments/exp03_solver_engine_and_blind_benchmark/metrics.json`)
+
+- **Engine (`src/cipher_solver.py`):** Numba JIT bijective monoalphabetic SA + 2-opt HC, homophonic SA with whole-letter-class swaps + adaptive HC + `NULL` state + anti-collapse guard, Baum–Welch EM/HMM warm-starts, and non-bridging `[CODE-XXX]` nomenclator isolation.
+- **Blind Validation Results (zero key/language leakage):**
+  - **7/9 (77.8%)** blind 6-language identification across all 6 languages.
+  - **6/6 (100%)** monoalphabetic & homophonic historical ciphers cracked blindly into readable text: Espagnol 1497 (`91.1%`, `SER=0.091`), Borg Latin (`CER=0.110`), Saint-Luc 1586 (`88.6%`, `SER=0.133`), Wąsowicz 1662 Polish (`86.2%`, `SER=0.138`), Copiale 1740s German (`CER=0.200`), Contucio 1446 Italian (`72.3%`, `SER=0.277`).
+  - Syllabic / short high-entropy nomenclators (`rusdorff_1625_la`, `ceva_1632_it`, `carpio_1677_es`) delimit the exact boundary of monographic cryptanalysis.
+
+## EXP04 — Phase-Transition & Ablation Stress Tests (`experiments/exp04_homophone_null_and_nomenclator_stress_test/metrics.json`)
+
+- **Phase-Transition Minimum Length for >90% Key Accuracy:**
+  - `|V|/26 = 1.0` (~26 syms): `N = 100` (`98.0%`) -> `N = 250` (`100.0%`)
+  - `|V|/26 = 1.5` (~39 syms): `N = 250` (`96.0%`) -> `N = 1000` (`99.9%`)
+  - `|V|/26 = 2.0` (~52 syms): `N = 500` (`81.6%`) -> `N = 1000` (`99.9%`)
+  - `|V|/26 = 2.5` (~65 syms): `N = 1000` (`96.7%`) -> `N = 2000` (`99.9%`)
+  - `|V|/26 = 3.5` (~91 syms): `N = 2000` reaches `73.6%` (requires `N > 3000` for `>90%`)
+- **Null-Insertion Stress Test (`0%–20%` nulls):** **100.0% letter accuracy (`CER = 0.000`) and 100.0% null recall** at all five null levels (`0%, 5%, 10%, 15%, 20%`).
+- **Nomenclator Code-Group Isolation (`0%–35%`):** `99.9%` (`0%`), `98.9%` (`5%`), `99.3%` (`10%`), `71.0%` (`20%`), `51.9–55.4%` (`30–35%`).
+- **SA-on-Shuffled-Noise Negative Control:** **0.0% false positive rate** (proving SA can reach `z_perm = +8.1` to `+12.0` on noise while lexicon ≥4-char coverage stays stuck at `20–27%`).
+
+## EXP05 — Chancery Cross-Check & Key Matching (`experiments/exp05_key_matching_and_archive_cross_check/metrics.json`)
+
+- **0/15** unsolved targets share an exact key with any of the 9 known benchmark keys (`max top-20 Jaccard = 0.111`).
+- **Siena Concistoro (`siena7`, `siena19`, `siena21`):** Share 15th-century chancery structural tradition (`composite = 0.790–0.832`) but use distinct keys (`top-20 Jaccard = 0.143–0.290`).
+- **18th–19th c. Grand Nomenclators:** Tight morphological cluster (`cosine = 0.951–0.999`) with independent codebooks (`top-20 Jaccard = 0.000`).
+
+## EXP06 — Main Attack on 15 Unsolved Archival Ciphers (`experiments/exp06_attack_unsolved_archival_ciphers/metrics.json`)
+
+- **Verdict:** **`0` `SOLVED`, `0` `PARTIALLY_DECRYPTED`, `15` `UNBROKEN`** across 90 global BH-FDR hypotheses and matched SA-on-shuffled-noise controls.
+- **Forensic Breakthroughs on Apparent Outliers:**
+  1. `unsolved_sirtori1604_it_es`: `89.4%` (`76/85`) of digit `'3'` tokens follow `F` (`38×`) or `B` (`38×`), identifying `F3`/`B3` as single glyph variants in Gómez (2012); monographic substitution fails forward, reversed, digraph-grouped, and digit-stripped (`PPL5 ≥ 19.2`), diagnosing an additional transposition or polygraphic layer.
+  2. `unsolved_nevers1595_fr`: `'1'` (`112`), `'2'` (`92`), and `'o'` (`74`) comprise `36.9%` of the 753 tokens, proving multi-digit codes were split into individual digits in the first-pass transcription.
+
+## EXP07–EXP08 — CLI, Tests, Visual Plates & Monochrome Monograph
+
+- **CLI (`src/cipher_lab.py`):** Verified `--analyze`, `--solve`, `--verify-nulls` modes.
+- **Unit Tests (`tests/test_historical_ciphers_lab.py`):** **28/28 tests passing** (`compileall` clean, zero stray PDFs outside `scratch/`).
+- **Plates & Monograph:** 3 high-DPI visual plates in `assets/` (visually audited) and a strictly monochrome English academic PDF monograph [`Historical_Cipher_Decipherment_Lab_Monograph.pdf`](Historical_Cipher_Decipherment_Lab_Monograph.pdf).

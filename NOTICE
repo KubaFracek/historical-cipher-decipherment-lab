@@ -1,0 +1,54 @@
+THIRD-PARTY NOTICES AND DATA PROVENANCE
+=========================================
+
+This repository (`historical-cipher-decipherment-lab`) is released under the MIT
+License (see LICENSE) for all original Python source code, experimental scripts,
+and CLI tools. All historical cipher transcriptions and language corpora used to
+train the compressed n-gram models originate from open academic projects, MIT-
+licensed open repositories, or Public Domain literary archives, documented below.
+
+1. HISTORICAL CIPHER TRANSCRIPTIONS & BENCHMARK KEYS
+----------------------------------------------------
+a) DECRYPT Project / DECODE Database (Stockholm University & Uppsala University)
+   - Copiale Cipher (c. 1740s German): Knight, Megyesi & Schaefer (2011),
+     "The Copiale Cipher", ACL Workshop on Building and Using Comparable Corpora.
+     https://aclanthology.org/W11-1202/
+   - Borg Cipher (17th c. Latin, Biblioteca Apostolica Vaticana MSS Borg.lat.898):
+     Aldarrab, Knight & Megyesi, DECRYPT Project.
+   - DECODE Historical Cipher Records (R75, R1002-R1011, R1049, R1071, R1953,
+     R4336-R4337, R4350, R4796, R4807, R4809, R5005, R5314, R7501-R7509, R7911,
+     R9586, R9588, R10181): https://cl.lingfil.uu.se/decode/ | https://de-crypt.org/
+
+b) dbourdeau/cyphersolver (MIT License, https://github.com/dbourdeau/cyphersolver)
+   - Open archival transcriptions, benchmark validation tables, and 2026 status
+     profiles for: Wąsowicz 1662 (ANK AKPot 3227), Rusdorff 1625 (Riksarkivet E 701,
+     key by George Lasry), Contucio 1446 (BnF it. 1583), BnF Espagnol 318 no. 95
+     (1497, key by George Lasry), Saint-Luc 1586 (BnF fr. 15572, key by George
+     Lasry), Barberini-Ceva 1632 (ASV SdS Francia 346, key by George Lasry),
+     Carpio 1677 (AGR Brussels), Siena Concistoro 2308 nos. 7/19/21, Mercœur 1586,
+     Nevers 1595 (BnF fr. 3993), Sirtori 1604 (Simancas / Gómez 2012), Catinat 1702,
+     Görtz 1717, Durán 1718, Waldeck 1744, Hellen 1752 (KHA inv. 196), Affry 1757,
+     Zeschau 1841, Castelcicala 1816, and Deboli 1786 (AGAD Zbiór Popielów 2).
+
+2. HISTORICAL LANGUAGE MODEL CORPORA (PUBLIC DOMAIN)
+----------------------------------------------------
+Compressed n-gram models in `data/processed/language_models/` were trained solely
+on Public Domain prose (raw corpus files are excluded from git via `.gitignore`):
+- Latin: Cicero (Project Gutenberg #226); Caesar, Cicero, Tacitus, Livy, Pliny
+  (The Latin Library, Public Domain).
+- Italian: Manzoni (#45334), Machiavelli (#24072), Dante (#1012) (Project Gutenberg,
+  Public Domain).
+- French: Public Domain 19th-century French prose (#78027, #62215, #78041, #78064,
+  Project Gutenberg).
+- German: Public Domain 19th-century German prose (#78079, #78026, #78125, Project
+  Gutenberg).
+- Spanish: Public Domain 19th-century Spanish prose (#61851, #78068, #78052, Project
+  Gutenberg).
+- Polish: Jan Chryzostom Pasek (Pamiętniki, 17th c.) and Henryk Sienkiewicz
+  (Ogniem i mieczem, Potop) via Wolne Lektury (Public Domain, https://wolnelektury.pl/).
+
+3. COPYRIGHT & ARCHIVAL HYGIENE
+-------------------------------
+No copyrighted PDFs, paywalled scans, or third-party proprietary materials are
+distributed in this repository. Working scratch files reside solely in `scratch/`
+and are excluded via `.gitignore`.

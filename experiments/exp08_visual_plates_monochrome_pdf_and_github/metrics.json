@@ -1,0 +1,13 @@
+{
+  "experiment": "exp08_visual_plates_monochrome_pdf_and_github",
+  "seed": 20261215,
+  "plates": [
+    "assets/plate1_forensics_and_phase_transition.png",
+    "assets/plate2_blind_benchmark_validation.png",
+    "assets/plate3_unsolved_archival_attack_and_barriers.png"
+  ],
+  "monograph_pdf": "Historical_Cipher_Decipherment_Lab_Monograph.pdf",
+  "monograph_pages": 8,
+  "monograph_kb": 2110.9,
+  "strictly_monochrome_typography": true
+}

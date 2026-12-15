@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "Historical Cipher Decipherment Laboratory (historical-cipher-decipherment-lab)"
+message: "If you use this software, monograph, or experimental pipeline, please cite it using these metadata."
+type: software
+authors:
+  - family-names: "Frąckiewicz"
+    given-names: "Jakub"
+repository-code: "https://github.com/KubaFracek/historical-cipher-decipherment-lab"
+abstract: "A reproducible, zero-leakage computational cryptanalysis laboratory (EXP00-EXP08) for 15th-19th century European archival ciphers (monoalphabetic, homophonic, null-augmented, and diplomatic nomenclators), featuring 9 blind archival benchmarks across 6 historical languages, formal phase-transition and null-insertion ablations, chancery key cross-checking, and negative-controlled attacks on 15 genuinely unsolved/partially unread archival manuscripts."
+keywords:
+  - historical cryptology
+  - computational decipherment
+  - homophonic ciphers
+  - diplomatic nomenclators
+  - simulated annealing
+  - DECODE
+  - HistoCrypt
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-15"

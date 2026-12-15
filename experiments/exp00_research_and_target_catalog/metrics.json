@@ -1,0 +1,281 @@
+{
+  "experiment": "exp00_research_and_target_catalog",
+  "seed": 20261215,
+  "mode": "rebuilt_from_scratch_raw",
+  "benchmark_count": 9,
+  "benchmark_total_tokens": 14161,
+  "benchmark_languages": [
+    "french",
+    "german",
+    "italian",
+    "latin",
+    "polish",
+    "spanish"
+  ],
+  "benchmark_types": {
+    "monoalphabetic": 2,
+    "homophonic": 1,
+    "homophonic_with_nulls": 2,
+    "nomenclator": 4
+  },
+  "unsolved_total_count": 15,
+  "unsolved_strict_not_read_count": 13,
+  "unsolved_partially_solved_count": 2,
+  "unsolved_total_tokens": 9558,
+  "zero_benchmark_unsolved_overlap": true,
+  "benchmarks_summary": [
+    {
+      "id": "bench_wasowicz_1662_pl",
+      "year": "1662-1663",
+      "language": "polish",
+      "cipher_type": "monoalphabetic",
+      "n_tokens": 625,
+      "vocab_size": 24
+    },
+    {
+      "id": "bench_borg_17c_la",
+      "year": "17th c.",
+      "language": "latin",
+      "cipher_type": "monoalphabetic",
+      "n_tokens": 3146,
+      "vocab_size": 57
+    },
+    {
+      "id": "bench_contucio_1446_it",
+      "year": "1446",
+      "language": "italian",
+      "cipher_type": "homophonic",
+      "n_tokens": 225,
+      "vocab_size": 41
+    },
+    {
+      "id": "bench_esp318no95_1497_es",
+      "year": "1497",
+      "language": "spanish",
+      "cipher_type": "homophonic_with_nulls",
+      "n_tokens": 1364,
+      "vocab_size": 58
+    },
+    {
+      "id": "bench_saintluc_1586_fr",
+      "year": "1586",
+      "language": "french",
+      "cipher_type": "nomenclator",
+      "n_tokens": 1315,
+      "vocab_size": 83
+    },
+    {
+      "id": "bench_copiale_1740s_de",
+      "year": "1740s",
+      "language": "german",
+      "cipher_type": "homophonic_with_nulls",
+      "n_tokens": 4102,
+      "vocab_size": 95
+    },
+    {
+      "id": "bench_rusdorff_1625_la",
+      "year": "1625",
+      "language": "latin",
+      "cipher_type": "nomenclator",
+      "n_tokens": 438,
+      "vocab_size": 86
+    },
+    {
+      "id": "bench_ceva_1632_it",
+      "year": "1632",
+      "language": "italian",
+      "cipher_type": "nomenclator",
+      "n_tokens": 1446,
+      "vocab_size": 127
+    },
+    {
+      "id": "bench_carpio_1677_es",
+      "year": "1677",
+      "language": "spanish",
+      "cipher_type": "nomenclator",
+      "n_tokens": 1500,
+      "vocab_size": 164
+    }
+  ],
+  "unsolved_summary": [
+    {
+      "id": "unsolved_siena7_1450s_it",
+      "year": "c. 1450s",
+      "region": "Italy (Siena)",
+      "status_2026": "UNSOLVED",
+      "suspected_languages": [
+        "italian",
+        "latin"
+      ],
+      "n_tokens": 363,
+      "vocab_size": 45
+    },
+    {
+      "id": "unsolved_siena19_1450s_it",
+      "year": "c. 1450s",
+      "region": "Italy (Siena)",
+      "status_2026": "UNSOLVED",
+      "suspected_languages": [
+        "italian",
+        "latin"
+      ],
+      "n_tokens": 118,
+      "vocab_size": 37
+    },
+    {
+      "id": "unsolved_siena21_1450s_it",
+      "year": "c. 1450s",
+      "region": "Italy (Siena)",
+      "status_2026": "UNSOLVED",
+      "suspected_languages": [
+        "italian",
+        "latin"
+      ],
+      "n_tokens": 107,
+      "vocab_size": 35
+    },
+    {
+      "id": "unsolved_mercoeur1586_fr",
+      "year": "1586",
+      "region": "France",
+      "status_2026": "UNSOLVED",
+      "suspected_languages": [
+        "french",
+        "latin"
+      ],
+      "n_tokens": 217,
+      "vocab_size": 55
+    },
+    {
+      "id": "unsolved_nevers1595_fr",
+      "year": "1595",
+      "region": "France",
+      "status_2026": "UNSOLVED",
+      "suspected_languages": [
+        "french",
+        "italian"
+      ],
+      "n_tokens": 753,
+      "vocab_size": 54
+    },
+    {
+      "id": "unsolved_sirtori1604_it_es",
+      "year": "1604",
+      "region": "Italy / Spain",
+      "status_2026": "UNSOLVED",
+      "suspected_languages": [
+        "italian",
+        "spanish",
+        "latin"
+      ],
+      "n_tokens": 747,
+      "vocab_size": 29
+    },
+    {
+      "id": "unsolved_catinat1702_fr",
+      "year": "1702",
+      "region": "France / Switzerland",
+      "status_2026": "UNSOLVED",
+      "suspected_languages": [
+        "french"
+      ],
+      "n_tokens": 591,
+      "vocab_size": 185
+    },
+    {
+      "id": "unsolved_goertz1717_de",
+      "year": "1717",
+      "region": "Northern / Central Europe",
+      "status_2026": "UNSOLVED",
+      "suspected_languages": [
+        "german",
+        "french"
+      ],
+      "n_tokens": 809,
+      "vocab_size": 175
+    },
+    {
+      "id": "unsolved_duran1718_es",
+      "year": "1718",
+      "region": "Spain / Italy",
+      "status_2026": "UNSOLVED",
+      "suspected_languages": [
+        "spanish",
+        "italian"
+      ],
+      "n_tokens": 520,
+      "vocab_size": 176
+    },
+    {
+      "id": "unsolved_waldeck1744_de",
+      "year": "1744",
+      "region": "Germany",
+      "status_2026": "UNSOLVED",
+      "suspected_languages": [
+        "german",
+        "french"
+      ],
+      "n_tokens": 718,
+      "vocab_size": 304
+    },
+    {
+      "id": "unsolved_hellen1752_fr",
+      "year": "1752",
+      "region": "Prussia / Netherlands",
+      "status_2026": "UNSOLVED",
+      "suspected_languages": [
+        "french",
+        "german"
+      ],
+      "n_tokens": 1349,
+      "vocab_size": 650
+    },
+    {
+      "id": "unsolved_affry1757c_fr",
+      "year": "1757",
+      "region": "France / Austria",
+      "status_2026": "UNSOLVED",
+      "suspected_languages": [
+        "french"
+      ],
+      "n_tokens": 761,
+      "vocab_size": 357
+    },
+    {
+      "id": "unsolved_zeschau1841_fr",
+      "year": "1841",
+      "region": "Central Europe (Saxony / Russia)",
+      "status_2026": "UNSOLVED",
+      "suspected_languages": [
+        "french",
+        "german"
+      ],
+      "n_tokens": 1309,
+      "vocab_size": 190
+    },
+    {
+      "id": "partial_castelcicala1816_it",
+      "year": "1816",
+      "region": "Italy (Naples)",
+      "status_2026": "PARTIALLY_SOLVED",
+      "suspected_languages": [
+        "italian",
+        "french"
+      ],
+      "n_tokens": 969,
+      "vocab_size": 344
+    },
+    {
+      "id": "partial_deboli1786_pl_fr",
+      "year": "1786",
+      "region": "Poland (AGAD Warsaw)",
+      "status_2026": "PARTIALLY_SOLVED",
+      "suspected_languages": [
+        "french",
+        "polish"
+      ],
+      "n_tokens": 227,
+      "vocab_size": 145
+    }
+  ]
+}

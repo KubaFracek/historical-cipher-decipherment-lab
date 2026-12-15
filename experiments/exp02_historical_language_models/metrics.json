@@ -1,0 +1,246 @@
+{
+  "experiment": "exp02_historical_language_models",
+  "seed": 20261215,
+  "mode": "trained_from_verified_corpora",
+  "languages": [
+    "latin",
+    "italian",
+    "french",
+    "german",
+    "spanish",
+    "polish"
+  ],
+  "heldout_language_id_accuracy": 1.0,
+  "heldout_language_id_correct": 6,
+  "diplomatic_crib_counts": {
+    "latin": 78,
+    "italian": 88,
+    "french": 94,
+    "german": 91,
+    "spanish": 83,
+    "polish": 89
+  },
+  "total_diplomatic_cribs": 523,
+  "corpus_stats": {
+    "latin": {
+      "raw_chars": 1665112,
+      "train_chars": 1432207,
+      "heldout_chars": 40000,
+      "vocab_words": 30000,
+      "fivegrams_stored": 71004,
+      "lm_file_kb": 920.2,
+      "sources": [
+        {
+          "title": "Cicero - Orationes in Catilinam",
+          "author": "M. Tullius Cicero",
+          "license": "Public Domain (Project Gutenberg)"
+        },
+        {
+          "title": "Julius Caesar - De Bello Gallico (Books 1-7)",
+          "author": "Julius Caesar",
+          "license": "Public Domain (The Latin Library)"
+        },
+        {
+          "title": "Cicero - Epistulae ad Familiares (Books 1-6)",
+          "author": "M. Tullius Cicero",
+          "license": "Public Domain (The Latin Library)"
+        },
+        {
+          "title": "Tacitus - Annales (Books 1-4)",
+          "author": "Cornelius Tacitus",
+          "license": "Public Domain (The Latin Library)"
+        },
+        {
+          "title": "Titus Livius - Ab Urbe Condita (Books 1-3)",
+          "author": "Titus Livius",
+          "license": "Public Domain (The Latin Library)"
+        },
+        {
+          "title": "Pliny the Younger - Epistulae (Books 1-5)",
+          "author": "Pliny the Younger",
+          "license": "Public Domain (The Latin Library)"
+        }
+      ]
+    },
+    "italian": {
+      "raw_chars": 1525688,
+      "train_chars": 1206406,
+      "heldout_chars": 40000,
+      "vocab_words": 28405,
+      "fivegrams_stored": 68308,
+      "lm_file_kb": 1031.2,
+      "sources": [
+        {
+          "title": "Alessandro Manzoni - I Promessi Sposi",
+          "author": "Alessandro Manzoni",
+          "license": "Public Domain (Project Gutenberg)"
+        },
+        {
+          "title": "Niccolo Machiavelli - Il Principe",
+          "author": "Niccolo Machiavelli",
+          "license": "Public Domain (Project Gutenberg)"
+        },
+        {
+          "title": "Dante Alighieri - La Divina Commedia / Convivio",
+          "author": "Dante Alighieri",
+          "license": "Public Domain (Project Gutenberg)"
+        }
+      ]
+    },
+    "french": {
+      "raw_chars": 1469749,
+      "train_chars": 1270080,
+      "heldout_chars": 40000,
+      "vocab_words": 18623,
+      "fivegrams_stored": 57629,
+      "lm_file_kb": 1002.8,
+      "sources": [
+        {
+          "title": "Les enchantements de la forêt",
+          "author": "Theuriet, André",
+          "license": "Public Domain (Project Gutenberg)"
+        },
+        {
+          "title": "Le Fantôme de l'Opéra",
+          "author": "Leroux, Gaston",
+          "license": "Public Domain (Project Gutenberg)"
+        },
+        {
+          "title": "En pays lointain",
+          "author": "London, Jack",
+          "license": "Public Domain (Project Gutenberg)"
+        },
+        {
+          "title": "Lucifer : $b roman moderne",
+          "author": "Magre, Maurice",
+          "license": "Public Domain (Project Gutenberg)"
+        }
+      ]
+    },
+    "german": {
+      "raw_chars": 1425287,
+      "train_chars": 1224734,
+      "heldout_chars": 40000,
+      "vocab_words": 25622,
+      "fivegrams_stored": 54881,
+      "lm_file_kb": 1004.2,
+      "sources": [
+        {
+          "title": "Allgemeine Physiologie",
+          "author": "Verworn, Max",
+          "license": "Public Domain (Project Gutenberg)"
+        },
+        {
+          "title": "Skizzen einer Fußreise durch Oesterreich, Steiermark, Kärnthen, Salzburg, Berchtesgaden, Tirol und Baiern nach Wien, : $b nebst einer romantisch pittoresken Darstellung mehrerer Ritterburgen und ihrer Volkssagen, Gebirgsgegenden und Eisglätscher auf dieser Wanderung, unternommen im Jahre 1825 von Joseph Kyselak. (2/2)",
+          "author": "Kyselak, Josef",
+          "license": "Public Domain (Project Gutenberg)"
+        },
+        {
+          "title": "Liebe ist ewig : $b Roman",
+          "author": "Polenz, Wilhelm von",
+          "license": "Public Domain (Project Gutenberg)"
+        }
+      ]
+    },
+    "spanish": {
+      "raw_chars": 1447376,
+      "train_chars": 1223796,
+      "heldout_chars": 40000,
+      "vocab_words": 21309,
+      "fivegrams_stored": 61278,
+      "lm_file_kb": 966.6,
+      "sources": [
+        {
+          "title": "El crimen y el castigo",
+          "author": "Dostoyevsky, Fyodor",
+          "license": "Public Domain (Project Gutenberg)"
+        },
+        {
+          "title": "Los miserables - Tomo 2 (de 2)",
+          "author": "Hugo, Victor",
+          "license": "Public Domain (Project Gutenberg)"
+        },
+        {
+          "title": "Andanzas y visiones españolas",
+          "author": "Unamuno, Miguel de",
+          "license": "Public Domain (Project Gutenberg)"
+        }
+      ]
+    },
+    "polish": {
+      "raw_chars": 1200004,
+      "train_chars": 1022719,
+      "heldout_chars": 40000,
+      "vocab_words": 30000,
+      "fivegrams_stored": 63909,
+      "lm_file_kb": 1046.0,
+      "sources": [
+        {
+          "title": "Henryk Sienkiewicz - Ogniem i mieczem t. 1",
+          "author": "Henryk Sienkiewicz",
+          "license": "Public Domain (Wolne Lektury)"
+        },
+        {
+          "title": "Henryk Sienkiewicz - Potop t. 1",
+          "author": "Henryk Sienkiewicz",
+          "license": "Public Domain (Wolne Lektury)"
+        },
+        {
+          "title": "Jan Chryzostom Pasek - Pamietniki",
+          "author": "Jan Chryzostom Pasek",
+          "license": "Public Domain (Wolne Lektury)"
+        }
+      ]
+    }
+  },
+  "cross_language_perplexity_5gram": {
+    "latin": {
+      "latin": 6.306,
+      "italian": 19.838,
+      "french": 27.933,
+      "german": 55.299,
+      "spanish": 31.141,
+      "polish": 24.404
+    },
+    "italian": {
+      "latin": 24.171,
+      "italian": 6.625,
+      "french": 28.261,
+      "german": 55.863,
+      "spanish": 20.874,
+      "polish": 36.334
+    },
+    "french": {
+      "latin": 46.742,
+      "italian": 18.43,
+      "french": 5.336,
+      "german": 50.691,
+      "spanish": 31.494,
+      "polish": 48.12
+    },
+    "german": {
+      "latin": 137.739,
+      "italian": 47.254,
+      "french": 62.334,
+      "german": 5.174,
+      "spanish": 92.27,
+      "polish": 56.526
+    },
+    "spanish": {
+      "latin": 32.106,
+      "italian": 16.335,
+      "french": 26.884,
+      "german": 58.583,
+      "spanish": 6.282,
+      "polish": 40.803
+    },
+    "polish": {
+      "latin": 713.159,
+      "italian": 144.463,
+      "french": 281.89,
+      "german": 175.592,
+      "spanish": 216.305,
+      "polish": 7.309
+    }
+  }
+}

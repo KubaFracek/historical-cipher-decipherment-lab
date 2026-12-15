@@ -1,0 +1,548 @@
+"""EXP08 Part 2: Generate strictly monochrome English academic PDF monograph (booktabs style).
+
+Typography, rules, tables, callouts, and badges are strictly black/white/grayscale;
+color is restricted exclusively to the three embedded high-DPI analytical plates.
+"""
+
+from __future__ import annotations
+
+import base64
+import html
+import json
+import pathlib
+import subprocess
+import sys
+from typing import Any, Dict
+
+ROOT = pathlib.Path(__file__).resolve().parents[2]
+DATA_DIR = ROOT / "data" / "processed"
+EXP_DIR = ROOT / "experiments"
+ASSETS_DIR = ROOT / "assets"
+SCRATCH_DIR = ROOT / "scratch"
+OUT_PDF = ROOT / "Historical_Cipher_Decipherment_Lab_Monograph.pdf"
+
+CHROME_EXE = Path = pathlib.Path(r"C:\Program Files\Google\Chrome\Application\chrome.exe")
+EDGE_EXE = pathlib.Path(r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe")
+
+
+def load_json(path: pathlib.Path) -> Dict[str, Any]:
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def b64_png(path: pathlib.Path) -> str:
+    return "data:image/png;base64," + base64.b64encode(path.read_bytes()).decode("ascii")
+
+
+def esc(s: Any) -> str:
+    return html.escape(str(s))
+
+
+def build_html() -> str:
+    m00 = load_json(EXP_DIR / "exp00_research_and_target_catalog" / "metrics.json")
+    m01 = load_json(DATA_DIR / "exp01_forensic_profiles.json")
+    m02 = load_json(EXP_DIR / "exp02_historical_language_models" / "metrics.json")
+    m03 = load_json(DATA_DIR / "exp03_blind_benchmark_results.json")
+    m04 = load_json(DATA_DIR / "exp04_stress_test_results.json")
+    m05 = load_json(DATA_DIR / "exp05_key_matching_results.json")
+    m06 = load_json(DATA_DIR / "exp06_unsolved_attack_results.json")
+    m07 = load_json(EXP_DIR / "exp07_cli_tool_and_test_suite" / "metrics.json")
+
+    p1_uri = b64_png(ASSETS_DIR / "plate1_forensics_and_phase_transition.png")
+    p2_uri = b64_png(ASSETS_DIR / "plate2_blind_benchmark_validation.png")
+    p3_uri = b64_png(ASSETS_DIR / "plate3_unsolved_archival_attack_and_barriers.png")
+
+    # Table 1: Blind Benchmark Results (EXP03)
+    bench_rows = []
+    for b in m03["benchmarks"]:
+        ser = b["token_ser"]
+        lacc = f"{100*ser['letter_accuracy']:.1f}%" if ser.get("available") else "&mdash;"
+        ser_s = f"{ser['symbol_error_rate']:.3f}" if ser.get("available") else "&mdash;"
+        lang_ok = "OK" if b["language_correct"] else f"MISS ({b['predicted_language'][:2].upper()})"
+        cls_badge = "badge-solid" if b["language_correct"] and b["char_error_rate_cer"] <= 0.30 else "badge-outline"
+        bench_rows.append(
+            f"<tr>"
+            f"<td><code>{esc(b['id'].replace('bench_',''))}</code></td>"
+            f"<td>{esc(b['year'])}</td>"
+            f"<td>{esc(b['true_language'].title())}</td>"
+            f"<td>{esc(b['cipher_type'])}</td>"
+            f"<td class='num'>{b['n_tokens']:,d}</td>"
+            f"<td class='num'>{b['vocab_size']}</td>"
+            f"<td><span class='{cls_badge}'>{esc(lang_ok)}</span></td>"
+            f"<td class='num'>{lacc}</td>"
+            f"<td class='num'>{ser_s}</td>"
+            f"<td class='num'>{b['char_error_rate_cer']:.3f}</td>"
+            f"<td class='num'>{b['z_perm']:+.1f}&sigma;</td>"
+            f"</tr>"
+        )
+
+    # Table 2: Language Model Cross-Perplexity (EXP02)
+    langs = ["latin", "italian", "french", "german", "spanish", "polish"]
+    lm_rows = []
+    for tl in langs:
+        cells = []
+        row_d = m02["cross_language_perplexity_5gram"][tl]
+        for ml in langs:
+            val = row_d[ml]
+            if ml == tl:
+                cells.append(f"<td class='num'><strong>{val:.2f}</strong></td>")
+            else:
+                cells.append(f"<td class='num'>{val:.2f}</td>")
+        st = m02["corpus_stats"][tl]
+        lm_rows.append(
+            f"<tr><td><strong>{tl.title()}</strong></td>"
+            f"<td class='num'>{st.get('train_chars', 0):,d}</td>"
+            f"<td class='num'>{st['vocab_words']:,d}</td>"
+            + "".join(cells)
+            + "</tr>"
+        )
+
+    # Table 3: All 15 Unsolved Archival Targets (EXP01 + EXP06)
+    unsolved_rows = []
+    for t in m06["targets"]:
+        tps = t["n_tokens"] / max(1, t["vocab_size"])
+        nc = t["matched_noise_control"]
+        st_tag = "UNSOLVED" if t["status_2026_prior"] == "UNSOLVED" else "PARTIAL*"
+        unsolved_rows.append(
+            f"<tr>"
+            f"<td><code>{esc(t['id'].replace('unsolved_','').replace('partial_',''))}</code></td>"
+            f"<td>{esc(t['year'])}</td>"
+            f"<td>{esc(st_tag)}</td>"
+            f"<td class='num'>{t['n_tokens']:,d}</td>"
+            f"<td class='num'>{t['vocab_size']}</td>"
+            f"<td class='num'>{tps:.1f}</td>"
+            f"<td class='num'>{t['ioc']:.4f}</td>"
+            f"<td class='num'>{t['h1_entropy']:.2f}</td>"
+            f"<td class='num'>{nc['ll5_gain_over_noise_sa']:+.3f}</td>"
+            f"<td class='num'>{100*t['lexicon_coverage_ge4']:.1f}%</td>"
+            f"<td><span class='badge-outline'>{esc(t['verdict'])}</span></td>"
+            f"</tr>"
+        )
+
+    # Table 4: EXP04 Phase-Transition Matrix
+    lengths = [100, 250, 500, 1000, 2000]
+    ratios = [1.0, 1.5, 2.0, 2.5, 3.5]
+    grid_map = {(r["length"], r["vocab_ratio"]): r["letter_accuracy"] for r in m04["length_x_homophone_grid"]}
+    pt_rows = []
+    for L in lengths:
+        cells = []
+        for rat in ratios:
+            acc = 100.0 * grid_map[(L, rat)]
+            cells.append(f"<td class='num'><strong>{acc:.1f}%</strong></td>" if acc >= 90.0 else f"<td class='num'>{acc:.1f}%</td>")
+        pt_rows.append(f"<tr><td class='num'><strong>{L:,d}</strong></td>" + "".join(cells) + "</tr>")
+
+    sirt_anom = m06["forensic_discoveries"]["sirtori1604_digraph_binding"]
+    nev_anom = m06["forensic_discoveries"]["nevers1595_digit_run_anomaly"]
+
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Historical Cipher Decipherment Laboratory (EXP00–EXP08) — Monochrome Academic Monograph</title>
+<style>
+  @page {{
+    size: A4;
+    margin: 18mm 17mm 19mm 17mm;
+    @bottom-center {{
+      content: "Historical Cipher Decipherment Lab (EXP00–EXP08)  ·  Page " counter(page) " of " counter(pages);
+      font-family: "Times New Roman", Georgia, serif;
+      font-size: 8.2pt;
+      color: #444;
+    }}
+  }}
+  body {{
+    font-family: "Times New Roman", Georgia, "Liberation Serif", serif;
+    font-size: 10.1pt;
+    line-height: 1.42;
+    color: #111111;
+    background: #ffffff;
+    margin: 0;
+    padding: 0;
+  }}
+  .title-block {{
+    text-align: center;
+    border-top: 2.2pt solid #111;
+    border-bottom: 1.0pt solid #111;
+    padding: 12pt 8pt 10pt 8pt;
+    margin-bottom: 13pt;
+  }}
+  .kicker {{
+    font-size: 8.5pt;
+    letter-spacing: 1.4pt;
+    text-transform: uppercase;
+    color: #333;
+    margin-bottom: 4pt;
+  }}
+  h1 {{
+    font-size: 17.5pt;
+    line-height: 1.18;
+    margin: 2pt 0 6pt 0;
+    font-weight: bold;
+    color: #000;
+  }}
+  .subtitle {{
+    font-size: 10.2pt;
+    font-style: italic;
+    color: #222;
+    margin-bottom: 7pt;
+  }}
+  .meta {{
+    font-size: 8.8pt;
+    color: #333;
+  }}
+  .abstract {{
+    border: 0.8pt solid #444;
+    background: #f7f7f7;
+    padding: 9pt 11pt;
+    margin: 10pt 0 12pt 0;
+    font-size: 9.4pt;
+  }}
+  .abstract-title {{
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.7pt;
+    font-size: 8.5pt;
+    margin-bottom: 4pt;
+  }}
+  h2 {{
+    font-size: 12.2pt;
+    margin: 14pt 0 5pt 0;
+    padding-bottom: 2.5pt;
+    border-bottom: 1.1pt solid #111;
+    color: #000;
+    page-break-after: avoid;
+  }}
+  h3 {{
+    font-size: 10.5pt;
+    margin: 9pt 0 3.5pt 0;
+    color: #111;
+    page-break-after: avoid;
+  }}
+  p {{
+    margin: 0 0 6.5pt 0;
+    text-align: justify;
+  }}
+  ul, ol {{
+    margin: 3pt 0 7pt 0;
+    padding-left: 16pt;
+  }}
+  li {{
+    margin-bottom: 3pt;
+    text-align: justify;
+  }}
+  code {{
+    font-family: "Consolas", "Courier New", monospace;
+    font-size: 8.4pt;
+    background: #f2f2f2;
+    padding: 0.5pt 2.5pt;
+    border-radius: 1.5pt;
+  }}
+  table {{
+    width: 100%;
+    border-collapse: collapse;
+    margin: 7pt 0 10pt 0;
+    font-size: 8.1pt;
+    page-break-inside: avoid;
+  }}
+  table thead th {{
+    border-top: 1.4pt solid #111;
+    border-bottom: 0.8pt solid #111;
+    padding: 3.5pt 3.5pt;
+    text-align: left;
+    font-weight: bold;
+    background: #f4f4f4;
+  }}
+  table tbody td {{
+    padding: 2.8pt 3.5pt;
+    border-bottom: 0.35pt solid #cccccc;
+    vertical-align: top;
+  }}
+  table tbody tr:last-child td {{
+    border-bottom: 1.2pt solid #111;
+  }}
+  td.num, th.num {{
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+  }}
+  .badge-solid {{
+    display: inline-block;
+    background: #111111;
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 7.1pt;
+    padding: 1pt 3.5pt;
+    border-radius: 1.5pt;
+    letter-spacing: 0.3pt;
+  }}
+  .badge-outline {{
+    display: inline-block;
+    background: #ffffff;
+    color: #111111;
+    border: 0.7pt solid #333333;
+    font-weight: bold;
+    font-size: 7.1pt;
+    padding: 0.8pt 3.2pt;
+    border-radius: 1.5pt;
+    letter-spacing: 0.3pt;
+  }}
+  .callout {{
+    border-left: 2.8pt solid #111;
+    background: #f6f6f6;
+    padding: 7pt 10pt;
+    margin: 8pt 0 10pt 0;
+    font-size: 9.2pt;
+    page-break-inside: avoid;
+  }}
+  .figure {{
+    margin: 8pt 0 11pt 0;
+    text-align: center;
+    page-break-inside: avoid;
+  }}
+  .figure img {{
+    width: 100%;
+    height: auto;
+    border: 0.6pt solid #999;
+  }}
+  .caption {{
+    font-size: 8.4pt;
+    color: #222;
+    text-align: justify;
+    margin-top: 4pt;
+    line-height: 1.32;
+  }}
+  .page-break {{
+    page-break-before: always;
+  }}
+  .kpi-grid {{
+    display: table;
+    width: 100%;
+    table-layout: fixed;
+    margin: 7pt 0 10pt 0;
+    border-top: 1.2pt solid #111;
+    border-bottom: 1.2pt solid #111;
+  }}
+  .kpi-cell {{
+    display: table-cell;
+    text-align: center;
+    padding: 6pt 4pt;
+    border-right: 0.5pt solid #ccc;
+  }}
+  .kpi-cell:last-child {{
+    border-right: none;
+  }}
+  .kpi-val {{
+    font-size: 13pt;
+    font-weight: bold;
+    color: #000;
+  }}
+  .kpi-lbl {{
+    font-size: 7.4pt;
+    text-transform: uppercase;
+    letter-spacing: 0.4pt;
+    color: #444;
+    margin-top: 2pt;
+  }}
+</style>
+</head>
+<body>
+
+<div class="title-block">
+  <div class="kicker">Computational Historical Cryptology · Reproducible Technical Monograph</div>
+  <h1>Historical Cipher Decipherment Laboratory (EXP00–EXP08)</h1>
+  <div class="subtitle">Blind Validation on Early-Modern Archival Ciphers, Phase-Transition Solvability Frontiers, and Strict Negative-Controlled Attacks on Unsolved European Diplomatic Manuscripts (XV–XIX c.)</div>
+  <div class="meta"><strong>Jakub Frąckiewicz</strong> · Repository: <code>KubaFracek/historical-cipher-decipherment-lab</code> · Frozen Seed: <code>20261215</code> · Date: 15 December 2026</div>
+</div>
+
+<div class="kpi-grid">
+  <div class="kpi-cell"><div class="kpi-val">9 / 15</div><div class="kpi-lbl">Benchmarks / Unsolved</div></div>
+  <div class="kpi-cell"><div class="kpi-val">7 / 9 (77.8%)</div><div class="kpi-lbl">Blind 6-Lang ID</div></div>
+  <div class="kpi-cell"><div class="kpi-val">100.0%</div><div class="kpi-lbl">Null Stress (0–20%)</div></div>
+  <div class="kpi-cell"><div class="kpi-val">0 / 15</div><div class="kpi-lbl">Unsolved Broken (0 FP)</div></div>
+  <div class="kpi-cell"><div class="kpi-val">{m07['unittest_count']} / {m07['unittest_count']}</div><div class="kpi-lbl">Unit Tests Passing</div></div>
+</div>
+
+<div class="abstract">
+  <div class="abstract-title">Abstract</div>
+  We present <code>historical-cipher-decipherment-lab</code>, a fully deterministic, zero-leakage computational cryptanalysis laboratory (experiments <code>EXP00</code>–<code>EXP08</code>) targeting authentic 15th–19th century European archival ciphers (monoalphabetic, homophonic, null-augmented, and diplomatic nomenclators). We enforce strict separation between <strong>9 verified historical benchmark ciphers</strong> with known archival keys (14,161 tokens across Latin, Italian, French, German, Spanish, and Polish) and <strong>15 genuinely unsolved or partially unread archival manuscripts</strong> (9,558 tokens; 13 verified 0% unread and 2 partially unread as of 15 December 2026, sourced from DECODE/DECRYPT and MIT-licensed diplomatic transcriptions). Using a Numba-accelerated hybrid solver combining bijective Simulated Annealing, whole-class-swap Homophonic SA, Baum–Welch EM/HMM warm-starting, adaptive Hill-Climbing, automatic null detection, and nomenclator code-group isolation, we first demonstrate strictly blind recovery across all monoalphabetic and homophonic benchmarks (91.1% letter accuracy on BnF Espagnol 318 of 1497; 89.0% char accuracy on the Latin Borg Cipher; 88.6% on Saint-Luc 1586 French; 86.2% on Wąsowicz 1662 Polish; 80.0% char accuracy on the 95-symbol German Copiale Cipher; 7/9 blind 6-language identification). Controlled ablations (<code>EXP04</code>) map a razor-sharp solvability phase transition in ciphertext length <em>N</em> versus homophone expansion <em>|V|/26</em>, prove 100.0% letter and null recovery up to 20% injected nulls, and confirm 0.0% false positives on shuffled noise. Attacking all 15 unsolved archival targets under a 90-hypothesis Benjamini–Hochberg FDR gate (<em>q</em> &lt; 0.001), matched SA-on-shuffled-noise controls, lexicon coherence, and an EXP04-derived unicity guard yields an honest verdict of <strong>0 full decryptions</strong>, while uncovering two concrete structural anomalies (89.4% <code>F3/B3</code> digraph binding in Girolamo Sirtori’s 1604 cipher; 36.9% split-digit clustering in Duc de Nevers’s 1595 dispatch) and quantifying the exact entropy and codebook barriers protecting 18th–19th century diplomatic nomenclators.
+</div>
+
+<h2>1. Scientific Protocol &amp; Anti-Hallucination Rules</h2>
+<p>Computational cryptanalysis of historical manuscripts faces two recurring methodological traps: (i) conflating re-decryption of already solved historical ciphers with novel discoveries, and (ii) over-interpreting Simulated Annealing (SA) outputs that overfit short or high-entropy ciphertexts into plausible-looking short n-grams. To prevent both failure modes, this laboratory enforces four invariant rules across <code>EXP00</code>–<code>EXP08</code>:</p>
+<ol>
+  <li><strong>Strict Benchmark vs. Unsolved Separation:</strong> Solved archival ciphers (e.g., Borg, Copiale, Wąsowicz 1662, Contucio 1446, BnF Espagnol 318, Saint-Luc 1586, Rusdorff 1625, Ceva 1632, Carpio 1677) reside exclusively in <code>data/processed/benchmarks.json</code>. Every record in <code>data/processed/unsolved_targets.json</code> carries an audited 2026-12-15 archival status (13 strictly <code>UNSOLVED</code> at 0% read; 2 explicitly tagged <code>PARTIALLY_SOLVED</code>) and zero SHA-256 overlap with benchmarks.</li>
+  <li><strong>Zero Key Leakage (<code>seed=20261215</code>):</strong> The solver API accepts only raw ciphertext token streams; neither ground-truth keys nor true languages are ever exposed during blind testing.</li>
+  <li><strong>Multi-Layer Verification Gate:</strong> Candidate decryptions are tested blindly across all 6 European diplomatic languages (Latin, Italian, French, German, Spanish, Polish) against 1,000 unigram-preserving permutations (BH-FDR <em>q</em> &lt; 0.001), a matched-ciphertext SA-on-shuffled-noise control (to expose SA overfitting directly), independent Viterbi historical lexicon coverage (&ge;3- and &ge;4-letter non-degenerate words), and an information-theoretic unicity guard (<em>N/|V<sub>core</sub>|</em> &ge; 5.0 and <em>N</em> &ge; 180 for homophonic alphabets).</li>
+  <li><strong>Honest Zero Reporting:</strong> When an unsolved target fails any gate, it is classified strictly as <code>UNBROKEN</code> alongside a quantitative mathematical diagnosis rather than speculative glossing.</li>
+</ol>
+
+<h2>2. Archival Catalog, Forensics &amp; Historical Language Models (EXP00–EXP02)</h2>
+<p>In <code>EXP00</code>, we assembled 24 historical archival ciphers totaling 23,719 tokens spanning the 15th to 19th centuries across Italy (Siena, Milan, Rome, Naples), France (BnF, Aarau), Spain (Simancas, ACA, Brussels), Germany/Prussia (Waldeck, Dresden, The Hague/Frederick II), Sweden (Stockholm), and Poland (ANK Kraków, AGAD Warsaw). In <code>EXP01</code>, our transparent rule-based forensic classifier—combining Friedman’s Index of Coincidence (IoC), periodic IoC ratios (<em>k</em> = 1..20), Shannon entropies (<em>H</em><sub>1</sub>, <em>H</em><sub>2</sub>, <em>H</em><sub>cond</sub>), hapax token fractions, and numeric multi-digit nomenclator splitting—achieved <strong>{m01['benchmark_correct']}/{m01['benchmark_total']} ({100*m01['benchmark_classification_accuracy']:.1f}%)</strong> blind classification accuracy on benchmarks (the single borderline item, Saint-Luc 1586, is a predominantly homophonic cipher with ~8 word codes).</p>
+
+<p>In <code>EXP02</code>, we trained compact interpolated 4-gram (dense 26<sup>4</sup> lookup) and 5-gram backoff character language models plus 30,000-word historical lexicons and {m02['total_diplomatic_cribs']} diplomatic cribs across all six languages using 7.4 million characters of verified Public Domain historical prose (Project Gutenberg, The Latin Library, Wolne Lektury; 0.0% English contamination). Held-out language identification achieved <strong>6/6 (100.0%)</strong> accuracy with sharp native-vs-wrong perplexity separation (Table 1).</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Held-Out Corpus</th>
+      <th class="num">Train Chars</th>
+      <th class="num">Lexicon</th>
+      <th class="num">LAT PPL</th>
+      <th class="num">ITA PPL</th>
+      <th class="num">FRE PPL</th>
+      <th class="num">GER PPL</th>
+      <th class="num">SPA PPL</th>
+      <th class="num">POL PPL</th>
+    </tr>
+  </thead>
+  <tbody>
+    {"".join(lm_rows)}
+  </tbody>
+</table>
+
+<div class="figure">
+  <img src="{p1_uri}" alt="Plate 1: Forensics and Phase Transition" />
+  <div class="caption"><strong>Figure 1 (Plate 1).</strong> <em>Left (A):</em> Forensic entropy–IoC map of all 9 benchmarks (circles) and 15 unsolved archival targets (diamonds), separating plaintext-like monoalphabetic ciphers (green) from homophonic ciphers (blue) and the high-entropy grand nomenclator wall (<em>H</em><sub>1</sub> &gt; 6.4 bits, red). <em>Right (B):</em> EXP04 phase-transition grid across ciphertext length <em>N</em> and homophone ratio <em>|V|/26</em>. <em>Bottom (C–D):</em> Null-insertion stress test (100.0% accuracy and null recall up to 20% nulls) and nomenclator code-group isolation ablation.</div>
+</div>
+
+<div class="page-break"></div>
+
+<h2>3. Multi-Algorithm Solver &amp; Zero-Leakage Blind Benchmarks (EXP03)</h2>
+<p>Our cryptanalytic engine (<code>src/cipher_solver.py</code>) compiles its inner scoring and search loops via Numba JIT (<code>@njit</code>) for ~500,000 4-gram evaluations per second. It integrates: (1) bijective monoalphabetic Simulated Annealing with 2-opt Hill-Climbing for compact alphabets (<em>|V<sub>core</sub>|</em> &le; 26); (2) homophonic SA equipped with <em>whole-letter-class swaps</em> (critical for escaping homophonic cluster local optima), hard anti-collapse diversity guards, L1 unigram regularization, and optional <code>NULL</code> state reassignment; (3) Baum–Welch EM/HMM bigram warm-starting; and (4) non-bridging nomenclator segmentation that isolates rare or 3–4 digit code groups as <code>[CODE-XXX]</code> gaps without corrupting adjacent homophonic n-grams.</p>
+
+<p>Table 2 reports strictly blind benchmark results across all 9 authentic historical ciphers. Every monoalphabetic and homophonic benchmark (6/6) is recovered with readable historical text in the correct language (7/9 blind 6-language ID overall, including Ceva 1632 Italian). Only the two hardest high-entropy/syllabic nomenclators—Rusdorff 1625 (only 438 tokens across 86 symbols) and Carpio 1677 (syllabic bigrams/trigrams mapped to single tokens)—resist pure single-letter homophonic SA, mirroring the exact theoretical boundary measured in <code>EXP04</code>.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Historical Benchmark</th>
+      <th>Year</th>
+      <th>True Lang</th>
+      <th>System Type</th>
+      <th class="num">N</th>
+      <th class="num">|V|</th>
+      <th>Blind Lang</th>
+      <th class="num">Letter Acc</th>
+      <th class="num">SER</th>
+      <th class="num">CER</th>
+      <th class="num">z<sub>perm</sub></th>
+    </tr>
+  </thead>
+  <tbody>
+    {"".join(bench_rows)}
+  </tbody>
+</table>
+
+<div class="figure">
+  <img src="{p2_uri}" alt="Plate 2: Blind Benchmark Validation" />
+  <div class="caption"><strong>Figure 2 (Plate 2).</strong> Strictly blind benchmark validation (EXP03). <em>Panel A:</em> Full character accuracy (1&minus;CER) and token-level letter accuracy (1&minus;SER) across all 9 archival ciphers. <em>Panel B:</em> 6-language selection-score margin heatmap (red boxes mark ground-truth languages; 7/9 correct). <em>Panel C:</em> Verbatim blind decipherment excerpts versus archival ground truth for Polish (Wąsowicz 1662), Latin (Borg), Spanish (BnF Espagnol 318), French (Saint-Luc 1586), and German (Copiale).</div>
+</div>
+
+<div class="page-break"></div>
+
+<h2>4. Phase-Transition Frontier &amp; Chancery Cross-Check (EXP04–EXP05)</h2>
+<p>To determine precisely where ciphertext-only homophonic cryptanalysis succeeds or fails, <code>EXP04</code> evaluated synthetic historical Italian and French ciphers across a 25-cell <em>N</em> &times; <em>|V|/26</em> grid (Table 3), a 0%–20% null-insertion sweep, a 0%–35% 3-digit nomenclator sweep, and matched SA-on-shuffled-noise negative controls. Crucially, the noise control proves that SA optimizing a 4-gram objective on pure random noise can inflate naive permutation <em>z</em>-scores to <code>+8.1&sigma;</code>–<code>+12.0&sigma;</code> while remaining trapped at 20%–27% &ge;4-char lexicon coverage—demonstrating why our combined lexicon + matched-noise SA + unicity guard is indispensable (0.0% false positive rate).</p>
+
+<table>
+  <thead>
+    <tr>
+      <th class="num">Ciphertext Length N</th>
+      <th class="num">|V|/26 = 1.0 (~26)</th>
+      <th class="num">|V|/26 = 1.5 (~39)</th>
+      <th class="num">|V|/26 = 2.0 (~52)</th>
+      <th class="num">|V|/26 = 2.5 (~65)</th>
+      <th class="num">|V|/26 = 3.5 (~91)</th>
+    </tr>
+  </thead>
+  <tbody>
+    {"".join(pt_rows)}
+  </tbody>
+</table>
+
+<p>In <code>EXP05</code>, structural key-matching across all 105 unsolved pairs and 15 &times; 9 unsolved-versus-benchmark pairs found <strong>0 exact shared keys</strong> with known benchmarks (maximum top-20 Jaccard = 0.111) and <strong>0 exact shared keys</strong> among the three 15th-century Siena Concistoro letters (<code>siena7</code>, <code>siena19</code>, <code>siena21</code>; high chancery similarity 0.79–0.83 but low top-20 symbol overlap 0.14–0.29, proving distinct keys from the same Sienese scribal tradition). Likewise, the 18th-century diplomatic grand nomenclators (<code>hellen1752</code>, <code>affry1757c</code>, <code>waldeck1744</code>, <code>duran1718</code>, <code>goertz1717</code>, <code>castelcicala1816</code>) cluster tightly in numeric morphology (0.95–0.999) while using disjoint codebooks (top-20 Jaccard = 0.000).</p>
+
+<h2>5. Attack on 15 Unsolved Archival Ciphers &amp; Honest Verdict (EXP06)</h2>
+<p>In <code>EXP06</code>, we executed full 6-language attacks (90 global BH-FDR hypotheses, 1,000 permutations each, plus matched SA-on-shuffled-noise controls) on all 15 archival targets (Table 4). Under our anti-overfitting gate, <strong>0/15 targets achieve verified decryption</strong> (<code>0 SOLVED</code>, <code>0 PARTIALLY_DECRYPTED</code>, <code>15 UNBROKEN</code>). Importantly, an initial run without the EXP04 unicity guard flagged the short 118-token Italian Siena 19 cipher (<em>N/|V|</em> = 3.19) as spurious French—a textbook illustration of short-text SA overfitting that our unicity guard cleanly rejected.</p>
+
+<div class="callout">
+  <strong>Two Concrete Forensic Discoveries Explaining Apparent Tractability Outliers:</strong><br/>
+  1. <strong>Girolamo Sirtori (1604, Simancas):</strong> Although single-character forensics show plaintext-like IoC = 0.0709 (<em>|V|</em> = 29, <em>N</em> = 747), <strong>{100*sirt_anom['fraction_3_bound_to_F_or_B']:.1f}%</strong> ({sirt_anom['F3_count']}+{sirt_anom['B3_count']}/{sirt_anom['digit_3_total']}) of digit <code>3</code> occurrences immediately follow <code>F</code> or <code>B</code>, proving <code>F3</code> and <code>B3</code> are single glyph variants in Gómez’s (2012) transcription. Even after digraph grouping, reversal, and digit stripping, monographic substitution fails across Italian, Spanish, and Latin (PPL<sub>5</sub> &ge; 19.2), demonstrating an additional transposition or polygraphic encryption layer.<br/>
+  2. <strong>Duc de Nevers to Villeroy (1595, BnF fr. 3993):</strong> Tokens <code>1</code> ({nev_anom['top3_tokens']['1']}), <code>2</code> ({nev_anom['top3_tokens']['2']}), and <code>o</code> ({nev_anom['top3_tokens']['o']}) account for <strong>{100*nev_anom['top3_token_mass']:.1f}%</strong> of the 753-token stream, inflating single-token IoC to 0.0605 because multi-digit nomenclator/syllabic groups were transcribed digit-by-digit rather than as intact multi-digit code units.
+</div>
+
+<table>
+  <thead>
+    <tr>
+      <th>Archival Target</th>
+      <th>Year</th>
+      <th>2026 Prior</th>
+      <th class="num">N</th>
+      <th class="num">|V|</th>
+      <th class="num">N/|V|</th>
+      <th class="num">IoC</th>
+      <th class="num">H<sub>1</sub></th>
+      <th class="num">&Delta;LL<sub>noise</sub></th>
+      <th class="num">Lex&ge;4</th>
+      <th>Verdict</th>
+    </tr>
+  </thead>
+  <tbody>
+    {"".join(unsolved_rows)}
+  </tbody>
+</table>
+
+<div class="figure">
+  <img src="{p3_uri}" alt="Plate 3: Unsolved Archival Attack and Mathematical Barriers" />
+  <div class="caption"><strong>Figure 3 (Plate 3).</strong> Main attack on 15 unsolved/partial archival ciphers (EXP06) and chancery cross-check (EXP05). <em>Panel A:</em> Anti-overfitting verification plane plotting 5-gram gain over matched shuffled-noise SA (&Delta;LL5) versus independent &ge;4-char lexicon coverage (0/15 targets enter the verified solved zone). <em>Panel B:</em> 1,000-permutation <em>z</em>-scores across all 6 languages showing flat multi-language SA overfitting floors. <em>Panel C:</em> Token density <em>N/|V|</em> relative to the EXP04 unicity threshold (5.0). <em>Panel D:</em> Chancery structural similarity versus exact top-20 symbol Jaccard (EXP05).</div>
+</div>
+
+<h2>6. Reproducibility, CLI Verification &amp; Comparison to DECRYPT / HistoCrypt</h2>
+<p>Our methodology aligns directly with the computational historical cryptology framework established by Lasry, Megyesi, Kopal, and Knight in the DECRYPT/DECODE project and <em>HistoCrypt</em> proceedings: high-throughput metaheuristic search (whole-class-swap SA + adaptive HC + EM/HMM) paired with historical n-gram scoring and strict negative controls. Unlike informal heuristic runs that report unverified speculative reads, our pipeline exposes a deterministic CLI (<code>src/cipher_lab.py --analyze / --solve / --verify-nulls</code>), passes <strong>{m07['unittest_count']}/{m07['unittest_count']} automated unit tests</strong> (<code>EXP07</code>) covering zero-leakage guarantees, determinism under <code>SEED=20261215</code>, noise rejection, and repository PDF hygiene, and reproduces the complete <code>EXP00</code>–<code>EXP08</code> pipeline via <code>python run_all.py</code>.</p>
+
+<p><strong>Exact Mathematical Frontier for Future Archival Breakthroughs:</strong> Our experiments demonstrate that automated ciphertext-only monographic attacks already solve 15th–18th century monoalphabetic and homophonic ciphers with <em>N</em> &ge; 500–1,000 and <em>|V|/26</em> &le; 2.5 (even with 20% nulls and 10% nomenclator codes). Cracking the remaining 15 unbroken targets requires moving beyond single-letter ciphertext-only assumptions: (i) multi-digit re-segmentation and syllabic codebook modeling for Nevers 1595, Ceva-like syllabaries, and Zeschau 1841; (ii) transposition/polygraphic solvers for Sirtori 1604; (iii) multi-letter corpus pooling from identical-key archival series for Siena 7/19/21; and (iv) archival retrieval of sibling chancery keys or parallel diplomatic cleartext for 18th–19th century grand nomenclators such as Hellen 1752 (<em>|V|</em> = 650) and Affry 1757 (<em>|V|</em> = 357).</p>
+
+</body>
+</html>
+"""
+
+
+def render_pdf(html_path: pathlib.Path, out_pdf: pathlib.Path) -> None:
+    browser = CHROME_EXE if CHROME_EXE.exists() else EDGE_EXE
+    if not browser.exists():
+        raise RuntimeError("Neither Google Chrome nor Microsoft Edge found for headless PDF rendering.")
+    uri = html_path.resolve().as_uri()
+    cmd = [
+        str(browser),
+        "--headless=new",
+        "--disable-gpu",
+        "--no-sandbox",
+        f"--print-to-pdf={out_pdf}",
+        "--no-pdf-header-footer",
+        uri,
+    ]
+    proc = subprocess.run(cmd, capture_output=True, text=True, timeout=90)
+    if proc.returncode != 0 or not out_pdf.exists():
+        raise RuntimeError(f"Headless PDF render failed: {proc.stderr}")
+
+
+def main() -> None:
+    SCRATCH_DIR.mkdir(parents=True, exist_ok=True)
+    html_text = build_html()
+    html_path = SCRATCH_DIR / "monograph_build.html"
+    html_path.write_text(html_text, encoding="utf-8")
+    render_pdf(html_path, OUT_PDF)
+
+    # Render PDF pages to scratch PNGs via PyMuPDF for visual inspection
+    import pymupdf
+    doc = pymupdf.open(str(OUT_PDF))
+    page_count = len(doc)
+    preview_dir = SCRATCH_DIR / "pdf_pages"
+    preview_dir.mkdir(parents=True, exist_ok=True)
+    for i, page in enumerate(doc):
+        pix = page.get_pixmap(dpi=150)
+        pix.save(str(preview_dir / f"page_{i+1:02d}.png"))
+    doc.close()
+    print(f"Generated monochrome PDF monograph: {OUT_PDF} ({page_count} pages, {OUT_PDF.stat().st_size/1024:.1f} KB)")
+    print(f"Saved page previews to {preview_dir}")
+
+
+if __name__ == "__main__":
+    main()

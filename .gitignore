@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+scratch/
+*.pdf
+*.PDF
+!Historical_Cipher_Decipherment_Lab_Monograph.pdf
+.DS_Store
+Thumbs.db
