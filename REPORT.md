@@ -1,10 +1,12 @@
-# Historical Cipher Decipherment Lab — Technical Report (`EXP00`–`EXP23`)
+# Historical Cipher Decipherment Lab — Technical Report (`EXP00`–`EXP24`)
 
 **Author:** Jakub Frąckiewicz · **Frozen Seed:** `20261215` · **Date:** 15 December 2026
 
 ---
 
 ## Overview
+
+**[EXP24 · Sforza R5579](docs/sforza_r5579.md), 16 December 2026.** The [decoder](experiments/exp24_sforza_r5579/run.py) applies the key of EXP23 to 1,810 signs on two pages. The date and the advice in the text agree with a decipherment by the Sforza chancery that Luigi Fumi summarised in 1912. The key sheet, the courier and the closing cross connect both letters with the spy Nicolò da Bologna, whom Bortolo Belotti identified in 1923 as Ambrogio Vismara.
 
 **[EXP23 · Sforza R5528](docs/sforza_r5528.md), 16 December 2026.** The [decoder](experiments/exp23_sforza_r5528/run.py) applies the archive's key sheet R5347 to our own list of 784 signs. One sign stays open. The public transcription by prabal-rje joins two signs of the sheet, *r* and *a*, under one label; separating them and adding the sheet's word signs gives connected Italian in all 19 rows. The reviewer knew the earlier decode.
 
@@ -18,7 +20,7 @@ The [follow-up script](experiments/exp21_wessel_dorffler/review.py) replays 75 l
 
 **Addendum, 16 December 2026.** The [R5464 pair test](docs/sforza_r5464_s07.md) uses the public CypherSolver v3 key and 3,279 tokens. The [follow-up](docs/sforza_r5464_cross_read.md) credits the November rule to CypherSolver, replays all 3,169 edited tokens and checks eight predictions for s29 across three alternate transcriptions. The earlier W80 experiment uses 3,360 tokens and remains unchanged. See also the [I/3 comparison](docs/machiavelli_i3.md) for the limits of the signature and superscript evidence.
 
-The original `EXP00`–`EXP20` pipeline is documented below. EXP21 to EXP23 have their own source lists and reproduction instructions in the linked studies.
+The original `EXP00`–`EXP20` pipeline is documented below. EXP21 to EXP24 have their own source lists and reproduction instructions in the linked studies.
 
 ## EXP00 — Archival Research & Disjoint Catalog (`experiments/exp00_research_and_target_catalog/metrics.json`)
 

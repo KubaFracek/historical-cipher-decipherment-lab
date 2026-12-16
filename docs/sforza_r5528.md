@@ -2,7 +2,7 @@
 
 **Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598, no. 54 · DECODE R5528, image I30602 · EXP23 · 16 December 2026**
 
-An informant reports that the Duke of Modena can be counted as dead. Bartolomeo, whom the key calls *Capitano*, is unhappy over ten thousand ducats and suspects the recipient of some scheme. He urges the Venetians to let him attack. The writer adds that he talks boldly but makes no preparations to move and lacks the means.
+A spy of the Duke of Milan reports that the Duke of Modena can be counted as dead. Bartolomeo Colleoni, *Bartholomeo Capitano* in the key, is unhappy over ten thousand ducats and suspects the recipient of some scheme. He urges the Venetians to let him attack. The writer adds that he talks boldly but makes no preparations to move and lacks the means.
 
 All 19 rows read as continuous Italian. One sign out of 784 remains open. The key is the archive's own sheet, DECODE R5347. [prabal-rje](https://github.com/prabal-rje/branicki-1757/blob/main/sforza-160-records/records/r5528.md) matched the sheet to this letter in November 2026 and published a transcription, a decode and a partial gloss. Our contribution is a new comparison with both images, the missing sheet signs and the connected text.
 
@@ -81,21 +81,24 @@ The remaining changes supply single letters or nulls. Our sign list, with the pl
 
 ## Date and people
 
-**The year is probably 1471.** This is an inference; the letter gives only 21 August. Borso d'Este, Duke of Modena, [died on the afternoon of 20 August 1471](https://maes.unibo.it/article/download/8732/8450) after a long illness. His favourite Teofilo Calcagnini had hired infantry from Bartolomeo Colleoni, then in Venetian service. The same study by G. Antonioli reports both facts (its abstract prints 2 August, the text 20 August). Our letter has a dying Duke of Modena, a Teofilo who asks for arms, and a Bartolomeo who answers to Venice.
+**The year is almost certainly 1471.** The letter gives only 21 August. Borso d'Este, Duke of Modena, [died on the afternoon of 20 August 1471](https://maes.unibo.it/article/download/8732/8450) after a long illness. His favourite Teofilo Calcagnini had hired infantry from Bartolomeo Colleoni, then in Venetian service. The same study by G. Antonioli reports both facts (its abstract prints 2 August, the text 20 August). Our letter has a dying Duke of Modena, a Teofilo who asks for arms, and a Bartolomeo who answers to Venice. In the same month the spy Nicolò da Bologna was reporting to the Duke of Milan on Colleoni and on the illness of the Duke of Modena (B. Belotti, *[La vita di Bartolomeo Colleoni](https://archive.org/details/belotti-la-vita-di-bartolomeo-colleoni)*, 1923, ch. XXIX).
+
+**The writer is that spy.** The sheet ends *El nome mio fia Nicolo da Bologna*, “my name shall be Nicolò da Bologna”. He sometimes signed with a simple cross, and a cross stands below this text. Belotti identified him as Ambrogio Vismara, a Milanese in Colleoni's service executed in April 1472. The evidence is set out in the [study of R5579](sforza_r5579.md), a second letter in the same key.
 
 | Name | Status |
 |---|---|
-| Duke of Modena = Borso d'Este | Probable, from the date and events |
+| Duke of Modena = Borso d'Este | Very probable, from the date and events |
 | *Miser Theofilo* = Teofilo Calcagnini | Probable |
-| *Bartholomeo Capitano* = Bartolomeo Colleoni | Probable, from the key entry *Bartho. Capit.º*, the Venetians and the Oglio |
-| Recipient = Galeazzo Maria Sforza | Hypothesis. The letter names no one, and the sheet has a separate sign for the Duke of Milan |
-| Writer | Unknown. The sheet ends *El nome mio fia Nicolo da Bologna*, “my name shall be Nicolò da Bologna”, apparently a cover name. Nothing shows that the same person wrote this letter |
+| *Bartholomeo Capitano* = Bartolomeo Colleoni | Established. L. Fumi noted in 1912 that *N* stands for Colleoni in this spy's cipher |
+| Recipient = Galeazzo Maria Sforza | Very probable. The spy wrote for him, and R5579 in the same key is addressed to him |
+| Writer = the spy Nicolò da Bologna | Very probable, from the sheet and the cross |
+| Nicolò da Bologna = Ambrogio Vismara | Belotti's identification, from the trial papers. We have not seen them |
 
 ## Uncertainties
 
 - **Row 1, after *18 d*.** The sign looks like a plain *3*. The sheet uses *3* for the lord of Rimini, which makes no sense here. We supply *d[e] questo*.
 - **Row 3, *Bartholomeo*.** The sheet has *H* for a form of *x* and *N* for Bartolomeo. The sign has a slanting bar like *N*. The sense agrees, but helped us choose.
-- **Titles.** *Ex.tia*, *S.* and *Sublimità* all carry *V.ra* on the sheet. We take all three as the recipient. This fits the sense but is not proved.
+- **Titles.** *Ex.tia*, *S.* and *Sublimità* all carry *V.ra* on the sheet. We take all three as the recipient. The same spy uses *Sublimità*, *Celsitudine* and *Excellentia* for the Duke in letters quoted by Fumi and Belotti.
 - **Row 12, *l ve farà tornare*.** We read *he will make you go home*. The division of *lve* is ours.
 - **Row 3, *domandava*.** The subject may be Teofilo or the Duke.
 - **Method.** One reviewer made the sign list while knowing the public decode. There has been no blind second transcription, and a value for every sign does not prove that every sign is right.
