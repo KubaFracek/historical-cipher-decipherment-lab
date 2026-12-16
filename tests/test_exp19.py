@@ -12,7 +12,7 @@ class TestEXP19(unittest.TestCase):
     def setUpClass(cls):
         cls.data = run.report()
         docs = run.old.ROOT / "docs"
-        cls.edition = (docs / "cyphersolver_submission_machiavelli_1510.md").read_text(encoding="utf-8")
+        cls.edition = (docs / "exp19_edition.md").read_text(encoding="utf-8")
         cls.notes = (docs / "NOTES.md").read_text(encoding="utf-8")
         cls.tables = []
         for body in cls.edition.split("| Lines | IT | EN | PL |\n")[1:]:

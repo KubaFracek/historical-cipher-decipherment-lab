@@ -1,11 +1,11 @@
 # Historical Cipher Decipherment Laboratory (`historical-cipher-decipherment-lab`)
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](requirements.txt)
-[![Experiments](https://img.shields.io/badge/experiments-EXP00--EXP19-111111.svg)](REPORT.md)
+[![Experiments](https://img.shields.io/badge/experiments-EXP00--EXP20-111111.svg)](REPORT.md)
 [![Blind Benchmarks](https://img.shields.io/badge/blind%20benchmarks-7%2F9%20lang%20%C2%B7%206%2F6%20mono%2Fhomoph-1b5e20.svg)](#blind-benchmark-results-exp03)
 [![Machiavelli 1510](https://img.shields.io/badge/Machiavelli%201510-two%20partial%20decodes-8b1e3f.svg)](docs/cyphersolver_submission_machiavelli_1510.md)
 [![Wave 3 Sforza Breakthrough](https://img.shields.io/badge/Wave%203%20R5464-91.2%25%20lock%20%C2%B7%2080.7%25%20cross--LM%20%C2%B7%20%2B34%CF%83-0d3b66.svg)](#wave-3-breakthrough-over-clustered-sforza-r5464-edition-exp14exp16)
-[![Unit Tests](https://img.shields.io/badge/tests-55%2F55%20passing-2a7b6f.svg)](tests/)
+[![Unit Tests](https://img.shields.io/badge/tests-62%2F62%20passing-2a7b6f.svg)](tests/)
 [![License: MIT](https://img.shields.io/badge/code%20license-MIT-lightgrey.svg)](LICENSE)
 
 **By [Jakub Frąckiewicz](https://github.com/KubaFracek)** · *Computational cryptanalysis of 15th–19th century European archival ciphers (monoalphabetic, homophonic, null-augmented, and diplomatic nomenclators) — with negative controls and explicit transcription doubts.*
@@ -77,16 +77,16 @@
 
 [![Mapped and unresolved groups in V/134 and V/125](assets/plate7_machiavelli_1510_v134_decipherment.png)](assets/plate7_machiavelli_1510_v134_decipherment.png)
 
-## Machiavelli correspondence · EXP19
+## Machiavelli correspondence · EXP20
 
-One provisional key of 86 signs derived from BNCF Carte Machiavelli V/136 and V/130 gives two partial decodes. The [edition for review](docs/cyphersolver_submission_machiavelli_1510.md) includes every cipher row, the unedited output, the key, control texts and parallel Italian, English and Polish passages. See also the [transcription log](docs/NOTES.md).
+Both cipher passages appeared in Denis Fachard’s 2011 edition, volume VI, documents 270 and 276. [Brice Dudout’s notes](https://github.com/dbourdeau/cyphersolver/blob/main/targets/machiavelli1510v134/NOTES.md) identified the edition and the contemporary key VI/82. The [comparison and translations](docs/cyphersolver_submission_machiavelli_1510.md) cover every line in Italian, English and Polish. The [earlier reading](docs/exp19_edition.md) and [line notes](docs/NOTES.md) show which results preceded our consultation of the edition.
 
-| Dispatch | Key expansions + literals | What can be read |
-|---|---:|---|
-| V/134 · 17 August · #2911 | 414 + 5 of 421 | Giovanni Girolami, news from Rome, affairs in Romagna and the Duke of Urbino’s return to Bologna. Two groups remain unresolved. The editorial reading flags seven words. |
-| V/125 · 22 August · #2910 | 628 + 2 of 707 | A summary of a letter of the 18th. Pier Fracesco Tosinghi, sending troops, Ferrara and the pope. There are 77 unresolved groups. |
+| Dispatch | EXP19 agreement with print | After review | Italian words unmarked |
+|---|---:|---:|---:|
+| V/134 · 17 August 1510 · #2911 | 96.06% | 97.08% | 148/155 |
+| V/125 · 22 August 1510 · #2910 | 83.73% | 93.62% | 268/284 |
 
-Both remain **PARTIALLY_DECRYPTED**. V/134 has **147/154 unmarked Italian words (95.45%)**. This candidate reading would drop below 95% with one additional doubtful word. V/125 has 24 gaps of unknown extent. The revised retrospective V/136 comparison gives 46 edits in 473 reference characters (1 − CER = 90.27%). The 98.73% figure from EXP17 reused key examples. Neither test establishes blind accuracy.
+Agreement is 1 − character error rate. The review used the printed passages. Thirteen triangles in V/125 retain two possible values. The separate V/136 check still has 46 edits in 473 characters after inspection. Both local readings remain **PARTIALLY_DECRYPTED** with no claim to priority.
 
 Su concessione del Ministero della Cultura / Biblioteca Nazionale Centrale di Firenze — vietata l'ulteriore riproduzione a scopo di lucro
 
@@ -177,11 +177,14 @@ python -m unittest discover -s tests -v
 python run_all.py           # full reproduction (~10 min on single CPU)
 python run_all.py --fast    # validate catalog, forensics, LMs, EXP05, tests & plates (<30s)
 
-# 5. Replay EXP18 and EXP19, test V/125 variants and build Plate 7
+# 5. Replay EXP18 and EXP19, compare against the optional volume VI HTML and build Plate 7
 python -u experiments/exp18_machiavelli_1510/run.py
 python -u experiments/exp18_machiavelli_1510/variants.py
 python -u experiments/exp19_machiavelli_1510/run.py
 python -u experiments/exp19_machiavelli_1510/contexts.py
+# Optional EXP20 refresh with the Portale Machiavelli HTML described in the edition
+python -u experiments/exp20_machiavelli_1510/run.py scratch/e20/volume.html
+# Plate 7 can also use the committed comparison
 python -u experiments/exp19_machiavelli_1510/render_plate7.py
 python -u experiments/exp08_visual_plates_monochrome_pdf_and_github/build_pdf_monograph.py
 ```

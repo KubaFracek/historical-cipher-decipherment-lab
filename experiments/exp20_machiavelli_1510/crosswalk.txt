@@ -1,0 +1,16 @@
+# Only identical unresolved classes, applied everywhere on the two sheets.
+v125|*|?p|p
+v125|*|?c1|e
+v125|*|?tri|tri
+v125|*|?kk|kk
+v125|*|?bar|crossB
+v125|*|?y0|j0
+v125|*|?w1|phiLoop
+v125|*|?y|yb
+v125|*|?A4|Aplus
+v125|*|?n|arch
+v125|*|?i4|=14
+v125|*|?db|ab
+v125|*|?O|Oplain
+v125|*|?B|alpha
+v125|*|?7|wide3

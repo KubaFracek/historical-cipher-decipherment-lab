@@ -142,13 +142,13 @@ def build_html() -> str:
 <html lang="en">
 <head>
 <meta charset="utf-8" />
-<title>Historical Cipher Decipherment Laboratory (EXP00–EXP19) — Monochrome Academic Monograph</title>
+<title>Historical Cipher Decipherment Laboratory (EXP00–EXP20) — Monochrome Academic Monograph</title>
 <style>
   @page {{
     size: A4;
     margin: 18mm 17mm 19mm 17mm;
     @bottom-center {{
-      content: "Historical Cipher Decipherment Lab (EXP00–EXP19)  ·  Page " counter(page) " of " counter(pages);
+      content: "Historical Cipher Decipherment Lab (EXP00–EXP20)  ·  Page " counter(page) " of " counter(pages);
       font-family: "Times New Roman", Georgia, serif;
       font-size: 8.2pt;
       color: #444;
@@ -352,8 +352,8 @@ def build_html() -> str:
 
 <div class="title-block">
   <div class="kicker">Computational Historical Cryptology · Reproducible Technical Monograph</div>
-  <h1>Historical Cipher Decipherment Laboratory (EXP00–EXP19)</h1>
-  <div class="subtitle">Blind Validation on Early-Modern Archival Ciphers, Phase-Transition Frontiers, Wave 2–3 Sforza Breakthroughs, and Two Partial Readings from Machiavelli’s Correspondence</div>
+  <h1>Historical Cipher Decipherment Laboratory (EXP00–EXP20)</h1>
+  <div class="subtitle">Blind Validation on Early-Modern Archival Ciphers, Phase-Transition Frontiers, Wave 2–3 Sforza Breakthroughs, and A Comparison with the Printed Machiavelli Correspondence</div>
   <div class="meta"><strong>Jakub Frąckiewicz</strong> · <code>KubaFracek/historical-cipher-decipherment-lab</code> · Seed <code>20261215</code> · 16 December 2026</div>
 </div>
 
@@ -361,13 +361,13 @@ def build_html() -> str:
   <div class="kpi-cell"><div class="kpi-val">9 / 15</div><div class="kpi-lbl">EXP00 Benchmarks / Targets</div></div>
   <div class="kpi-cell"><div class="kpi-val">90.27%</div><div class="kpi-lbl">V/136 Control (1 − CER)</div></div>
   <div class="kpi-cell"><div class="kpi-val">91.2% / 80.7%</div><div class="kpi-lbl">R5464 Lock / Cross-LM</div></div>
-  <div class="kpi-cell"><div class="kpi-val">86</div><div class="kpi-lbl">1510 Key Entries</div></div>
-  <div class="kpi-cell"><div class="kpi-val">55 / 55</div><div class="kpi-lbl">Unit Tests Passing</div></div>
+  <div class="kpi-cell"><div class="kpi-val">86</div><div class="kpi-lbl">EXP19 Key Entries</div></div>
+  <div class="kpi-cell"><div class="kpi-val">62 / 62</div><div class="kpi-lbl">Unit Tests Passing</div></div>
 </div>
 
 <div class="abstract">
   <div class="abstract-title">Abstract</div>
-  We present <code>historical-cipher-decipherment-lab</code>, a computational cryptanalysis laboratory (experiments <code>EXP00</code>–<code>EXP19</code>) targeting authentic 15th–19th century European archival ciphers (monoalphabetic, homophonic, null-augmented, and diplomatic nomenclators). We enforce strict separation between <strong>9 verified historical benchmark ciphers</strong> with known archival keys (14,161 tokens across Latin, Italian, French, German, Spanish, and Polish) and <strong>15 genuinely unsolved or partially unread archival manuscripts</strong> (9,558 tokens; 13 verified 0% unread and 2 partially unread as of 15 December 2026, sourced from DECODE/DECRYPT and MIT-licensed diplomatic transcriptions). Using a Numba-accelerated hybrid solver combining bijective Simulated Annealing, whole-class-swap Homophonic SA, Baum–Welch EM/HMM warm-starting, adaptive Hill-Climbing, automatic null detection, and nomenclator code-group isolation, we first demonstrate strictly blind recovery across all monoalphabetic and homophonic benchmarks (91.1% letter accuracy on BnF Espagnol 318 of 1497; 89.0% char accuracy on the Latin Borg Cipher; 88.6% on Saint-Luc 1586 French; 86.2% on Wąsowicz 1662 Polish; 80.0% char accuracy on the 95-symbol German Copiale Cipher; 7/9 blind 6-language identification). Controlled ablations (<code>EXP04</code>) map a razor-sharp solvability phase transition in ciphertext length <em>N</em> versus homophone expansion <em>|V|/26</em>, prove 100.0% letter and null recovery up to 20% injected nulls, and confirm 0.0% false positives on shuffled noise. Attacking all 15 unsolved archival targets under a 90-hypothesis Benjamini–Hochberg FDR gate (<em>q</em> &lt; 0.001), matched SA-on-shuffled-noise controls, lexicon coherence, and an EXP04-derived unicity guard yields an honest verdict of <strong>0 full decryptions</strong>, while uncovering two concrete structural anomalies (89.4% <code>F3/B3</code> digraph binding in Girolamo Sirtori’s 1604 cipher; 36.9% split-digit clustering in Duc de Nevers’s 1595 dispatch) and quantifying the exact entropy and codebook barriers protecting 18th–19th century diplomatic nomenclators.
+  We present <code>historical-cipher-decipherment-lab</code>, a computational cryptanalysis laboratory (experiments <code>EXP00</code>–<code>EXP20</code>) targeting authentic 15th–19th century European archival ciphers (monoalphabetic, homophonic, null-augmented, and diplomatic nomenclators). We enforce strict separation between <strong>9 verified historical benchmark ciphers</strong> with known archival keys (14,161 tokens across Latin, Italian, French, German, Spanish, and Polish) and <strong>15 genuinely unsolved or partially unread archival manuscripts</strong> (9,558 tokens; 13 verified 0% unread and 2 partially unread as of 15 December 2026, sourced from DECODE/DECRYPT and MIT-licensed diplomatic transcriptions). Using a Numba-accelerated hybrid solver combining bijective Simulated Annealing, whole-class-swap Homophonic SA, Baum–Welch EM/HMM warm-starting, adaptive Hill-Climbing, automatic null detection, and nomenclator code-group isolation, we first demonstrate strictly blind recovery across all monoalphabetic and homophonic benchmarks (91.1% letter accuracy on BnF Espagnol 318 of 1497; 89.0% char accuracy on the Latin Borg Cipher; 88.6% on Saint-Luc 1586 French; 86.2% on Wąsowicz 1662 Polish; 80.0% char accuracy on the 95-symbol German Copiale Cipher; 7/9 blind 6-language identification). Controlled ablations (<code>EXP04</code>) map a razor-sharp solvability phase transition in ciphertext length <em>N</em> versus homophone expansion <em>|V|/26</em>, prove 100.0% letter and null recovery up to 20% injected nulls, and confirm 0.0% false positives on shuffled noise. Attacking all 15 unsolved archival targets under a 90-hypothesis Benjamini–Hochberg FDR gate (<em>q</em> &lt; 0.001), matched SA-on-shuffled-noise controls, lexicon coherence, and an EXP04-derived unicity guard yields an honest verdict of <strong>0 full decryptions</strong>, while uncovering two concrete structural anomalies (89.4% <code>F3/B3</code> digraph binding in Girolamo Sirtori’s 1604 cipher; 36.9% split-digit clustering in Duc de Nevers’s 1595 dispatch) and quantifying the exact entropy and codebook barriers protecting 18th–19th century diplomatic nomenclators.
 </div>
 
 <h2>1. Scientific Protocol &amp; Anti-Hallucination Rules</h2>
@@ -673,11 +673,11 @@ def build_html() -> str:
 
 <div class="page-break"></div>
 
-<h2>8. The Florentine dispatches of August 1510 (EXP17–19)</h2>
-<p>The Dieci sent Niccolò Machiavelli news during his French legation. Two manuscripts in the Biblioteca Nazionale Centrale di Firenze (BNCF), <em>Autografi Palatini, Carte Machiavelli</em>, preserve related cipher writing. We aligned parts of V/136, carta 5r, with the parallel on 7r–v and compared the interlinear readings of V/130, carta 14r. The resulting 86 provisional sign values apply without change to both dispatches. Ambiguous groups remain visible in the raw text.</p>
-<p><strong>V/134, 17 August.</strong> The nine groups at the start of line 2 yield <em>Giovanni Girolami</em>. The name appears in letters printed in <em>Le opere</em>, VI, pp. 72 and 76. Line 7 distinguishes news from Rome from affairs in Romagna. The next lines give <em>tre mila cinquecento fanti</em> and the Duke of Urbino’s return to Bologna. The revised reading has 147 unmarked words out of 154 (95.45%). Seven are uncertain. One further doubt would lower the count to 94.81%.</p>
-<p><strong>V/125, 22 August.</strong> The heading refers to a letter of the 18th. The subscription agrees with the covering dispatch (<em>Le opere</em>, VI, pp. 76–78). The envoy’s name and instructions about troops emerge from the text. Two occurrences of 43 in V/130 give <em>papa</em> in the final line. Of 707 groups, 77 remain uncertain.</p>
-<p><strong>Validation.</strong> EXP17 reused key examples. EXP18 gave 94 edits across the three V/136 blocks. After inspecting the parallel and revising sign boundaries, EXP19 gives 9, 9 and 28 edits in 137, 142 and 194 characters. This includes a clear abbreviation expanded as <em>sua signoria</em>. The result measures retrospective reconstruction. Independent validation remains open.</p>
+<h2>8. The Florentine dispatches of August 1510 (EXP17–20)</h2>
+<p>The Dieci wrote to Niccolò Machiavelli during his French legation. Denis Fachard’s edition of <em>Legazioni, commissarie, scritti di governo</em>, VI (2011), prints both passages. Brice Dudout identified the references and the contemporary key in BNCF Carte Machiavelli VI/82 in the CypherSolver project. Our version before we found these references survives as commit c4ea61e. It used 86 provisional values from V/136 and V/130.</p>
+<p><strong>V/134, 17 August.</strong> The dispatch reports fifteen Venetian galleys, a French fleet and the Duke of Urbino’s return to Bologna. Comparison with document 270, p. 493, changes our interpretation of line 7. Florence had received no news from Rome for many days. The revised reading flags seven of 155 Italian words.</p>
+<p><strong>V/125, 22 August.</strong> Document 276, pp. 505–507, summarizes the letter of the 18th. Florence warns that sending troops to Lombardy could undermine negotiations and leave its own territory exposed. Document 273 confirms the prompt action in Rome despite a possible negative sign in line 3. Sixteen of 284 words are marked.</p>
+<p><strong>Comparison.</strong> Our frozen output differs from the print by 27 edits in 686 characters and 199 in 1,223. After text-informed review the counts fall to 20 and 78. None of 200 shuffled keys per dispatch matched the frozen result. The revised scores describe agreement after seeing the text. Independent verification remains open.</p>
 <div class="figure">
   <img src="{p7_uri}" alt="Unresolved sign groups in the two Florentine cipher texts" />
   <div class="caption"><strong>Figure 7.</strong> Each row follows the manuscript. V/134 line 2 has two cipher spans separated by clear writing. The short line 13 precedes the farewell. Group coverage cannot establish a full reading.<br />Su concessione del Ministero della Cultura / Biblioteca Nazionale Centrale di Firenze — vietata l'ulteriore riproduzione a scopo di lucro</div>
@@ -698,10 +698,10 @@ def build_html() -> str:
 <p>Witness numbers identify the manuscript and line. The key produces <code>giovannigirolami</code> without a word boundary. The recurrence of the name in the correspondence of 18 and 22 August supports the division into two words. The date of V/134 appears separately at the foot of the page.</p>
 <h3>9.2. Distinguishing similar signs</h3>
 <p>In V/134 the stroke through an oval usually extends above the loop. V/136 supports <em>ne</em> in this position. In two cases the stroke ends at the loop. The short form in V/130 occurs in <em>suspitione</em> and <em>piglierà</em>. Applying <em>pi</em> to this form yields <em>Piombino</em> and <em>pigliare</em> while preserving <em>né si vede</em> and <em>se ne tornò</em>. A second distinction between open and closed arches gives <em>in sul Po</em> on line 11.</p>
-<p>In V/125 the group for <em>pi</em> occurs in a possible reading of <em>copia</em>. The last sign of the word remains uncertain. Two Italian models favour <em>a</em> for that recurring shape, but the result is sensitive to the number of comparisons. The edition retains the doubts in the Italian text and both translations.</p>
+<p>In V/125, thirteen triangles correspond to either <em>d</em> or <em>cc</em> on VI/82, carta 2r. The raw comparison text keeps both alternatives. Two Italian models agree with the editorial choice at eleven positions. Both favour the wrong alternative for <em>ad ordine</em>. The names on carta 3r independently support the earlier reading of 43 as <em>papa</em>.</p>
 <h3>9.3. Reproduction and limits</h3>
-<p>Run <code>python run_all.py</code> for EXP00–08. The README gives separate commands for EXP19. The 55 tests include replay of the archived outputs, checks on the key sources and verification of corresponding gaps across Italian, English and Polish. The proposed reading of V/134 sits just above the editorial threshold. The two unresolved groups occur in lines 7 and 13.</p>
-<p>In <code>experiments/exp19_machiavelli_1510/</code>, run <code>python -u run.py</code> to check the original freeze, apply both sets of transcription revisions and rebuild the table. Use <code>python -u contexts.py</code> to repeat the two statistical screens. Each sign has a single expansion. Spelling and editorial additions can be checked against the raw output in the edition.</p>
+<p>Run <code>python run_all.py</code> for EXP00–08. The README lists commands for EXP19–20. The 62 tests cover the transcription stages, every letter changed in the reading and the count of uncertainties in three languages. The edition links to the manuscripts and to the Portale Machiavelli volume used for comparison.</p>
+<p>EXP17 reused key examples. Comparing V/136, carta 5r, with the parallel on 7r after recollation gives 46 edits in 473 reference characters. In one case our <em>secretario nostro</em> agrees with printed document 271 where the parallel reads <em>secretario decto</em>. We retain the retrospective score of 90.27%.</p>
 <p>Future controls should reserve a fresh parallel before the analyst sees its plaintext. Independent transcriptions would help separate errors of visual grouping from errors of substitution. For the Milanese material in sections 6 and 7, comparison with the original leaves still requires authorized access.</p>
 </body>
 </html>

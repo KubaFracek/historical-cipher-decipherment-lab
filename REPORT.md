@@ -1,4 +1,4 @@
-# Historical Cipher Decipherment Lab — Technical Report (`EXP00`–`EXP19`)
+# Historical Cipher Decipherment Lab — Technical Report (`EXP00`–`EXP20`)
 
 **Author:** Jakub Frąckiewicz · **Frozen Seed:** `20261215` · **Date:** 15 December 2026
 
@@ -6,7 +6,7 @@
 
 ## Overview
 
-This report documents the complete `EXP00`–`EXP19` experimental pipeline of `historical-cipher-decipherment-lab`. Every quantitative claim is directly reproducible from the committed JSON metrics in `experiments/exp0*/metrics.json` and `data/processed/`.
+This report documents the complete `EXP00`–`EXP20` experimental pipeline of `historical-cipher-decipherment-lab`. Every quantitative claim is directly reproducible from the committed JSON metrics in `experiments/exp0*/metrics.json` and `data/processed/`.
 
 ## EXP00 — Archival Research & Disjoint Catalog (`experiments/exp00_research_and_target_catalog/metrics.json`)
 
@@ -95,9 +95,24 @@ This report documents the complete `EXP00`–`EXP19` experimental pipeline of `h
 
 ---
 
+## EXP20 · Published readings of both Florentine dispatches
+
+[Full comparison and three-language edition](docs/cyphersolver_submission_machiavelli_1510.md) · [Code](experiments/exp20_machiavelli_1510/run.py) · [Output](data/processed/exp20_machiavelli_1510.json)
+
+The texts are in Denis Fachard (ed.), *Legazioni, commissarie, scritti di governo*, VI (2011), documents 270 and 276. [Brice Dudout](https://github.com/dbourdeau/cyphersolver/blob/main/targets/machiavelli1510v134/NOTES.md) identified both in November 2026. VI/82, 2r and 3v provide the writing and reading tables. The name list on 3r supports the papal code in EXP19. The following comparison supersedes the publication status and translations in earlier experiments.
+
+| Letter | Normalized reference | Frozen edits | After global class matches | After visual review | Best shuffled key |
+|---|---:|---:|---:|---:|---:|
+| V/134 | 686 | 27 | 27 | 20 | 576 |
+| V/125 | 1,223 | 199 | 124 | 78 | 984 |
+
+The frozen output predates our use of the two published passages. For each document 200 random assignments of the same expansions did worse. The two revised columns use knowledge of the answers. Each raw ambiguity contributes a question mark with no wildcard credit. Two Italian models favour the editorial choice together on 11 of 13 triangular forms, disagree on one and both fail on one. We preserve the earlier 473-character V/136 comparison unchanged.
+
+The reading tables flag 7 of 155 and 16 of 284 Italian tokens. V/134 narrowly clears the editorial count. V/125 falls short. The percentages of letters agreeing with a normalized publication measure a different quantity. Neither result establishes complete independent recovery.
+
 ## EXP19 · Two Florentine dispatches
 
-[Sign-by-sign edition and parallel translations](docs/cyphersolver_submission_machiavelli_1510.md) · [Doubts](docs/NOTES.md) · [Code](experiments/exp19_machiavelli_1510/run.py) · [Results](data/processed/exp19_machiavelli_1510.json)
+[Sign-by-sign edition and parallel translations](docs/exp19_edition.md) · [Doubts](docs/NOTES.md) · [Code](experiments/exp19_machiavelli_1510/run.py) · [Results](data/processed/exp19_machiavelli_1510.json)
 
 Fourteen additional provisional values bring the key to 86. All derive from V/130 or V/136. The old 72 assignments stay fixed. New labels separate the short and tall bisected loops and the open and closed double arches. V/130 gives *suspitione* and *sua*, so the same pair of open arches on V/134 yields *surte in porto* and *in sul Po*. Its two occurrences of 43 support *papa* on V/125. Group boundaries changed when overstrikes were split or adjacent digits joined.
 

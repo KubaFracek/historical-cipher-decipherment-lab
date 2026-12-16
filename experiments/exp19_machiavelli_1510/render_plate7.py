@@ -1,5 +1,6 @@
 """Plot every transcribed group, in writing order, without embedding scans."""
 import sys
+import json
 from pathlib import Path
 
 import matplotlib
@@ -10,6 +11,7 @@ from matplotlib.patches import Rectangle
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 from experiments.exp19_machiavelli_1510.run import report
 from experiments.exp18_machiavelli_1510.run import ROOT
+from experiments.exp20_machiavelli_1510.run import OUT as COLLATION
 
 INK, TEAL, RED, MUTED = "#122e3c", "#14665f", "#ba471c", "#475e68"
 OUT = ROOT / "assets/plate7_machiavelli_1510_v134_decipherment.png"
@@ -17,6 +19,7 @@ OUT = ROOT / "assets/plate7_machiavelli_1510_v134_decipherment.png"
 
 def main():
     data = report()
+    comparison = json.loads(COLLATION.read_text(encoding="utf-8"))["targets"]
     fig = plt.figure(figsize=(15, 9.6), facecolor="#fcfaf5")
     ax = fig.add_axes([0, 0, 1, 1])
     ax.set(xlim=(0, 1500), ylim=(960, 0))
@@ -30,9 +33,9 @@ def main():
         ax.plot([54, 1446], [y, y], color="#acb8b6", lw=.9)
 
     label(54, 42, "PLATE  7     /     CARTE MACHIAVELLI     •     FLORENCE, AUGUST 1510", 12, TEAL, bold=True)
-    label(1446, 42, "EXP19     /     BNCF", 12, TEAL, bold=True, align="right")
-    label(52, 94, "Two dispatches, one provisional key", 33, face="Serif")
-    label(54, 146, "Each row runs from left to right in manuscript order.", 14, MUTED)
+    label(1446, 42, "EXP20     /     BNCF", 12, TEAL, bold=True, align="right")
+    label(52, 94, "Two dispatches in the printed record", 33, face="Serif")
+    label(54, 146, "EXP19 groups before comparison with the edition", 14, MUTED)
     for x, col, s in [(806, TEAL, "Key applied"), (1011, MUTED, "Literal"), (1166, RED, "Unresolved group")]:
         ax.add_patch(Rectangle((x, 139), 14, 14, color=col))
         label(x+23, 146, s, 13, col, bold=True)
@@ -64,15 +67,14 @@ def main():
             label(x+57, y, phrase, 16, face="Serif")
 
     rule(728)
-    c = data["control"]
-    label(54, 771, "V/136    /    Retrospective control", 16, bold=True)
-    label(1446, 771, f"{len(data['key'])} key entries     •     {c['errors']} edits in {c['n']} characters     •     1 − CER = {c['accuracy']:.2%}",
-          15, TEAL, bold=True, align="right")
-    label(54, 813, "The same key was applied to both texts. Mapped groups can still contain errors in transcription or interpretation.", 14)
-    label(54, 847, "V/134 has 147 of 154 Italian words unmarked. Seven readings remain uncertain. V/125 still has gaps of unknown length.", 14)
+    label(54, 770, "Agreement with Fachard (2011)   /   1 − character error rate", 16, bold=True)
+    for x, name, num in [(54, "v134", 270), (784, "v125", 276)]:
+        doc = comparison[name]
+        label(x, 814, f"Doc. {num}    {doc['exp19']['agreement']:.2%} frozen     →     {doc['review']['agreement']:.2%} after review", 15, TEAL, bold=True)
+    label(54, 854, "Review used the printed text and the VI/82 key. Differences include spelling, abbreviation and ambiguous signs.", 13)
     rule(883)
     label(54, 919, "Su concessione del Ministero della Cultura / Biblioteca Nazionale Centrale di Firenze — vietata l'ulteriore riproduzione a scopo di lucro", 11, MUTED)
-    fig.savefig(OUT, dpi=175)
+    fig.savefig(OUT, dpi=135)
     plt.close(fig)
 
 

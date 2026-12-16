@@ -1,0 +1,21 @@
+# Separate, text-informed hypotheses. Locations in the EXP19 line system.
+v134|4|G O bar|G o bar
+v134|7|n ?ink|m4 aa
+v134|13|?f1|f0
+v125|1|aa tail|aa Q
+v125|2|phi bb|phi hh
+v125|2|?u|g
+v125|3|C q s C|C Q s C
+v125|4|?ppStar|tt
+v125|6|Oplain 3 IX|Oplain 3name IX
+v125|7|?u|loop
+v125|8|q r dollar y|q yb dollar four
+v125|8|X2 tri|X4 two
+v125|9|d s bb O|d s hh O
+v125|11|?4|tail
+v125|12|?x|y1 e
+v125|13|p arch|shortPhi arch
+v125|14|q q q ?ink|qq q ?ink
+v125|16|box Q|box tail
+v125|16|Q 8 hash|tail 8 A
+v125|17|loop 3 q|loop wide3 q

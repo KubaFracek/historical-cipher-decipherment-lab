@@ -1,10 +1,31 @@
-# Collation log · EXP19 and EXP18
+# Collation log · EXP20, EXP19 and EXP18
 
 [Edition, images and controls](cyphersolver_submission_machiavelli_1510.md)
 
 Su concessione del Ministero della Cultura / Biblioteca Nazionale Centrale di Firenze — vietata l'ulteriore riproduzione a scopo di lucro
 
 ## Transcription doubts
+
+**EXP20.** [Original rows](exp19_edition.md) · [global class matches](../experiments/exp20_machiavelli_1510/crosswalk.txt) · [line-specific hypotheses](../experiments/exp20_machiavelli_1510/review.txt). The observations below use the print and VI/82. The earlier ones below them record the evidence available before comparison. L numbers refer to cipher rows.
+
+- O (V/134 L4) - read: e; checked: image, decode, transcription; the small oval after G lacks the internal dot of the preceding la. Keep the conjunction provisional.
+- m4 aa (V/134 L7) - read: ti di; checked: image, decode, transcription; the cross-stroke and joined arches between the l and the stop agree with a duration in 270 §6. This changes little news to no news for many days.
+- f0 (V/134 L13) - read: ge; checked: image, decode, transcription; a descender from the previous row intersects the loop. The parallel 270 §9 supports volgersi.
+- vechi (V/134 L3) - read: Vechia; checked: image, decode; the final a is supplied. L4 franzese and disegna still cross damaged ink. L9 quelli is fully present and agrees with 270 §7.
+- y p (V/125 L1) - read: somma; checked: image, decode; somaa is the output with rr. The following 9-like tail is taken as qua. The additional po in dispositione across L1–2 is supplied from context.
+- bb (V/125 L2) - read: su; checked: image, decode; the tall double arches resemble su in the writing key. The ambiguous vowel is tentatively g. The residual essore is edited to essere.
+- hook (V/125 L3) - read: si; checked: image, decode; the unedited sign still gives non, which reverses the sense. Compare 273 §8. The 9-like sign before s C is interpreted as qua.
+- ?ppStar (V/125 L4) - read: ro; checked: image, decode; overwritten pair with an addition above. The n in Francesco is editorial.
+- 3 (V/125 L6) - read: Ciamonte; checked: image, decode; VI/82 3r has a correction and V/136 associates the number with the king. The troop description gives donote and is edited to dovute using 271 §4.
+- ?u (V/125 L7) - read: si; checked: image, decode; the crossed loop resembles the sign at the end of the line.
+- yb four (V/125 L8) - read: b go; checked: image, decode; compare B and the G series on 2r. The dotted cross and low zigzag before erebbono are taken as me and tt. The next triangle needs d despite both model votes. L8–9 occoreva lacks one r.
+- bb (V/125 L9) - read: su; checked: image, decode; compare the open arches in L2.
+- ?4 (V/125 L11) - read: se; checked: image, decode; the barred q supports securtà. The later liquapao remains problematic. The reading supplies quali se after li.
+- ?x (V/125 L12) - read: mo l; checked: image, decode; the upper stroke before te suggests a ligature. Vario is edited to varie.
+- ?p (V/125 L13) - read: pi; checked: image, decode; a loop with short downstroke before arch supports più. Poi is interpreted as puoi.
+- ?ink (V/125 L14) - read: cancellation; checked: image, decode; three q shapes precede the deletion. The Duplici table supports nn plus o. The deleted strokes are not deciphered.
+- Q (V/125 L16) - read: se; checked: image, decode; both have a lower stroke. The following A after the second 8 favours ba.
+- 3 (V/125 L17) - read: p; checked: image, decode; the broad form yields po, edited to può. Compare the narrower forms for h and the numeral on L6.
 
 **EXP19.** The [first pass](../experiments/exp19_machiavelli_1510/changes.txt) and [second pass](../experiments/exp19_machiavelli_1510/second.txt) list every revision against the [archived edition](exp18_edition.md). The following notes supersede the corresponding EXP18 entries. A visual assignment is provisional even where the output reads fluently. Positions below refer to lines on the rectos.
 
