@@ -1,11 +1,31 @@
-# Historical Cipher Decipherment Laboratory (`historical-cipher-decipherment-lab`)
+# Historical Cipher Decipherment Laboratory
+
+Independent AI-assisted research initiative
+
+---
+
+## Historical Cryptanalysis
+
+![](assets/nav-document.svg) [Machiavelli – 1510](docs/cyphersolver_submission_machiavelli_1510.md)
+
+![](assets/nav-document.svg) [Sforza – R5464](docs/sforza_r5464_cross_read.md)
+
+![](assets/nav-document.svg) [Wessel – 1771](docs/wessel_1771.md) ![W trakcie badań](assets/nav-ongoing.svg)
+
+![](assets/nav-document.svg) [Dörffler – 1689](docs/dorffler_1689.md) ![W trakcie badań](assets/nav-ongoing.svg)
+
+[Ancient Writing Systems ↗](https://github.com/KubaFracek/ancient-scripts-decipherment-lab#ancient-writing-systems)
+
+---
+
+## Research reports and data
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](requirements.txt)
 [![Experiments](https://img.shields.io/badge/experiments-EXP00--EXP21-111111.svg)](REPORT.md)
 [![Blind Benchmarks](https://img.shields.io/badge/blind%20benchmarks-7%2F9%20lang%20%C2%B7%206%2F6%20mono%2Fhomoph-1b5e20.svg)](#blind-benchmark-results-exp03)
 [![Machiavelli 1510](https://img.shields.io/badge/Machiavelli%201510-two%20partial%20decodes-8b1e3f.svg)](docs/cyphersolver_submission_machiavelli_1510.md)
 [![Wave 3 Sforza Breakthrough](https://img.shields.io/badge/Wave%203%20R5464-91.2%25%20lock%20%C2%B7%2080.7%25%20cross--LM%20%C2%B7%20%2B34%CF%83-0d3b66.svg)](#wave-3-breakthrough-over-clustered-sforza-r5464-edition-exp14exp16)
-[![Unit Tests](https://img.shields.io/badge/tests-65%2F65%20passing-2a7b6f.svg)](tests/)
+[![Unit Tests](https://img.shields.io/badge/tests-69%2F69%20passing-2a7b6f.svg)](tests/)
 [![License: MIT](https://img.shields.io/badge/code%20license-MIT-lightgrey.svg)](LICENSE)
 
 **By [Jakub Frąckiewicz](https://github.com/KubaFracek)** · *Computational cryptanalysis of 15th–19th century European archival ciphers (monoalphabetic, homophonic, null-augmented, and diplomatic nomenclators) — with negative controls and explicit transcription doubts.*
@@ -16,7 +36,7 @@
 
 ## Executive Summary: What Was Done, What Broke, and What Did Not Break
 
-**[Wessel and Dörffler · EXP21](docs/wessel_dorffler.md)** · Two dots on scan 29 support *ziazdami korczyńskiemi* in a letter of 24 March 1771. A separate Warsaw dispatch of 14 January 1689 names Gravel and probably Spanheim. The study uses existing keys and preserves the uncertain groups.
+**[Wessel and Dörffler · EXP21](docs/wessel_dorffler.md)** · The [Polish reading](docs/wessel_1771.md) gives *zjazdami korczyńskimi* in modern spelling and checks all 11 question marks in the March transcription. The [Warsaw dispatch](docs/dorffler_1689.md) tests three one-digit repairs against the interlinear German.
 
 **R5464 follow-up, 16 December 2026.** The [comparison of transcriptions](docs/sforza_r5464_cross_read.md) supports *per li bisogni* and *per satisfare* and proposes *ma ese[n]do venvto a Milano*. The [24-pair test](docs/sforza_r5464_s07.md) evaluates a rule already recorded by CypherSolver on 7 November. Image review remains open. The earlier W80 percentages measure key stability.
 

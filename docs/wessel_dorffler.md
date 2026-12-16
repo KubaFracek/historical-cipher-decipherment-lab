@@ -1,8 +1,10 @@
 # EXP21 · Korczyn in Wessel’s letter and a Warsaw dispatch by Dörffler
 
+[Polski odczyt sześciu punktów listu Wessla](wessel_1771.md) · [Depesza Dörfflera i sprawdzenie liczb](dorffler_1689.md) · [Historical Cryptanalysis](../README.md#historical-cryptanalysis)
+
 16 December 2026 · AI-assisted transcription and analysis for the Historical Cipher Decipherment Lab. Both keys were already available. These are proposed readings, pending human review.
 
-**Wynik po polsku.** W liście z 24 marca 1771 r. proponujemy odczyt **„ziazdami korczyńskiemi”**, dziś „zjazdami korczyńskimi”. Wcześniejszy odczyt pozostawiał otwarte znaczenie tego przymiotnika. Dwie ukośnie ułożone kropki wskazują na literę *r*. Dokument z 11 marca wymienia „generał korczyński”, czyli zgromadzenie związane z województwami małopolskimi. Nie wiemy, o które dokładnie zjazdy chodziło.
+**Wynik po polsku.** W liście z 24 marca 1771 r. proponujemy odczyt **„zjazdami korczyńskimi”** we współczesnej pisowni. Wcześniejszy odczyt pozostawiał otwarte znaczenie tego przymiotnika. Dwie ukośnie ułożone kropki wskazują na literę *r*. Dokument z 11 marca wymienia „generał korczyński”, czyli zgromadzenie związane z województwami małopolskimi. Nie wiemy, o które dokładnie zjazdy chodziło.
 
 **Drugi fragment.** W depeszy z Warszawy z 14 stycznia 1689 r. mowa o podejrzanych działaniach ministra brandenburskiego w sprawie palatynackiej. Autor zestawia obecność francuskiego ministra Gravela na dworze elektora z pozostawieniem brandenburskiego posła Spanheima we Francji. To interpretacja z pomocą dopisków między wierszami. Przy oprawie brakuje części zapisu.
 
@@ -12,7 +14,7 @@ The [CypherSolver catalogue](https://cyphersolver.com/catalogue.html) at [revisi
 
 ## 1. Wessel, 24 March 1771 · [#4981](https://cyphersolver.com/solve/4981.html)
 
-Archiwum Państwowe w Łodzi, Archiwum rodziny Bartoszewiczów, Teki Wessla, 39/592/0/1.4/142. See [scan 29](https://photos.szukajwarchiwach.gov.pl/acf38bb9b20a502996d836fa8e5630f4992bd3cf25cb62c1bbef39d094c9b33c_max), left column, article 6, just below the row ending in *ziazdami*. The right column is a different text, the glossed April reply.
+Archiwum Państwowe w Łodzi, Archiwum rodziny Bartoszewiczów, Teki Wessla, 39/592/0/1.4/142. See [scan 29](https://photos.szukajwarchiwach.gov.pl/acf38bb9b20a502996d836fa8e5630f4992bd3cf25cb62c1bbef39d094c9b33c_max), left column, article 6, rows g11–g13. The right column is a different text, the glossed April reply.
 
 Brice Dudout (L’Europe chiffrée) contributed an AI-assisted [key](https://github.com/dbourdeau/cyphersolver/blob/main/targets/wessel1771/key.tsv), [transcription and raw output](https://github.com/dbourdeau/cyphersolver/blob/main/targets/wessel1771/decryption.txt) and [reading](https://github.com/dbourdeau/cyphersolver/blob/main/targets/wessel1771/reading.md). His reading counts 173 certain, 68 probable, 10 restored and one unresolved word out of 252. The unresolved form was *kończyńskiemi*. He already proposed the penultimate *m*. Our substantive change is the third letter, *r*. We inspected the scan with that earlier work available.
 
@@ -52,7 +54,7 @@ g12        O L* n** 7* D V n* U* O O** L J O**        korczynskiemi
 g13.01–08  J O* / O n L* n** L                         ma | ktore
 ```
 
-With word division and accents the central phrase reads *ziazdami korczyńskiemi*, “the Korczyn assemblies” in the instrumental case. The next word across the break literally ends in *-ma*. Reading *y tumanami, które…* requires changing that ending to *-mi*, as in Dudout’s edition. We have left it visible in the raw text.
+In modern Polish the central phrase reads *zjazdami korczyńskimi*, “the Korczyn assemblies” in the instrumental case. The key returns *i* for the consonant now written *j*. The next word across the break literally ends in *-ma*. Reading *y tumanami, które…* requires changing that ending to *-mi*, as in Dudout’s edition. We have left it visible in the raw text.
 
 A contemporary parallel makes the proposed place name particularly plausible. Władysław Konopczyński’s edition [*Konfederacja barska. Wybór tekstów*](https://rcin.org.pl/Content/181902/PDF/WA248_197251_F-1494_konfederacja-barska_o.pdf#page=156), pp. 106–109, prints the *Punkta partykularnej ustawy województw generału korczyńskiego*, dated **11 March 1771**, thirteen days before the letter. Point 2 uses the same adjective in the body. The introduction (p. XXIII) relates it to the provinces of Lesser Poland that once met at Nowy Korczyn. The date and political context support the adjective. The specific meetings and their location remain uncertain. The earlier whole-letter confidence count has not been recalculated.
 

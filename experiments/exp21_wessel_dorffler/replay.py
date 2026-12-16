@@ -61,9 +61,9 @@ DOTS = {
 BARS = {"g12.05": (345, 1849), "g12.12": (692, 1846), "g12.17": (983, 1855)}
 
 
-def prepare(fetch):
+def prepare(fetch, sources=SOURCES):
     CACHE.mkdir(parents=True, exist_ok=True)
-    for name, (url, digest) in SOURCES.items():
+    for name, (url, digest) in sources.items():
         path = CACHE / name
         if not path.exists() and not fetch:
             raise FileNotFoundError(f"{path} missing. Run once with --fetch.")

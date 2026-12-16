@@ -8,6 +8,8 @@
 
 **[EXP21 · Wessel and Dörffler](docs/wessel_dorffler.md), 16 December 2026.** A scan comparison and a parallel dated 11 March 1771 support *korczyńskiemi* in the Wessel letter. A Warsaw dispatch of January 1689 yields a partial German reading across images 418 and 419. The [replay](experiments/exp21_wessel_dorffler/replay.py) checks seven source hashes, measures the dot patterns and applies both published keys.
 
+The [follow-up script](experiments/exp21_wessel_dorffler/review.py) replays 75 lines with the published key and records 28 proposed changes in the transcription. See the [six articles in modern Polish](docs/wessel_1771.md) and [Dörffler’s cipher groups](docs/dorffler_1689.md) for the April parallels and the alternatives at the binding.
+
 **Addendum, 16 December 2026.** The [R5464 pair test](docs/sforza_r5464_s07.md) uses the public CypherSolver v3 key and 3,279 tokens. The [follow-up](docs/sforza_r5464_cross_read.md) credits the November rule to CypherSolver, replays all 3,169 edited tokens and checks eight predictions for s29 across three alternate transcriptions. The earlier W80 experiment uses 3,360 tokens and remains unchanged. See also the [I/3 comparison](docs/machiavelli_i3.md) for the limits of the signature and superscript evidence.
 
 The original `EXP00`–`EXP20` pipeline is documented below. EXP21 has its own source list and reproduction instructions in the linked study.
