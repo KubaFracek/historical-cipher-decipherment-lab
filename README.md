@@ -16,7 +16,7 @@
 
 ## Executive Summary: What Was Done, What Broke, and What Did Not Break
 
-**R5464 follow-up, 16 December 2026.** A [test of the CypherSolver transcription](docs/sforza_r5464_s07.md) finds 24 occurrences of `s07 s15` in 21 rows. Reading this pair as *t* yields *secreta fin tanto* in row 45. The proposed split awaits a check against the manuscript. The earlier W80 percentages measure key stability on a different transcription.
+**R5464 follow-up, 16 December 2026.** The [comparison of transcriptions](docs/sforza_r5464_cross_read.md) supports *per li bisogni* and *per satisfare* and proposes *ma ese[n]do venvto a Milano*. The [24-pair test](docs/sforza_r5464_s07.md) evaluates a rule already recorded by CypherSolver on 7 November. Image review remains open. The earlier W80 percentages measure key stability.
 
 1. **What We Built (`EXP00`–`EXP08`, frozen `seed=20261215`):**
    - A strictly disjoint archival catalog separating **9 historical benchmark ciphers with known keys** (`14,161` tokens across **Latin, Italian, French, German, Spanish, and Polish**) from **15 genuinely unsolved or partially unread archival manuscripts** (`9,558` tokens: `13` verified `0%` unread + `2` partially unread as of 15 December 2026, sourced from DECODE/DECRYPT and MIT-licensed diplomatic transcriptions; zero SHA-256 overlap).

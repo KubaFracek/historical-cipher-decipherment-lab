@@ -30,9 +30,9 @@ OUT = ROOT / "data/processed/r5464_s07.tsv"
 EXAMPLES = {(9, 33): "m", (10, 27): "m", (13, 10): "t", (17, 7): "t", (42, 32): "t"}
 
 
-def read(folder, fetch):
+def read(folder, fetch, sources=SOURCE):
     data = {}
-    for rel, digest in SOURCE.items():
+    for rel, digest in sources.items():
         path = folder / Path(rel).name
         if not path.exists() and fetch:
             with urlopen(BASE + rel, timeout=30) as resp:
