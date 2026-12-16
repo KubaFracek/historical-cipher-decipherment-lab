@@ -1,0 +1,286 @@
+{
+  "sha256": [
+    "e1fadfc6d47d31c3bd5e97295d6c03574d3b6f5d828f29685bd6189a5ec8faf9",
+    "8ead3c466fe4c29099a05dc6eec7ed60d1eb1d75bda7864da287b2d35057de00"
+  ],
+  "raw_rows": [
+    {
+      "loc": "recto penultimate",
+      "signs": "p1 g phi i0 e c2 40 r theta y phi G d s 24 theta 20 m0 p2 d sl IX r m4 Gamma dollar q p0 loop n tt r0 r e O A c m4 r a0 e ccFo c",
+      "groups": 43,
+      "raw": "vienequelducaarimanereinpericololuiconciatiglionisitrovaallabastiadelfos"
+    },
+    {
+      "loc": "recto last",
+      "signs": "hash C J r Gamma 30 m0 m0 20 zz G ccFo 8 b0 box w bar b0 8 m? Lplus ccFo 8 m4 cc 40 G mS box ss J q phi 8h e X4 s b0",
+      "groups": 38,
+      "raw": "satogiagnololocopureforteedapoter{lo/piu}ancorafortificarepiueragionevolmente"
+    },
+    {
+      "loc": "verso first part",
+      "signs": "p1 q0 t1 8 G longB q 30 bar b0 G r c 24 z bb G d e cc phi a0 e m0 r arch dd s 30 O ccFo 8 b0 eq0 r aa p2 four loop 24 8 tail",
+      "groups": 42,
+      "raw": "vidoverrebbonopotereaspectareilfinedelloautunnolafortezadilugosiperse"
+    },
+    {
+      "loc": "verso signature",
+      "signs": "p2 wide3 shortPhi arch c dd arch c",
+      "groups": 8,
+      "raw": "luppiustuus"
+    }
+  ],
+  "used_key": {
+    "20": "co",
+    "24": "pe",
+    "30": "no",
+    "40": "ca",
+    "8": "r",
+    "8h": "vo",
+    "A": "ba",
+    "C": "to",
+    "G": "re",
+    "Gamma": "g",
+    "IX": "ci",
+    "J": "gi",
+    "Lplus": "ancora",
+    "O": "la",
+    "X4": "me",
+    "a0": "de",
+    "aa": "di",
+    "arch": "u",
+    "b0": "te",
+    "bar": "po",
+    "bb": "ta",
+    "box": "e",
+    "c": "s",
+    "c2": "du",
+    "cc": "fi",
+    "ccFo": "fo",
+    "d": "i",
+    "dd": "tu",
+    "dollar": "li",
+    "e": "l",
+    "eq0": "z",
+    "four": "go",
+    "g": "e",
+    "hash": "sa",
+    "i0": "que",
+    "longB": "bb",
+    "loop": "si",
+    "m0": "lo",
+    "m4": "ti",
+    "m?": "{lo/piu}",
+    "mS": "piu",
+    "n": "t",
+    "p0": "ni",
+    "p1": "vi",
+    "p2": "lu",
+    "phi": "ne",
+    "q": "o",
+    "q0": "do",
+    "r": "a",
+    "r0": "va",
+    "s": "n",
+    "shortPhi": "pi",
+    "sl": "con",
+    "ss": "ra",
+    "t1": "ve",
+    "tail": "se",
+    "theta": "ri",
+    "tt": "ro",
+    "w": "da",
+    "wide3": "p",
+    "y": "ma",
+    "z": "c",
+    "zz": "pu"
+  },
+  "marks": [
+    {
+      "label": "lo",
+      "contrast": 155.0,
+      "scores": {
+        "lo": 0.9091,
+        "piu": 0.7429
+      },
+      "nearer": "lo"
+    },
+    {
+      "label": "lo",
+      "contrast": 195.0,
+      "scores": {
+        "lo": 0.9473,
+        "piu": 0.6993
+      },
+      "nearer": "lo"
+    },
+    {
+      "label": "lo",
+      "contrast": 166.0,
+      "scores": {
+        "lo": 0.9401,
+        "piu": 0.7897
+      },
+      "nearer": "lo"
+    },
+    {
+      "label": "lo",
+      "contrast": 172.1,
+      "scores": {
+        "lo": 0.9314,
+        "piu": 0.6856
+      },
+      "nearer": "lo"
+    },
+    {
+      "label": "lo",
+      "contrast": 144.0,
+      "scores": {
+        "lo": 0.9187,
+        "piu": 0.6359
+      },
+      "nearer": "lo"
+    },
+    {
+      "label": "lo",
+      "contrast": 162.0,
+      "scores": {
+        "lo": 0.9248,
+        "piu": 0.6956
+      },
+      "nearer": "lo"
+    },
+    {
+      "label": "piu",
+      "contrast": 181.3,
+      "scores": {
+        "lo": 0.679,
+        "piu": 0.9262
+      },
+      "nearer": "piu"
+    },
+    {
+      "label": "piu",
+      "contrast": 145.3,
+      "scores": {
+        "lo": 0.7529,
+        "piu": 0.8908
+      },
+      "nearer": "piu"
+    },
+    {
+      "label": "piu",
+      "contrast": 164.0,
+      "scores": {
+        "lo": 0.6926,
+        "piu": 0.9171
+      },
+      "nearer": "piu"
+    },
+    {
+      "label": "?",
+      "contrast": 80.0,
+      "scores": {
+        "lo": 0.6788,
+        "piu": 0.7665
+      },
+      "nearer": "piu"
+    }
+  ],
+  "sensitivity": [
+    {
+      "inset": 0,
+      "rescale": false,
+      "control_hits": 9,
+      "query": {
+        "label": "?",
+        "contrast": 80.0,
+        "scores": {
+          "lo": 0.6788,
+          "piu": 0.7665
+        },
+        "nearer": "piu"
+      }
+    },
+    {
+      "inset": 0,
+      "rescale": true,
+      "control_hits": 9,
+      "query": {
+        "label": "?",
+        "contrast": 80.0,
+        "scores": {
+          "lo": 0.8077,
+          "piu": 0.7619
+        },
+        "nearer": "lo"
+      }
+    },
+    {
+      "inset": 1,
+      "rescale": false,
+      "control_hits": 9,
+      "query": {
+        "label": "?",
+        "contrast": 77.1,
+        "scores": {
+          "lo": 0.6421,
+          "piu": 0.754
+        },
+        "nearer": "piu"
+      }
+    },
+    {
+      "inset": 1,
+      "rescale": true,
+      "control_hits": 9,
+      "query": {
+        "label": "?",
+        "contrast": 77.1,
+        "scores": {
+          "lo": 0.7988,
+          "piu": 0.7637
+        },
+        "nearer": "lo"
+      }
+    },
+    {
+      "inset": -1,
+      "rescale": false,
+      "control_hits": 9,
+      "query": {
+        "label": "?",
+        "contrast": 79.0,
+        "scores": {
+          "lo": 0.6457,
+          "piu": 0.7541
+        },
+        "nearer": "piu"
+      }
+    },
+    {
+      "inset": -1,
+      "rescale": true,
+      "control_hits": 9,
+      "query": {
+        "label": "?",
+        "contrast": 79.0,
+        "scores": {
+          "lo": 0.7539,
+          "piu": 0.7456
+        },
+        "nearer": "lo"
+      }
+    }
+  ],
+  "context": {
+    "italian": {
+      "lo": -14.619,
+      "piu": -19.127
+    },
+    "renaissance_italian": {
+      "lo": -12.773,
+      "piu": -17.355
+    }
+  },
+  "verdict": "UNRESOLVED"
+}

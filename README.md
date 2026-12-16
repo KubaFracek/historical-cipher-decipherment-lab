@@ -79,6 +79,8 @@
 
 ## Machiavelli correspondence · EXP20
 
+**[An unresolved reading in the letter signed Luppius](docs/machiavelli_i3.md)** · A separate comparison of BNCF I/3 with the VI/82 key covers 131 groups. The signature can be read consistently. The damaged superscript in §19 remains ambiguous under two image comparisons.
+
 Both cipher passages appeared in Denis Fachard’s 2011 edition, volume VI, documents 270 and 276. [Brice Dudout’s notes](https://github.com/dbourdeau/cyphersolver/blob/main/targets/machiavelli1510v134/NOTES.md) identified the edition and the contemporary key VI/82. The [comparison and translations](docs/cyphersolver_submission_machiavelli_1510.md) cover every line in Italian, English and Polish. The [earlier reading](docs/exp19_edition.md) and [line notes](docs/NOTES.md) show which results preceded our consultation of the edition.
 
 | Dispatch | EXP19 agreement with print | After review | Italian words unmarked |
