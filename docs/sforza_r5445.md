@@ -10,7 +10,7 @@ The key is in the register of the Milanese chancery in Cremona: Biblioteca Stata
 
 **Beling found this page first.** On 12 December 2026 he [proposed it](https://github.com/dbourdeau/cyphersolver/pull/1990) as the probable key of R5516, R5519 and R5522, whose writer signs with the same name. Two decoding tests then missed their pass marks, so he called the identification probable. [prabal-rje](https://github.com/prabal-rje/branicki-1757/blob/main/sforza-160-records/records/r5445.md) had recovered many values for that group from the ciphertext alone and saw that they also fit R5445. *Castelbaldo*, *teritorio* and *generare* could already be recognised in his partial decode.
 
-We started from that partial decode and worked out the remaining letters of R5445 from its clear context. Only then did we open the page, without knowing of Beling's proposal. It confirmed most letters, *f* in *fo*, the null signs, *che* and *non*, and it supplied the two names, *Duca de Modena* and *Marchese de Mantoa*. The letter reads through with it. That supports Beling's identification, at least for R5445. R5516, R5519 and R5522 should now be tried again; we have not done this yet.
+We started from that partial decode and worked out the remaining letters of R5445 from its clear context. Only then did we open the page, without knowing of Beling's proposal. It confirmed most letters, *f* in *fo*, the null signs, *che* and *non*, and it supplied the two names, *Duca de Modena* and *Marchese de Mantoa*. The letter reads through with it. That supports Beling's identification, at least for R5445. R5516, R5519 and R5522 [also read through with it](sforza_bonus.md).
 
 ## Text
 

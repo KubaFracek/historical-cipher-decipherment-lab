@@ -1,10 +1,12 @@
-# Historical Cipher Decipherment Lab — Technical Report (`EXP00`–`EXP27`)
+# Historical Cipher Decipherment Lab — Technical Report (`EXP00`–`EXP28`)
 
 **Author:** Jakub Frąckiewicz · **Frozen Seed:** `20261215` · **Date:** 15 December 2026
 
 ---
 
 ## Overview
+
+**[EXP28 · Three letters of Johannes Bonus](docs/sforza_bonus.md), 16 December 2026.** The [decoder](experiments/exp28_sforza_bonus/run.py) applies ms. Albertoni 97, f. 47r to R5516, R5519 and R5522. Andrew Beling proposed the page; prabal-rje had decoded the letters from the ciphertext alone. Four signs are doubtful, two of them a choice between *Bressa* and *Roma*, and several holes and slips of the clerk are marked. The transcription was not repeated blind.
 
 **[EXP27 · Pietro Cotta's letters](docs/sforza_cotta.md) and [R5445](docs/sforza_r5445.md), 16 December 2026.** The [decoder](experiments/exp27_sforza_cotta/run.py) applies two key pages of ms. Albertoni 97 to eleven slips. Two letters survive in two encipherments each, and the copies agree at 0.937 and 0.957, against at most 0.782 and 0.789 for 200 keys with shuffled values. Both keys were identified by Andrew Beling, who also read one slip and decoded four in part; prabal-rje decoded R5445 in part. Three doubtful signs, all in R5507, and several holes and blots remain. The transcription was not repeated blind.
 
@@ -26,7 +28,7 @@ The [follow-up script](experiments/exp21_wessel_dorffler/review.py) replays 75 l
 
 **Addendum, 16 December 2026.** The [R5464 pair test](docs/sforza_r5464_s07.md) uses the public CypherSolver v3 key and 3,279 tokens. The [follow-up](docs/sforza_r5464_cross_read.md) credits the November rule to CypherSolver, replays all 3,169 edited tokens and checks eight predictions for s29 across three alternate transcriptions. The earlier W80 experiment uses 3,360 tokens and remains unchanged. See also the [I/3 comparison](docs/machiavelli_i3.md) for the limits of the signature and superscript evidence.
 
-The original `EXP00`–`EXP20` pipeline is documented below. EXP21 to EXP27 have their own source lists and reproduction instructions in the linked studies.
+The original `EXP00`–`EXP20` pipeline is documented below. EXP21 to EXP28 have their own source lists and reproduction instructions in the linked studies.
 
 ## EXP00 — Archival Research & Disjoint Catalog (`experiments/exp00_research_and_target_catalog/metrics.json`)
 

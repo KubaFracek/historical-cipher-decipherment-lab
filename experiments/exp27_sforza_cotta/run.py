@@ -19,26 +19,26 @@ OUT = ROOT / "data/processed/cotta_reading.tsv"
 RECORDS = "5443 5499 5437 5444 5467 5507 5496 5497 5498 5495 5445".split()
 
 
-def read_key(record):
+def read_key(record, here=HERE):
     name = "key_r5445.tsv" if record == "5445" else "key.tsv"
-    with open(HERE / name, encoding="utf8") as f:
+    with open(here / name, encoding="utf8") as f:
         return {r["sign"]: r["value"] for r in csv.DictReader(f, delimiter="\t", quoting=3)}
 
 
-def read_signs(record):
+def read_signs(record, here=HERE):
     """Map a row number to its tokens; {..} is clear text, [..] a gap or blot."""
     rows = {}
-    for s in (HERE / f"signs_r{record}.txt").read_text(encoding="utf8").splitlines():
+    for s in (here / f"signs_r{record}.txt").read_text(encoding="utf8").splitlines():
         if s and s[0] != "#":
             n, rest = s.split(" ", 1)
             rows[n] = re.findall(r"\{[^}]*\}|\[[^\]]*\]|\S+", rest)
     return rows
 
 
-def decode(record, key=None):
+def decode(record, key=None, here=HERE):
     """One dict a sign: row, sign, value ('' for a null or gap), kind."""
-    key, out = key or read_key(record), []
-    for n, tokens in read_signs(record).items():
+    key, out = key or read_key(record, here), []
+    for n, tokens in read_signs(record, here).items():
         for t in tokens:
             if t[0] == "{":
                 out.append(dict(row=n, sign="", value=t, kind="clear"))
@@ -67,17 +67,17 @@ def cipher_text(records):
     return "".join(letters(r["value"]) for r in records if r["kind"] != "clear")
 
 
-def read_edition():
-    return dict(s.split(" ", 1) for s in (HERE / "edition.txt").read_text(encoding="utf8").splitlines())
+def read_edition(here=HERE):
+    return dict(s.split(" ", 1) for s in (here / "edition.txt").read_text(encoding="utf8").splitlines())
 
 
-def departures(edition):
+def departures(edition, records=RECORDS, here=HERE):
     """Rows where the edition is not the key's output."""
     bad = []
-    for rec in RECORDS:
-        records = decode(rec)
-        for n in dict.fromkeys(r["row"] for r in records):
-            ours = cipher_text([r for r in records if r["row"] == n])
+    for rec in records:
+        signs = decode(rec, here=here)
+        for n in dict.fromkeys(r["row"] for r in signs):
+            ours = cipher_text([r for r in signs if r["row"] == n])
             if ours != letters(edition.get(f"{rec}.{n}", "")):
                 bad.append((f"{rec}.{n}", ours, letters(edition.get(f"{rec}.{n}", ""))))
     return bad
@@ -102,10 +102,10 @@ def control(a, b, trials=200, seed=27):
     return likeness(a, b, key), max(shuffled)
 
 
-def table():
+def table(records=RECORDS, here=HERE):
     rows = ["record\trow\tsign\tvalue\tkind"]
-    for rec in RECORDS:
-        rows += ["\t".join((rec, r["row"], r["sign"], r["value"], r["kind"])) for r in decode(rec)]
+    for rec in records:
+        rows += ["\t".join((rec, r["row"], r["sign"], r["value"], r["kind"])) for r in decode(rec, here=here)]
     return "\n".join(rows) + "\n"
 
 

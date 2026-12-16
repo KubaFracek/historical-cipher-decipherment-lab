@@ -1,0 +1,1985 @@
+record	row	sign	value	kind
+5516	01		{Post datum}	clear
+5516	01	8-		null
+5516	01	ccs		null
+5516	01	E#		null
+5516	01	d#		null
+5516	01	gs		null
+5516	01	-o	d	sign
+5516	01	=|	e	sign
+5516	01	2	l	sign
+5516	01	1	c	sign
+5516	01	_|_	h	sign
+5516	01	x	a	sign
+5516	01	3	p	sign
+5516	01	2/	i	sign
+5516	01	h	t	sign
+5516	01	b	u	sign
+5516	01	2	l	sign
+5516	01	q	a	sign
+5516	01	4	r	sign
+5516	01	p	e	sign
+5516	01	v.		null
+5516	01	qq		null
+5516	01	zs		null
+5516	01	oo		null
+5516	01	3	p	sign
+5516	01	o-	e	sign
+5516	01	4	r	sign
+5516	01	2	l	sign
+5516	01	=|	e	sign
+5516	01	cs	m	sign
+5516	01	V^	a	sign
+5516	01	H	n	sign
+5516	01	p	e	sign
+5516	01	cur		null
+5516	01	qn		null
+5516	01	-o	d	sign
+5516	01	=|	e	sign
+5516	01	2	l	sign
+5516	02	DUCA	Duca de Modena	sign
+5516	02	[null passage]		gap
+5516	02		{credo e so certo la S. V. abia , e a abuto bonissimo [concetto?]}	clear
+5516	02	q#		null
+5516	02	fs		null
+5516	02	E#		null
+5516	02	gs		null
+5516	03	CHE	che	sign
+5516	03	p_	s	sign
+5516	03	|=	u	sign
+5516	03	G	b	sign
+5516	03	R	i	sign
+5516	03	h	t	sign
+5516	03	.+.	o	sign
+5516	03	COMO	como	sign
+5516	03	qq		null
+5516	03	d#		null
+5516	03	sp		null
+5516	03	zs		null
+5516	03	2	l	sign
+5516	03	.q.	u	sign
+5516	03	2/	i	sign
+5516	03	x	a	sign
+5516	03	r	i	sign
+5516	03	H	n	sign
+5516	03	h	t	sign
+5516	03	=|	e	sign
+5516	03	O	x	sign
+5516	03	|-	o	sign
+5516	03	8-		null
+5516	03	ccs		null
+5516	03	v.		null
+5516	03	2	l	sign
+5516	03	q	a	sign
+5516	03	b	u	sign
+5516	03	.+.	o	sign
+5516	03	2	l	sign
+5516	03	|=	u	sign
+5516	03	H	n	sign
+5516	03	h	t	sign
+5516	03	x	a	sign
+5516	03	-o	d	sign
+5516	03	p	e	sign
+5516	03	TIB	messer Tiberto	sign
+5516	03	gs		null
+5516	03	d#		null
+5516	04	ex	non	sign
+5516	04	V^	a	sign
+5516	04	1	c	sign
+5516	04	=|	e	sign
+5516	04	4	r	sign
+5516	04	1	c	sign
+5516	04	_|_	h	sign
+5516	04	q	a	sign
+5516	04	h	t	sign
+5516	04	6	o	sign
+5516	04	[null passage]		gap
+5516	04		{piu oltra , e questo dicho}	clear
+5516	04	8-		null
+5516	04	ccs		null
+5516	04	fs		null
+5516	04	PERCHE	perche	sign
+5516	04	(.)	g	sign
+5516	04	2	l	sign
+5516	04	R	i	sign
+5516	04	-o	d	sign
+5516	04	=|	e	sign
+5516	05	.q.	u	sign
+5516	05	o-	e	sign
+5516	05	b	u	sign
+5516	05	x	a	sign
+5516	05	|=	u	sign
+5516	05	p	e	sign
+5516	05	H	n	sign
+5516	05	2/	i	sign
+5516	05	4	r	sign
+5516	05	=|	e	sign
+5516	05	qq		null
+5516	05	d#		null
+5516	05	oo		null
+5516	05	cs	m	sign
+5516	05	o-	e	sign
+5516	05	2p	ss	sign
+5516	05	=|	e	sign
+5516	05	4	r	sign
+5516	05	p	e	sign
+5516	05	q	a	sign
+5516	05	H	n	sign
+5516	05	-o	d	sign
+5516	05	4	r	sign
+5516	05	p	e	sign
+5516	05	V^	a	sign
+5516	05	zs		null
+5516	05	cur		null
+5516	05	qn		null
+5516	05	(.)	g	sign
+5516	05	|=	u	sign
+5516	05	q	a	sign
+5516	05	2	l	sign
+5516	05	=|	e	sign
+5516	05	H	n	sign
+5516	05	(.)	g	sign
+5516	05	.+.	o	sign
+5516	05	8-		null
+5516	05	ccs		null
+5516	06		{siche el pensero de la S. V. e bonissimo , e a perfeto judicio in ogni cosa , per questa casone}	clear
+5516	06	zs		null
+5516	06	d#		null
+5516	06	oo		null
+5516	07	TIB	messer Tiberto	sign
+5516	07	(.)	g	sign
+5516	07	2	l	sign
+5516	07	2/	i	sign
+5516	07	cs	m	sign
+5516	07	x	a	sign
+5516	07	H	n	sign
+5516	07	-o	d	sign
+5516	07	q	a	sign
+5516	07	4	r	sign
+5516	07	V^	a	sign
+5516	07	-o	d	sign
+5516	07	x	a	sign
+5516	07	cs	m	sign
+5516	07	V^	a	sign
+5516	07	h	t	sign
+5516	07	R	i	sign
+5516	07	H	n	sign
+5516	07	q	a	sign
+5516	07	d#		null
+5516	07	ccs		null
+5516	07	8-		null
+5516	07	qq		null
+5516	07		{a dirle che non}	clear
+5516	07	ccs		null
+5516	07	d#		null
+5516	07	sp		null
+5516	07	gs		null
+5516	07	-o	d	sign
+5516	07	=|	e	sign
+5516	07	2	l	sign
+5516	07	2/	i	sign
+5516	08	G	b	sign
+5516	08	o-	e	sign
+5516	08	4	r	sign
+5516	08	x	a	sign
+5516	08	3	p	sign
+5516	08	r	i	sign
+5516	08	b	u	sign
+5516	08	d#		null
+5516	08	qq		null
+5516	08	gs		null
+5516	08	p_	s	sign
+5516	08	h	t	sign
+5516	08	q	a	sign
+5516	08	4	r	sign
+5516	08	=|	e	sign
+5516	08	V^	a	sign
+5516	08	d'	q	sign
+5516	08	b	u	sign
+5516	08	o-	e	sign
+5516	08	2p	ss	sign
+5516	08	h	t	sign
+5516	08	6	o	sign
+5516	08	cs	m	sign
+5516	08	.+.	o	sign
+5516	08	-o	d	sign
+5516	08	d#		null
+5516	08	zs		null
+5516	08		{siche a mi pare mili ani}	clear
+5516	08	[hole]		gap
+5516	09		{de usire de trame , et credo se faza per la S. V.}	clear
+5516	09	[null passage]		gap
+5516	09	d#		null
+5516	09	ccs		null
+5516	10		{Ulterius adviso la S. V.}	clear
+5516	10	8-		null
+5516	10	ccs		null
+5516	10	v.		null
+5516	10	qq		null
+5516	10	CHE	che	sign
+5516	10	q#		null
+5516	10	=|	e	sign
+5516	10	q	a	sign
+5516	10	H	n	sign
+5516	10	1	c	sign
+5516	10	|-	o	sign
+5516	10	4	r	sign
+5516	10	x	a	sign
+5516	10	p	e	sign
+5516	10	2	l	sign
+5516	10	X	f	sign
+5516	10	V^	a	sign
+5516	10	cs	m	sign
+5516	10	o-	e	sign
+5516	10	(.)	g	sign
+5516	10	2	l	sign
+5516	10	.+.	o	sign
+5516	10	zs		null
+5516	10	oo		null
+5516	10	q#		null
+5516	10	-o	d	sign
+5516	10	p	e	sign
+5516	10	2	l	sign
+5516	10	SIG	Sigismondo Pandolfo	sign
+5516	11	d'	q	sign
+5516	11	b	u	sign
+5516	11	x	a	sign
+5516	11	2	l	sign
+5516	11	=|	e	sign
+5516	11	o-	e	sign
+5516	11	h	t	sign
+5516	11	p	e	sign
+5516	11	H	n	sign
+5516	11	|=	u	sign
+5516	11	h	t	sign
+5516	11	6	o	sign
+5516	11	[null passage]		gap
+5516	11	R	i	sign
+5516	11	H	n	sign
+5516	11	3	p	sign
+5516	11	V^	a	sign
+5516	11	4	r	sign
+5516	11	|-	o	sign
+5516	11	2	l	sign
+5516	11	p	e	sign
+5516	11	CON	con	sign
+5516	11	d#		null
+5516	11	gs		null
+5516	12	-o	d	sign
+5516	12	x	a	sign
+5516	12	4	r	sign
+5516	12	2	l	sign
+5516	12	2/	i	sign
+5516	12	d'	q	sign
+5516	12	.q.	u	sign
+5516	12	V^	a	sign
+5516	12	2	l	sign
+5516	12	CHE	che	sign
+5516	12	qq		null
+5516	12	sp		null
+5516	12	E#		null
+5516	12	p_	s	sign
+5516	12	3	p	sign
+5516	12	4	r	sign
+5516	12	x	a	sign
+5516	12	H	n	sign
+5516	12	1	c	sign
+5516	12	q	a	sign
+5516	12	hh		null
+5516	12	qq		null
+5516	12	cur		null
+5516	12	qn		null
+5516	13		{El e venuto uno da}	clear
+5516	13	d#		null
+5516	13	qq		null
+5516	13	gs		null
+5516	13	sp		null
+5516	13	oo		null
+5516	13	BRESSA?	Bressa	doubtful
+5516	13	CHE	che	sign
+5516	13	x	a	sign
+5516	13	-o	d	sign
+5516	13	2/	i	sign
+5516	13	h	t	sign
+5516	13	|-	o	sign
+5516	13	q	a	sign
+5516	13	-o	d	sign
+5516	13	TIB	messer Tiberto	sign
+5516	13	v.		null
+5516	13	E#		null
+5516	13	zs		null
+5516	13	d#		null
+5516	13	3	p	sign
+5516	13	o-	e	sign
+5516	13	4	r	sign
+5516	13	3	p	sign
+5516	13	q	a	sign
+5516	13	4	r	sign
+5516	13	h	t	sign
+5516	13	=|	e	sign
+5516	13	-o	d	sign
+5516	13	b	u	sign
+5516	13	H	n	sign
+5516	13	6	o	sign
+5516	14	p_	s	sign
+5516	14	|=	u	sign
+5516	14	.+.	o	sign
+5516	14	(.)	g	sign
+5516	14	4	r	sign
+5516	14	x	a	sign
+5516	14	H	n	sign
+5516	14	-o	d	sign
+5516	14	o-	e	sign
+5516	14	q	a	sign
+5516	14	cs	m	sign
+5516	14	R	i	sign
+5516	14	1	c	sign
+5516	14	_|_	h	sign
+5516	14	|-	o	sign
+5516	14	[null passage]		gap
+5516	14	CHE	che	sign
+5516	14	x	a	sign
+5516	14	o-	e	sign
+5516	14	2	l	sign
+5516	15	cs	m	sign
+5516	15	6	o	sign
+5516	15	-o	d	sign
+5516	15	|-	o	sign
+5516	15	-o	d	sign
+5516	15	=|	e	sign
+5516	15	-o	d	sign
+5516	15	V^	a	sign
+5516	15	4	r	sign
+5516	15	2	l	sign
+5516	15	r	i	sign
+5516	15	.q.	u	sign
+5516	15	H	n	sign
+5516	15	x	a	sign
+5516	15	.+.	o	sign
+5516	15	-o	d	sign
+5516	15	|-	o	sign
+5516	15	2/	i	sign
+5516	15	X	f	sign
+5516	15	6	o	sign
+5516	15	4	r	sign
+5516	15	h	t	sign
+5516	15	=|	e	sign
+5516	15	F	z	sign
+5516	15	o-	e	sign
+5516	15	-o	d	sign
+5516	15	p	e	sign
+5516	15	d#		null
+5516	15	gs		null
+5516	15	hh		null
+5516	15	qn		null
+5516	15	BRESSA?	Bressa	doubtful
+5516	15	x	a	sign
+5516	15	p_	s	sign
+5516	15	|-	o	sign
+5516	15	3	p	sign
+5516	15	.+.	o	sign
+5516	15	p_	s	sign
+5516	16	h	t	sign
+5516	16	q	a	sign
+5516	16	qq		null
+5516	16	gs		null
+5516	16	ccs		null
+5516	16		{e similiter uno}	clear
+5516	16	sp		null
+5516	16	d#		null
+5516	16	oo		null
+5516	16	CON	con	sign
+5516	16	h	t	sign
+5516	16	=|	e	sign
+5516	16	p_	s	sign
+5516	16	h	t	sign
+5516	16	q	a	sign
+5516	16	G	b	sign
+5516	16	o-	e	sign
+5516	16	2	l	sign
+5516	16	=|	e	sign
+5516	16	CHE	che	sign
+5516	16	p_	s	sign
+5516	16	h	t	sign
+5516	16	x	a	sign
+5516	16	H	n	sign
+5516	16	=|	e	sign
+5516	16	2	l	sign
+5516	16	q	a	sign
+5516	16	qq		null
+5516	16	d#		null
+5516	16	gs		null
+5516	17	1	c	sign
+5516	17	R	i	sign
+5516	17	h	t	sign
+5516	17	x	a	sign
+5516	17	-o	d	sign
+5516	17	p	e	sign
+5516	17	2	l	sign
+5516	17	x	a	sign
+5516	17	-o	d	sign
+5516	17	=|	e	sign
+5516	17	.q.	u	sign
+5516	17	o-	e	sign
+5516	17	4	r	sign
+5516	17	.+.	o	sign
+5516	17	H	n	sign
+5516	17	V^	a	sign
+5516	17	8-		null
+5516	17	ccs		null
+5516	17	d#		null
+5516	17	qq		null
+5516	17	gs		null
+5516	17	hh		null
+5516	17	qn		null
+5516	17	TIB	messer Tiberto	sign
+5516	17		{gli a dito che stiano cosi per}	clear
+5516	18		{qualche di , fine che li advisa de le cose che averano a fare , parendoli che queste cose gli venano}	clear
+5516	19		{meglio fate quando el fosse lontano}	clear
+5516	19	8-		null
+5516	19	ccs		null
+5516	19	d#		null
+5516	19	gs		null
+5516	19	CHE	che	sign
+5516	19	V^	a	sign
+5516	19	2	l	sign
+5516	19	3	p	sign
+5516	19	4	r	sign
+5516	19	=|	e	sign
+5516	19	p_	s	sign
+5516	19	o-	e	sign
+5516	19	H	n	sign
+5516	19	h	t	sign
+5516	19	p	e	sign
+5516	19	PERCHE	perche	sign
+5516	19	o-	e	sign
+5516	19	2	l	sign
+5516	19	-o	d	sign
+5516	19	R	i	sign
+5516	19	1	c	sign
+5516	19	=|	e	sign
+5516	19	CHE	che	sign
+5516	20	.+.	o	sign
+5516	20	(.)	g	sign
+5516	20	H	n	sign
+5516	20	|=	u	sign
+5516	20	H	n	sign
+5516	20	6	o	sign
+5516	20	(.)	g	sign
+5516	20	2	l	sign
+5516	20	2/	i	sign
+5516	20	x	a	sign
+5516	20	cs	m	sign
+5516	20	o-	e	sign
+5516	20	H	n	sign
+5516	20	h	t	sign
+5516	20	=|	e	sign
+5516	20	q	a	sign
+5516	20	2	l	sign
+5516	20	p	e	sign
+5516	20	cs	m	sign
+5516	20	V^	a	sign
+5516	20	H	n	sign
+5516	20	=|	e	sign
+5516	20	d#		null
+5516	20	ccs		null
+5516	20	qq		null
+5516	20		{se altro sentiro la S. V. ne}	clear
+5516	21		{sera avisata , a la quale de continuo me recomando . data ut in litteris}	clear
+5516	22		{Eiusdem Illustrissime Excellentie Servitor Johannes Bonus}	clear
+5519	01		{Post datum}	clear
+5519	01	8-		null
+5519	01	ccs		null
+5519	01	ex	non	sign
+5519	01	p_	s	sign
+5519	01	=|	e	sign
+5519	01	cs	m	sign
+5519	01	x	a	sign
+5519	01	4	r	sign
+5519	01	q	a	sign
+5519	01	|=	u	sign
+5519	01	R	i	sign
+5519	01	(.)	g	sign
+5519	01	2	l	sign
+5519	01	V^	a	sign
+5519	01	zs		null
+5519	01	gs		null
+5519	01	2	l	sign
+5519	01	q	a	sign
+5519	01	p_	s	sign
+5519	01	2/	i	sign
+5519	01	(.)	g	sign
+5519	01	H	n	sign
+5519	01	|-	o	sign
+5519	01	4	r	sign
+5519	01	r	i	sign
+5519	01	V^	a	sign
+5519	01	.q.	u	sign
+5519	01	|-	o	sign
+5519	01	p_	s	sign
+5519	01	h	t	sign
+5519	01	4	r	sign
+5519	01	x	a	sign
+5519	01	qq		null
+5519	01	sp		null
+5519	01	-o	d	sign
+5519	01	p	e	sign
+5519	01	2	l	sign
+5519	01	h	t	sign
+5519	01	o-	e	sign
+5519	01	H	n	sign
+5519	01	|-	o	sign
+5519	01	4	r	sign
+5519	01	=|	e	sign
+5519	02	-o	d	sign
+5519	02	p	e	sign
+5519	02	2	l	sign
+5519	02	q	a	sign
+5519	02	p_	s	sign
+5519	02	4	r	sign
+5519	02	=|	e	sign
+5519	02	O	x	sign
+5519	02	o-	e	sign
+5519	02	H	n	sign
+5519	02	h	t	sign
+5519	02	=|	e	sign
+5519	02	hh		null
+5519	02	cur		null
+5519	02	2	l	sign
+5519	02	o-	e	sign
+5519	02	h	t	sign
+5519	02	=|	e	sign
+5519	02	4	r	sign
+5519	02	V^	a	sign
+5519	02	2	l	sign
+5519	02	|-	o	sign
+5519	02	X	f	sign
+5519	02	h	t	sign
+5519	02	.+.	o	sign
+5519	02	3	p	sign
+5519	02	=|	e	sign
+5519	02	4	r	sign
+5519	02	p_	s	sign
+5519	02	x	a	sign
+5519	02	h	t	sign
+5519	02	2/	i	sign
+5519	02	p_	s	sign
+5519	02	X	f	sign
+5519	02	4	r	sign
+5519	02	o-	e	sign
+5519	02	q	a	sign
+5519	02	TIB	messer Tiberto	sign
+5519	02	v.		null
+5519	02	d#		null
+5519	02	qn		null
+5519	02	zs		null
+5519	03	d'	q	sign
+5519	03	b	u	sign
+5519	03	x	a	sign
+5519	03	2	l	sign
+5519	03	=|	e	sign
+5519	03	|-	o	sign
+5519	03	(.)	g	sign
+5519	03	H	n	sign
+5519	03	r	i	sign
+5519	03	-o	d	sign
+5519	03	R	i	sign
+5519	03	-o	d	sign
+5519	03	R	i	sign
+5519	03	1	c	sign
+5519	03	p	e	sign
+5519	03	|=	u	sign
+5519	03	6	o	sign
+5519	03	2	l	sign
+5519	03	h	t	sign
+5519	03	o-	e	sign
+5519	03	cs	m	sign
+5519	03	p	e	sign
+5519	03	X	f	sign
+5519	03	V^	a	sign
+5519	03	d'	q	sign
+5519	03	.q.	u	sign
+5519	03	=|	e	sign
+5519	03	p_	s	sign
+5519	03	h	t	sign
+5519	03	x	a	sign
+5519	03	4	r	sign
+5519	03	V^	a	sign
+5519	03	O	x	sign
+5519	03	6	o	sign
+5519	03	H	n	sign
+5519	03	=|	e	sign
+5519	03	-o	d	sign
+5519	03	p	e	sign
+5519	03	2	l	sign
+5519	03	q	a	sign
+5519	03	p_	s	sign
+5519	03	|=	u	sign
+5519	03	x	a	sign
+5519	03	8-		null
+5519	03	ccs		null
+5519	04	3	p	sign
+5519	04	=|	e	sign
+5519	04	4	r	sign
+5519	04	-o	d	sign
+5519	04	2/	i	sign
+5519	04	h	t	sign
+5519	04	V^	a	sign
+5519	04	3	p	sign
+5519	04	o-	e	sign
+5519	04	4	r	sign
+5519	04	cs	m	sign
+5519	04	.+.	o	sign
+5519	04	2	l	sign
+5519	04	h	t	sign
+5519	04	r	i	sign
+5519	04	DIN	dinari	sign
+5519	04	CHE	che	sign
+5519	04	-o	d	sign
+5519	04	R	i	sign
+5519	04	1	c	sign
+5519	04	=|	e	sign
+5519	04	x	a	sign
+5519	04	|=	u	sign
+5519	04	o-	e	sign
+5519	04	4	r	sign
+5519	04	p	e	sign
+5519	04	p_	s	sign
+5519	04	3	p	sign
+5519	04	=|	e	sign
+5519	04	O	x	sign
+5519	04	2/	i	sign
+5519	04	E#		null
+5519	04	qq		null
+5519	04	zs		null
+5519	04	p_	s	sign
+5519	04	=|	e	sign
+5519	04	CON	con	sign
+5519	04	-o	d	sign
+5519	04	.+.	o	sign
+5519	04	-o	d	sign
+5519	05	2/	i	sign
+5519	05	4	r	sign
+5519	05	x	a	sign
+5519	05	3	p	sign
+5519	05	r	i	sign
+5519	05	=|	e	sign
+5519	05	4	r	sign
+5519	05	6	o	sign
+5519	05	3	p	sign
+5519	05	|-	o	sign
+5519	05	2	l	sign
+5519	05	.+.	o	sign
+5519	05	q	a	sign
+5519	05	2	l	sign
+5519	05	x	a	sign
+5519	05	p_	s	sign
+5519	05	R	i	sign
+5519	05	(.)	g	sign
+5519	05	H	n	sign
+5519	05	6	o	sign
+5519	05	4	r	sign
+5519	05	r	i	sign
+5519	05	V^	a	sign
+5519	05	|=	u	sign
+5519	05	.+.	o	sign
+5519	05	p_	s	sign
+5519	05	h	t	sign
+5519	05	4	r	sign
+5519	05	x	a	sign
+5519	05	d#		null
+5519	05	ccs		null
+5519	05	oo		null
+5519	05	d'	q	sign
+5519	05	b	u	sign
+5519	05	=|	e	sign
+5519	05	2	l	sign
+5519	05	x	a	sign
+5519	05	3	p	sign
+5519	05	|-	o	sign
+5519	05	4	r	sign
+5519	05	q	a	sign
+5519	05	X	f	sign
+5519	05	x	a	sign
+5519	05	4	r	sign
+5519	05	=|	e	sign
+5519	06	COMO	como	sign
+5519	06	(.)	g	sign
+5519	06	2	l	sign
+5519	06	r	i	sign
+5519	06	3	p	sign
+5519	06	2/	i	sign
+5519	06	V^	a	sign
+5519	06	1	c	sign
+5519	06	=|	e	sign
+5519	06	cs	m	sign
+5519	06	x	a	sign
+5519	06	ex	non	sign
+5519	06	o-	e	sign
+5519	06	h	t	sign
+5519	06	x	a	sign
+5519	06	H	n	sign
+5519	06	h	t	sign
+5519	06	.+.	o	sign
+5519	06	cs	m	sign
+5519	06	V^	a	sign
+5519	06	2	l	sign
+5519	06	=|	e	sign
+5519	06	QUANTO	quanto	sign
+5519	06	2	l	sign
+5519	06	|-	o	sign
+5519	06	4	r	sign
+5519	06	6	o	sign
+5519	06	-o	d	sign
+5519	06	r	i	sign
+5519	06	1	c	sign
+5519	06	.+.	o	sign
+5519	06	H	n	sign
+5519	06	6	o	sign
+5519	06	PERCHE	perche	sign
+5519	06	h	t	sign
+5519	06	|=	u	sign
+5519	06	h	t	sign
+5519	06	.+.	o	sign
+5519	06	d'	q	sign
+5519	06	|=	u	sign
+5519	06	=|	e	sign
+5519	06	p_	s	sign
+5519	06	h	t	sign
+5519	06	6	o	sign
+5519	07	h	t	sign
+5519	07	o-	e	sign
+5519	07	cs	m	sign
+5519	07	3	p	sign
+5519	07	.+.	o	sign
+5519	07	CHE	che	sign
+5519	07	p_	s	sign
+5519	07	h	t	sign
+5519	07	x	a	sign
+5519	07	h	t	sign
+5519	07	|-	o	sign
+5519	07	d'	q	sign
+5519	07	.q.	u	sign
+5519	07	2/	i	sign
+5519	07	ex	non	sign
+5519	07	x	a	sign
+5519	07	p_	s	sign
+5519	07	3	p	sign
+5519	07	o-	e	sign
+5519	07	O	x	sign
+5519	07	2/	i	sign
+5519	07	H	n	sign
+5519	07	(.)	g	sign
+5519	07	4	r	sign
+5519	07	x	a	sign
+5519	07	H	n	sign
+5519	07	b	u	sign
+5519	07	r	i	sign
+5519	07	H	n	sign
+5519	07	.+.	o	sign
+5519	07	=|	e	sign
+5519	07	X	f	sign
+5519	07	o-	e	sign
+5519	07	H	n	sign
+5519	07	.+.	o	sign
+5519	07	p	e	sign
+5519	07	G	b	sign
+5519	07	R	i	sign
+5519	07	x	a	sign
+5519	07	|=	u	sign
+5519	07	V^	a	sign
+5519	07	-o	d	sign
+5519	07	x	a	sign
+5519	08	CAV	cavalli	sign
+5519	08	d'	q	sign
+5519	08	|=	u	sign
+5519	08	x	a	sign
+5519	08	h	t	sign
+5519	08	4	r	sign
+5519	08	.+.	o	sign
+5519	08	cs	m	sign
+5519	08	r	i	sign
+5519	08	2	l	sign
+5519	08	2/	i	sign
+5519	08	x	a	sign
+5519	08	d#		null
+5519	08	zs		null
+5519	08	CHE	che	sign
+5519	08	=|	e	sign
+5519	08	2	l	sign
+5519	08	h	t	sign
+5519	08	o-	e	sign
+5519	08	cs	m	sign
+5519	08	3	p	sign
+5519	08	6	o	sign
+5519	08	CHE	che	sign
+5519	08	p_	s	sign
+5519	08	h	t	sign
+5519	08	x	a	sign
+5519	08	h	t	sign
+5519	08	6	o	sign
+5519	08	d'	q	sign
+5519	08	.q.	u	sign
+5519	08	r	i	sign
+5519	08	=|	e	sign
+5519	08	h	t	sign
+5519	08	4	r	sign
+5519	08	R	i	sign
+5519	08	cs	m	sign
+5519	08	=|	e	sign
+5519	08	O	x	sign
+5519	08	r	i	sign
+5519	08	o-	e	sign
+5519	09	-o	d	sign
+5519	09	2/	i	sign
+5519	09	-o	d	sign
+5519	09	.+.	o	sign
+5519	09	-o	d	sign
+5519	09	R	i	sign
+5519	09	1	c	sign
+5519	09	=|	e	sign
+5519	09	2	l	sign
+5519	09	6	o	sign
+5519	09	4	r	sign
+5519	09	|-	o	sign
+5519	09	-o	d	sign
+5519	09	r	i	sign
+5519	09	1	c	sign
+5519	09	6	o	sign
+5519	09	H	n	sign
+5519	09	.+.	o	sign
+5519	09	V^	a	sign
+5519	09	|=	u	sign
+5519	09	=|	e	sign
+5519	09	4	r	sign
+5519	09	o-	e	sign
+5519	09	p_	s	sign
+5519	09	3	p	sign
+5519	09	=|	e	sign
+5519	09	O	x	sign
+5519	09	.+.	o	sign
+5519	09	-o	d	sign
+5519	09	b	u	sign
+5519	09	1	c	sign
+5519	09	x	a	sign
+5519	09	h	t	sign
+5519	09	2/	i	sign
+5519	09	-o	d	sign
+5519	09	=|	e	sign
+5519	09	1	c	sign
+5519	09	o-	e	sign
+5519	09	cs	m	sign
+5519	09	r	i	sign
+5519	09	2	l	sign
+5519	09	2/	i	sign
+5519	09	x	a	sign
+5519	10	p	e	sign
+5519	10	CHE	che	sign
+5519	10	p_	s	sign
+5519	10	|-	o	sign
+5519	10	8	nn	sign
+5519	10	6	o	sign
+5519	10	-o	d	sign
+5519	10	r	i	sign
+5519	10	p_	s	sign
+5519	10	[blot]		gap
+5519	10	x	a	sign
+5519	10	h	t	sign
+5519	10	r	i	sign
+5519	10	3	p	sign
+5519	10	=|	e	sign
+5519	10	4	r	sign
+5519	10	2	l	sign
+5519	10	x	a	sign
+5519	10	p_	s	sign
+5519	10	4	r	sign
+5519	10	V^	a	sign
+5519	10	h	t	sign
+5519	10	2/	i	sign
+5519	10	1	c	sign
+5519	10	_|_	h	sign
+5519	10	x	a	sign
+5519	10	d#		null
+5519	10	ccs		null
+5519	10	oo		null
+5519	10	G	b	sign
+5519	10	=|	e	sign
+5519	10	H	n	sign
+5519	10	CHE	che	sign
+5519	10	h	t	sign
+5519	10	x	a	sign
+5519	10	2	l	sign
+5519	10	|=	u	sign
+5519	10	6	o	sign
+5519	10	2	l	sign
+5519	10	h	t	sign
+5519	10	V^	a	sign
+5519	11	CON	con	sign
+5519	11	.+.	o	sign
+5519	11	H	n	sign
+5519	11	=|	e	sign
+5519	11	p_	s	sign
+5519	11	h	t	sign
+5519	11	6	o	sign
+5519	11	cs	m	sign
+5519	11	|-	o	sign
+5519	11	-o	d	sign
+5519	11	.+.	o	sign
+5519	11	(.)	g	sign
+5519	11	2	l	sign
+5519	11	2/	i	sign
+5519	11	h	t	sign
+5519	11	6	o	sign
+5519	11	2/	i	sign
+5519	11	h	t	sign
+5519	11	=|	e	sign
+5519	11	H	n	sign
+5519	11	-o	d	sign
+5519	11	o-	e	sign
+5519	11	4	r	sign
+5519	11	p	e	sign
+5519	11	CHE	che	sign
+5519	11	ex	non	sign
+5519	11	=|	e	sign
+5519	11	|=	u	sign
+5519	11	p	e	sign
+5519	11	4	r	sign
+5519	11	6	o	sign
+5519	11	=|	e	sign
+5519	11	CHE	che	sign
+5519	11	(.)	g	sign
+5519	11	2	l	sign
+5519	11	r	i	sign
+5519	11	p	e	sign
+5519	11	4	r	sign
+5519	11	q	a	sign
+5519	12	X	f	sign
+5519	12	.+.	o	sign
+5519	12	4	r	sign
+5519	12	1	c	sign
+5519	12	x	a	sign
+5519	12	p_	s	sign
+5519	12	h	t	sign
+5519	12	x	a	sign
+5519	12	4	r	sign
+5519	12	=|	e	sign
+5519	12	d'	q	sign
+5519	12	b	u	sign
+5519	12	r	i	sign
+5519	12	3	p	sign
+5519	12	=|	e	sign
+5519	12	4	r	sign
+5519	12	d#		null
+5519	12	oo		null
+5519	12	q	a	sign
+5519	12	b	u	sign
+5519	12	p	e	sign
+5519	12	4	r	sign
+5519	12	=|	e	sign
+5519	12	2	l	sign
+5519	12	V^	a	sign
+5519	12	4	r	sign
+5519	12	6	o	sign
+5519	12	G	b	sign
+5519	12	x	a	sign
+5519	12	p_	s	sign
+5519	12	|=	u	sign
+5519	12	x	a	sign
+5519	12	CHE	che	sign
+5519	12	p	e	sign
+5519	12	4	r	sign
+5519	12	V^	a	sign
+5519	12	-o	d	sign
+5519	12	=|	e	sign
+5519	12	2	l	sign
+5519	12	q	a	sign
+5519	12	=|	e	sign
+5519	13	2	l	sign
+5519	13	x	a	sign
+5519	13	X	f	sign
+5519	13	q	a	sign
+5519	13	cs	m	sign
+5519	13	=|	e	sign
+5519	13	(.)	g	sign
+5519	13	2	l	sign
+5519	13	x	a	sign
+5519	13	qq		null
+5519	13	d#		null
+5519	13	cs	m	sign
+5519	13	q	a	sign
+5519	13	V^	a	sign
+5519	13	|=	u	sign
+5519	13	=|	e	sign
+5519	13	H	n	sign
+5519	13	b	u	sign
+5519	13	6	o	sign
+5519	13	2	l	sign
+5519	13	b	u	sign
+5519	13	h	t	sign
+5519	13	.+.	o	sign
+5519	13	2	l	sign
+5519	13	x	a	sign
+5519	13	1	c	sign
+5519	13	6	o	sign
+5519	13	-o	d	sign
+5519	13	x	a	sign
+5519	13	(.)	g	sign
+5519	13	4	r	sign
+5519	13	x	a	sign
+5519	13	H	n	sign
+5519	13	-o	d	sign
+5519	13	=|	e	sign
+5519	13	(.)	g	sign
+5519	13	2	l	sign
+5519	13	2/	i	sign
+5519	13	|-	o	sign
+5519	13	p_	s	sign
+5519	13	h	t	sign
+5519	14	x	a	sign
+5519	14	h	t	sign
+5519	14	6	o	sign
+5519	14	G	b	sign
+5519	14	r	i	sign
+5519	14	O	x	sign
+5519	14	6	o	sign
+5519	14	(.)	g	sign
+5519	14	H	n	sign
+5519	14	.+.	o	sign
+5519	14	p_	s	sign
+5519	14	3	p	sign
+5519	14	=|	e	sign
+5519	14	H	n	sign
+5519	14	-o	d	sign
+5519	14	p	e	sign
+5519	14	4	r	sign
+5519	14	=|	e	sign
+5519	14	q	a	sign
+5519	14	p_	s	sign
+5519	14	V^	a	sign
+5519	14	R	i	sign
+5519	14	1	c	sign
+5519	14	4	r	sign
+5519	14	o-	e	sign
+5519	14	-o	d	sign
+5519	14	6	o	sign
+5519	14	CHE	che	sign
+5519	14	x	a	sign
+5519	14	G	b	sign
+5519	14	2/	i	sign
+5519	14	x	a	sign
+5519	14	p_	s	sign
+5519	14	3	p	sign
+5519	14	o-	e	sign
+5519	14	O	x	sign
+5519	14	6	o	sign
+5519	14	R	i	sign
+5519	14	H	n	sign
+5519	14	CAV	cavalli	sign
+5519	15	-o	d	sign
+5519	15	|=	u	sign
+5519	15	1	c	sign
+5519	15	_|_	h	sign
+5519	15	x	a	sign
+5519	15	h	t	sign
+5519	15	r	i	sign
+5519	15	d'	q	sign
+5519	15	b	u	sign
+5519	15	q	a	sign
+5519	15	h	t	sign
+5519	15	4	r	sign
+5519	15	.+.	o	sign
+5519	15	cs	m	sign
+5519	15	2/	i	sign
+5519	15	2	l	sign
+5519	15	R	i	sign
+5519	15	q	a	sign
+5519	15	CHE	che	sign
+5519	15	p_	s	sign
+5519	15	6	o	sign
+5519	15	8	nn	sign
+5519	15	.+.	o	sign
+5519	15	|-	o	sign
+5519	15	h	t	sign
+5519	15	6	o	sign
+5519	15	cs	m	sign
+5519	15	r	i	sign
+5519	15	2	l	sign
+5519	15	2/	i	sign
+5519	15	x	a	sign
+5519	15	-o	d	sign
+5519	15	=|	e	sign
+5519	15	2	l	sign
+5519	15	4	r	sign
+5519	15	p	e	sign
+5519	15	p_	s	sign
+5519	15	h	t	sign
+5519	15	.+.	o	sign
+5519	16	H	n	sign
+5519	16	x	a	sign
+5519	16	3	p	sign
+5519	16	|=	u	sign
+5519	16	4	r	sign
+5519	16	p	e	sign
+5519	16	-o	d	sign
+5519	16	x	a	sign
+5519	16	h	t	sign
+5519	16	.+.	o	sign
+5519	16	q	a	sign
+5519	16	2	l	sign
+5519	16	1	c	sign
+5519	16	_|_	h	sign
+5519	16	|=	u	sign
+5519	16	H	n	sign
+5519	16	[hole]		gap
+5519	16	q	a	sign
+5519	16	2	l	sign
+5519	16	r	i	sign
+5519	16	p_	s	sign
+5519	16	|-	o	sign
+5519	16	r	i	sign
+5519	16	_|_	h	sign
+5519	16	.+.	o	sign
+5519	16	cs	m	sign
+5519	16	=|	e	sign
+5519	16	H	n	sign
+5519	16	2/	i	sign
+5519	16	-o	d	sign
+5519	16	q	a	sign
+5519	16	4	r	sign
+5519	16	cs	m	sign
+5519	16	p	e	sign
+5519	16	cs	m	sign
+5519	16	x	a	sign
+5519	16	2/	i	sign
+5519	16	H	n	sign
+5519	16	d'	q	sign
+5519	16	|=	u	sign
+5519	17	=|	e	sign
+5519	17	p_	s	sign
+5519	17	h	t	sign
+5519	17	6	o	sign
+5519	17	3	p	sign
+5519	17	x	a	sign
+5519	17	4	r	sign
+5519	17	h	t	sign
+5519	17	2/	i	sign
+5519	17	4	r	sign
+5519	17	p	e	sign
+5519	17	H	n	sign
+5519	17	x	a	sign
+5519	17	-o	d	sign
+5519	17	q	a	sign
+5519	17	h	t	sign
+5519	17	.+.	o	sign
+5519	17	-o	d	sign
+5519	17	.q.	u	sign
+5519	17	1	c	sign
+5519	17	_|_	h	sign
+5519	17	x	a	sign
+5519	17	h	t	sign
+5519	17	r	i	sign
+5519	17	d'	q	sign
+5519	17	|=	u	sign
+5519	17	x	a	sign
+5519	17	h	t	sign
+5519	17	4	r	sign
+5519	17	.+.	o	sign
+5519	17	3	p	sign
+5519	17	p	e	sign
+5519	17	4	r	sign
+5519	17	2	l	sign
+5519	17	x	a	sign
+5519	17	H	n	sign
+5519	17	1	c	sign
+5519	17	q	a	sign
+5519	17	p_	s	sign
+5519	17	2/	i	sign
+5519	17	CHE	che	sign
+5519	18	ex	non	sign
+5519	18	q	a	sign
+5519	18	8	nn	sign
+5519	18	.+.	o	sign
+5519	18	q	a	sign
+5519	18	G	b	sign
+5519	18	b	u	sign
+5519	18	h	t	sign
+5519	18	.+.	o	sign
+5519	18	h	t	sign
+5519	18	x	a	sign
+5519	18	H	n	sign
+5519	18	h	t	sign
+5519	18	.+.	o	sign
+5519	18	-o	d	sign
+5519	18	q	a	sign
+5519	18	H	n	sign
+5519	18	r	i	sign
+5519	18	d'	q	sign
+5519	18	|=	u	sign
+5519	18	V^	a	sign
+5519	18	H	n	sign
+5519	18	h	t	sign
+5519	18	6	o	sign
+5519	18	-o	d	sign
+5519	18	r	i	sign
+5519	18	1	c	sign
+5519	18	6	o	sign
+5519	18	H	n	sign
+5519	18	.+.	o	sign
+5519	18	d#		null
+5519	18	oo		null
+5519	18	ccs		null
+5519	18	=|	e	sign
+5519	18	G	b	sign
+5519	18	=|	e	sign
+5519	18	H	n	sign
+5519	18	CHE	che	sign
+5519	19	(.)	g	sign
+5519	19	2	l	sign
+5519	19	2/	i	sign
+5519	19	-o	d	sign
+5519	19	r	i	sign
+5519	19	1	c	sign
+5519	19	_|_	h	sign
+5519	19	x	a	sign
+5519	19	G	b	sign
+5519	19	6	o	sign
+5519	19	H	n	sign
+5519	19	p	e	sign
+5519	19	3	p	sign
+5519	19	V^	a	sign
+5519	19	4	r	sign
+5519	19	.+.	o	sign
+5519	19	2	l	sign
+5519	19	p	e	sign
+5519	19	CHE	che	sign
+5519	19	2	l	sign
+5519	19	x	a	sign
+5519	19	p_	s	sign
+5519	19	2/	i	sign
+5519	19	(.)	g	sign
+5519	19	H	n	sign
+5519	19	.+.	o	sign
+5519	19	4	r	sign
+5519	19	r	i	sign
+5519	19	q	a	sign
+5519	19	|=	u	sign
+5519	19	6	o	sign
+5519	19	p_	s	sign
+5519	19	h	t	sign
+5519	19	4	r	sign
+5519	19	x	a	sign
+5519	19	2	l	sign
+5519	19	V^	a	sign
+5519	19	r	i	sign
+5519	19	|=	u	sign
+5519	19	h	t	sign
+5519	19	x	a	sign
+5519	20	4	r	sign
+5519	20	x	a	sign
+5519	20	d#		null
+5519	20	ccs		null
+5519	20	H	n	sign
+5519	20	r	i	sign
+5519	20	=|	e	sign
+5519	20	H	n	sign
+5519	20	h	t	sign
+5519	20	p	e	sign
+5519	20	-o	d	sign
+5519	20	p	e	sign
+5519	20	cs	m	sign
+5519	20	V^	a	sign
+5519	20	H	n	sign
+5519	20	1	c	sign
+5519	20	_|_	h	sign
+5519	20	6	o	sign
+5519	20	2	l	sign
+5519	20	x	a	sign
+5519	20	p_	s	sign
+5519	20	2/	i	sign
+5519	20	(.)	g	sign
+5519	20	H	n	sign
+5519	20	6	o	sign
+5519	20	4	r	sign
+5519	20	2/	i	sign
+5519	20	q	a	sign
+5519	20	|=	u	sign
+5519	20	6	o	sign
+5519	20	p_	s	sign
+5519	20	h	t	sign
+5519	20	4	r	sign
+5519	20	x	a	sign
+5519	20	=|	e	sign
+5519	20	x	a	sign
+5519	20	|=	u	sign
+5519	20	2/	i	sign
+5519	20	p_	s	sign
+5519	20	V^	a	sign
+5519	20	h	t	sign
+5519	20	x	a	sign
+5519	21	-o	d	sign
+5519	21	.+.	o	sign
+5519	21	(.)	g	sign
+5519	21	H	n	sign
+5519	21	2/	i	sign
+5519	21	1	c	sign
+5519	21	|-	o	sign
+5519	21	p_	s	sign
+5519	21	q	a	sign
+5519	21	CHE	che	sign
+5519	21	(.)	g	sign
+5519	21	|=	u	sign
+5519	21	q	a	sign
+5519	21	4	r	sign
+5519	21	-o	d	sign
+5519	21	x	a	sign
+5519	21	H	n	sign
+5519	21	-o	d	sign
+5519	21	.+.	o	sign
+5519	21	q	a	sign
+5519	21	2	l	sign
+5519	21	.+.	o	sign
+5519	21	4	r	sign
+5519	21	6	o	sign
+5519	21	ex	non	sign
+5519	21	2	l	sign
+5519	21	2/	i	sign
+5519	21	p_	s	sign
+5519	21	x	a	sign
+5519	21	1	c	sign
+5519	21	2/	i	sign
+5519	21	q	a	sign
+5519	21	4	r	sign
+5519	21	r	i	sign
+5519	21	V^	a	sign
+5519	21	=|	e	sign
+5519	21	2	l	sign
+5519	21	cs	m	sign
+5519	21	q	a	sign
+5519	22	4	r	sign
+5519	22	p	e	sign
+5519	22	oo		null
+5519	22	d#		null
+5519	22	qq		null
+5519	22	3	p	sign
+5519	22	=|	e	sign
+5519	22	4	r	sign
+5519	22	X	f	sign
+5519	22	2/	i	sign
+5519	22	H	n	sign
+5519	22	=|	e	sign
+5519	22	q	a	sign
+5519	22	X	f	sign
+5519	22	4	r	sign
+5519	22	p	e	sign
+5519	22	2	l	sign
+5519	22	q	a	sign
+5519	22	(.)	g	sign
+5519	22	4	r	sign
+5519	22	r	i	sign
+5519	22	cs	m	sign
+5519	22	q	a	sign
+5519	22	1	c	sign
+5519	22	x	a	sign
+5519	22	oo		null
+5519	22	d#		null
+5519	22		{Io andaro con messer T.}	clear
+5519	23		{e de tuto quelo seguira ne avisaro la S. V. a Pieropolo . prego la S. V. se degne farli}	clear
+5519	24		{careze e grata acoglienza , e similiter darli presto spaciamento . La fameglia de messer T.}	clear
+5519	25		{e riduta a Castel Novo , la dona sua , so figlioli e roba . recomandome de continuo a la S. V.}	clear
+5519	26		{data ut in litteris . Idem Servitor Johannes bonus}	clear
+5522	01		{Post datum , volendo io scrivere}	clear
+5522	01	d#		null
+5522	01	ccs		null
+5522	01	cur		null
+5522	01	h	t	sign
+5522	01	|=	u	sign
+5522	01	h	t	sign
+5522	01	R	i	sign
+5522	01	2/	i	sign
+5522	01	3	p	sign
+5522	01	=|	e	sign
+5522	01	H	n	sign
+5522	01	p_	s	sign
+5522	01	o-	e	sign
+5522	01	4	r	sign
+5522	01	r	i	sign
+5522	01	CHE	che	sign
+5522	01	qq		null
+5522	01	zs		null
+5522	01	X	f	sign
+5522	01	q	a	sign
+5522	01	TIB	messer Tiberto	sign
+5522	01	V^	a	sign
+5522	01	b	u	sign
+5522	01	=|	e	sign
+5522	01	4	r	sign
+5522	01	R	i	sign
+5522	01	x	a	sign
+5522	01	q	a	sign
+5522	01	X	f	sign
+5522	01	V^	a	sign
+5522	01	4	r	sign
+5522	01	=|	e	sign
+5522	01	x	a	sign
+5522	01	p_	s	sign
+5522	01	q	a	sign
+5522	02	cs	m	sign
+5522	02	q	a	sign
+5522	02	2	l	sign
+5522	02	V^	a	sign
+5522	02	3	p	sign
+5522	02	2/	i	sign
+5522	02	|=	u	sign
+5522	02	3	p	sign
+5522	02	q	a	sign
+5522	02	4	r	sign
+5522	02	h	t	sign
+5522	02	=|	e	sign
+5522	02	oo		null
+5522	02	hh		null
+5522	02	qn		null
+5522	02	cs	m	sign
+5522	02	o-	e	sign
+5522	02	3	p	sign
+5522	02	x	a	sign
+5522	02	4	r	sign
+5522	02	o-	e	sign
+5522	02	H	n	sign
+5522	02	.+.	o	sign
+5522	02	p_	s	sign
+5522	02	6	o	sign
+5522	02	(.)	g	sign
+5522	02	H	n	sign
+5522	02	2/	i	sign
+5522	02	o-	e	sign
+5522	02	.q.	u	sign
+5522	02	x	a	sign
+5522	02	2	l	sign
+5522	02	r	i	sign
+5522	02	cs	m	sign
+5522	02	R	i	sign
+5522	02	2	l	sign
+5522	02	=|	e	sign
+5522	02	1	c	sign
+5522	02	2/	i	sign
+5522	02	(.)	g	sign
+5522	02	q	a	sign
+5522	02	2	l	sign
+5522	02	o-	e	sign
+5522	03	3	p	sign
+5522	03	=|	e	sign
+5522	03	4	r	sign
+5522	03	2	l	sign
+5522	03	x	a	sign
+5522	03	h	t	sign
+5522	03	p	e	sign
+5522	03	p_	s	sign
+5522	03	h	t	sign
+5522	03	x	a	sign
+5522	03	8-		null
+5522	03	ccs		null
+5522	03	sp		null
+5522	03		{niente de mancho credo che luy abia bona volunta , e faria volentera}	clear
+5522	04		{dele cose}	clear
+5522	04	d#		null
+5522	04	ccs		null
+5522	04	gs		null
+5522	04	F	z	sign
+5522	04	.+.	o	sign
+5522	04	4	r	sign
+5522	04	F	z	sign
+5522	04	2/	i	sign
+5522	04	H	n	sign
+5522	04	6	o	sign
+5522	04	p_	s	sign
+5522	04	|=	u	sign
+5522	04	|-	o	sign
+5522	04	q	a	sign
+5522	04	h	t	sign
+5522	04	=|	e	sign
+5522	04	H	n	sign
+5522	04	b	u	sign
+5522	04	h	t	sign
+5522	04	.+.	o	sign
+5522	04	3	p	sign
+5522	04	r	i	sign
+5522	04	b	u	sign
+5522	04	-o	d	sign
+5522	04	r	i	sign
+5522	04	X	f	sign
+5522	04	q	a	sign
+5522	04	CON	con	sign
+5522	04	=|	e	sign
+5522	04	2p	ss	sign
+5522	04	.+.	o	sign
+5522	04	.q.	u	sign
+5522	04	H	n	sign
+5522	04	6	o	sign
+5522	04	X	f	sign
+5522	04	R	i	sign
+5522	04	(.)	g	sign
+5522	04	2	l	sign
+5522	04	.+.	o	sign
+5522	04	2	l	sign
+5522	04	6	o	sign
+5522	05	-o	d	sign
+5522	05	=|	e	sign
+5522	05	2	l	sign
+5522	05	1	c	sign
+5522	05	_|_	h	sign
+5522	05	q	a	sign
+5522	05	p_	s	sign
+5522	05	h	t	sign
+5522	05	o-	e	sign
+5522	05	2	l	sign
+5522	05	x	a	sign
+5522	05	H	n	sign
+5522	05	|-	o	sign
+5522	05	-o	d	sign
+5522	05	p	e	sign
+5522	05	p_	s	sign
+5522	05	.+.	o	sign
+5522	05	H	n	sign
+5522	05	1	c	sign
+5522	05	2/	i	sign
+5522	05	H	n	sign
+5522	05	6	o	sign
+5522	05	d#		null
+5522	05	ccs		null
+5522	05	gs		null
+5522	05	p	e	sign
+5522	05	|-	o	sign
+5522	05	(.)	g	sign
+5522	05	r	i	sign
+5522	05	.+.	o	sign
+5522	05	2	l	sign
+5522	05	x	a	sign
+5522	05	cs	m	sign
+5522	05	V^	a	sign
+5522	05	H	n	sign
+5522	05	-o	d	sign
+5522	05	q	a	sign
+5522	05	h	t	sign
+5522	05	6	o	sign
+5522	05	b	u	sign
+5522	05	r	i	sign
+5522	05	V^	a	sign
+5522	05	=|	e	sign
+5522	06	q	a	sign
+5522	06	-o	d	sign
+5522	06	x	a	sign
+5522	06	h	t	sign
+5522	06	.+.	o	sign
+5522	06	6	o	sign
+5522	06	4	r	sign
+5522	06	-o	d	sign
+5522	06	r	i	sign
+5522	06	H	n	sign
+5522	06	CHE	che	sign
+5522	06	=|	e	sign
+5522	06	2p	ss	sign
+5522	06	|-	o	sign
+5522	06	-o	d	sign
+5522	06	=|	e	sign
+5522	06	G	b	sign
+5522	06	2/	i	sign
+5522	06	V^	a	sign
+5522	06	sp		null
+5522	06	oo		null
+5522	06	zs		null
+5522	06	R	i	sign
+5522	06	H	n	sign
+5522	06	(.)	g	sign
+5522	06	q	a	sign
+5522	06	H	n	sign
+5522	06	x	a	sign
+5522	06	4	r	sign
+5522	06	o-	e	sign
+5522	06	=|	e	sign
+5522	06	h	t	sign
+5522	06	6	o	sign
+5522	06	(.)	g	sign
+5522	06	2	l	sign
+5522	06	p	e	sign
+5522	06	4	r	sign
+5522	06	o-	e	sign
+5522	06	d'	q	sign
+5522	06	|=	u	sign
+5522	06	F	z	sign
+5522	07	2	l	sign
+5522	07	.+.	o	sign
+5522	07	2	l	sign
+5522	07	|=	u	sign
+5522	07	6	o	sign
+5522	07	1	c	sign
+5522	07	_|_	h	sign
+5522	07	6	o	sign
+5522	07	x	a	sign
+5522	07	p_	s	sign
+5522	07	.q.	u	sign
+5522	07	|-	o	sign
+5522	07	3	p	sign
+5522	07	q	a	sign
+5522	07	-o	d	sign
+5522	07	4	r	sign
+5522	07	=|	e	sign
+5522	07	p	e	sign
+5522	07	-o	d	sign
+5522	07	V^	a	sign
+5522	07	4	r	sign
+5522	07	2	l	sign
+5522	07	.+.	o	sign
+5522	07	H	n	sign
+5522	07	o-	e	sign
+5522	07	2	l	sign
+5522	07	=|	e	sign
+5522	07	cs	m	sign
+5522	07	[seal]		gap
+5522	07	H	n	sign
+5522	07	=|	e	sign
+5522	07	-o	d	sign
+5522	07	p	e	sign
+5522	07	TIB	messer Tiberto	sign
+5522	07	d#		null
+5522	07	sp		null
+5522	07		{e adcio che}	clear
+5522	08		{nissuno apiglia amiracione}	clear
+5522	08	q#		null
+5522	08	fs		null
+5522	08	d#		null
+5522	08	cur		null
+5522	08	E#		null
+5522	08	qn		null
+5522	08	2	l	sign
+5522	08	.+.	o	sign
+5522	08	X	f	sign
+5522	08	q	a	sign
+5522	08	[struck]		gap
+5522	08	X	f	sign
+5522	08	V^	a	sign
+5522	08	4	r	sign
+5522	08	=|	e	sign
+5522	08	2	l	sign
+5522	08	q	a	sign
+5522	08	b	u	sign
+5522	08	r	i	sign
+5522	08	x	a	sign
+5522	08	-o	d	sign
+5522	08	q	a	sign
+5522	08	VEN	Venetia	sign
+5522	08	CON	con	sign
+5522	08	-o	d	sign
+5522	08	2/	i	sign
+5522	08	4	r	sign
+5522	08	=|	e	sign
+5522	09	-o	d	sign
+5522	09	q	a	sign
+5522	09	3	p	sign
+5522	09	.+.	o	sign
+5522	09	r	i	sign
+5522	09	CHE	che	sign
+5522	09	_|_	h	sign
+5522	09	6	o	sign
+5522	09	|=	u	sign
+5522	09	=|	e	sign
+5522	09	-o	d	sign
+5522	09	b	u	sign
+5522	09	h	t	sign
+5522	09	6	o	sign
+5522	09	TIB	messer Tiberto	sign
+5522	09	R	i	sign
+5522	09	H	n	sign
+5522	09	r	i	sign
+5522	09	cs	m	sign
+5522	09	2/	i	sign
+5522	09	1	c	sign
+5522	09	_|_	h	sign
+5522	09	.+.	o	sign
+5522	09	-o	d	sign
+5522	09	=|	e	sign
+5522	09	2	l	sign
+5522	09	q	a	sign
+5522	09	SVEN	Signoria de Venetia	sign
+5522	09	ex	non	sign
+5522	09	|=	u	sign
+5522	09	.+.	o	sign
+5522	09	(.)	g	sign
+5522	09	2	l	sign
+5522	09	6	o	sign
+5522	09	3	p	sign
+5522	09	r	i	sign
+5522	09	b	u	sign
+5522	09	p_	s	sign
+5522	09	h	t	sign
+5522	09	x	a	sign
+5522	09	4	r	sign
+5522	09	=|	e	sign
+5522	10	CON	con	sign
+5522	10	p	e	sign
+5522	10	2p	ss	sign
+5522	10	|-	o	sign
+5522	10	=|	e	sign
+5522	10	X	f	sign
+5522	10	q	a	sign
+5522	10	4	r	sign
+5522	10	x	a	sign
+5522	10	O	x	sign
+5522	10	6	o	sign
+5522	10	H	n	sign
+5522	10	=|	e	sign
+5522	10	TIB	messer Tiberto	sign
+5522	10	CHE	che	sign
+5522	10	q	a	sign
+5522	10	1	c	sign
+5522	10	_|_	h	sign
+5522	10	q	a	sign
+5522	10	2	l	sign
+5522	10	=|	e	sign
+5522	10	H	n	sign
+5522	10	-o	d	sign
+5522	10	p	e	sign
+5522	10	-o	d	sign
+5522	10	p	e	sign
+5522	10	F	z	sign
+5522	10	b	u	sign
+5522	10	(.)	g	sign
+5522	10	H	n	sign
+5522	10	.+.	o	sign
+5522	10	1	c	sign
+5522	10	.+.	o	sign
+5522	10	2	l	sign
+5522	10	.q.	u	sign
+5522	10	2/	i	sign
+5522	10	3	p	sign
+5522	10	6	o	sign
+5522	10	2p	ss	sign
+5522	10	cs	m	sign
+5522	10	q	a	sign
+5522	11	H	n	sign
+5522	11	-o	d	sign
+5522	11	x	a	sign
+5522	11	4	r	sign
+5522	11	p	e	sign
+5522	11	V^	a	sign
+5522	11	p_	s	sign
+5522	11	o-	e	sign
+5522	11	d'	q	sign
+5522	11	q	a	sign
+5522	11	2/	i	sign
+5522	11	1	c	sign
+5522	11	r	i	sign
+5522	11	|-	o	sign
+5522	11	H	n	sign
+5522	11	=|	e	sign
+5522	11	d#		null
+5522	11	ccs		null
+5522	11		{quanto e dito , e questo termene gli l'a dato adcio}	clear
+5522	12		{che la cosa abia migliore effeto . Mesere Tiberto ne scrive a Pieropolo che ne dica a la S. V.}	clear
+5522	13		{considerato che io gli o dito non volere dare tal aviso a la S. V. non avendo altra certeza ne}	clear
+5522	14		{fondamento de simili cosa , dicendone Pieropolo a la S. V. quella podra far vista non avere da mi}	clear
+5522	15		{cosa alchuna}	clear
+5522	16		{Per vn'altra mia in zifra avisai la S. V.}	clear
+5522	16	d#		null
+5522	16	8-		null
+5522	16	COMO	como	sign
+5522	16	=|	e	sign
+5522	16	2	l	sign
+5522	16	JAC	conte Jacomo Piccinino	sign
+5522	16	1	c	sign
+5522	16	p	e	sign
+5522	16	4	r	sign
+5522	16	1	c	sign
+5522	16	_|_	h	sign
+5522	16	q	a	sign
+5522	16	b	u	sign
+5522	16	x	a	sign
+5522	16	h	t	sign
+5522	16	2/	i	sign
+5522	16	4	r	sign
+5522	16	q	a	sign
+5522	16	4	r	sign
+5522	16	=|	e	sign
+5522	16	TIB	messer Tiberto	sign
+5522	16	-o	d	sign
+5522	16	q	a	sign
+5522	16	2	l	sign
+5522	17	1	c	sign
+5522	17	x	a	sign
+5522	17	H	n	sign
+5522	17	h	t	sign
+5522	17	.+.	o	sign
+5522	17	-o	d	sign
+5522	17	p	e	sign
+5522	17	2	l	sign
+5522	17	x	a	sign
+5522	17	=|	e	sign
+5522	17	CHE	che	sign
+5522	17	d'	q	sign
+5522	17	|=	u	sign
+5522	17	=|	e	sign
+5522	17	p_	s	sign
+5522	17	h	t	sign
+5522	17	q	a	sign
+5522	17	3	p	sign
+5522	17	4	r	sign
+5522	17	x	a	sign
+5522	17	h	t	sign
+5522	17	2/	i	sign
+5522	17	1	c	sign
+5522	17	_|_	h	sign
+5522	17	q	a	sign
+5522	17	ex	non	sign
+5522	17	=|	e	sign
+5522	17	4	r	sign
+5522	17	q	a	sign
+5522	17	G	b	sign
+5522	17	.+.	o	sign
+5522	17	H	n	sign
+5522	17	x	a	sign
+5522	17	3	p	sign
+5522	17	o-	e	sign
+5522	17	4	r	sign
+5522	17	cs	m	sign
+5522	17	|-	o	sign
+5522	17	2	l	sign
+5522	17	h	t	sign
+5522	17	r	i	sign
+5522	17	4	r	sign
+5522	17	r	i	sign
+5522	18	p_	s	sign
+5522	18	3	p	sign
+5522	18	o-	e	sign
+5522	18	h	t	sign
+5522	18	2/	i	sign
+5522	18	d#		null
+5522	18	ccs		null
+5522	18	gs		null
+5522	18	cur		null
+5522	18	qn		null
+5522	18	q	a	sign
+5522	18	2	l	sign
+5522	18	3	p	sign
+5522	18	4	r	sign
+5522	18	=|	e	sign
+5522	18	O	x	sign
+5522	18	=|	e	sign
+5522	18	H	n	sign
+5522	18	h	t	sign
+5522	18	o-	e	sign
+5522	18	XPO	Cristo	sign
+5522	18	X?	f	doubtful
+5522	18	|-	o	sign
+5522	18	G	b	sign
+5522	18	6	o	sign
+5522	18	h	t	sign
+5522	18	.+.	o	sign
+5522	18	1	c	sign
+5522	18	q	a	sign
+5522	18	H	n	sign
+5522	18	F	z	sign
+5522	18	=|	e	sign
+5522	18	2	l	sign
+5522	18	o-	e	sign
+5522	18	4	r	sign
+5522	18	p	e	sign
+5522	18	-o	d	sign
+5522	18	=|	e	sign
+5522	18	2	l	sign
+5522	19	JAC	conte Jacomo Piccinino	sign
+5522	19	q	a	sign
+5522	19	p_	s	sign
+5522	19	1	c	sign
+5522	19	4	r	sign
+5522	19	r	i	sign
+5522	19	h	t	sign
+5522	19	6	o	sign
+5522	19	2/	i	sign
+5522	19	H	n	sign
+5522	19	F	z	sign
+5522	19	2/	i	sign
+5522	19	X	f	sign
+5522	19	=|	e	sign
+5522	19	4	r	sign
+5522	19	x	a	sign
+5522	19	q	a	sign
+5522	19	TIB	messer Tiberto	sign
+5522	19	d#		null
+5522	19	ccs		null
+5522	19	CHE	che	sign
+5522	19	o-	e	sign
+5522	19	2	l	sign
+5522	19	JAC	conte Jacomo Piccinino	sign
+5522	19	2	l	sign
+5522	19	.+.	o	sign
+5522	19	p_	s	sign
+5522	19	.+.	o	sign
+5522	19	2	l	sign
+5522	19	r	i	sign
+5522	19	1	c	sign
+5522	19	2/	i	sign
+5522	19	h	t	sign
+5522	19	q	a	sign
+5522	19	p	e	sign
+5522	19	CHE	che	sign
+5522	19	x	a	sign
+5522	19	-o	d	sign
+5522	19	=|	e	sign
+5522	20	2p	ss	sign
+5522	20	6	o	sign
+5522	20	=|	e	sign
+5522	20	o-	e	sign
+5522	20	2	l	sign
+5522	20	h	t	sign
+5522	20	o-	e	sign
+5522	20	cs	m	sign
+5522	20	3	p	sign
+5522	20	.+.	o	sign
+5522	20	=|	e	sign
+5522	20	CHE	che	sign
+5522	20	p	e	sign
+5522	20	2p	ss	sign
+5522	20	6	o	sign
+5522	20	1	c	sign
+5522	20	4	r	sign
+5522	20	r	i	sign
+5522	20	p_	s	sign
+5522	20	h	t	sign
+5522	20	.+.	o	sign
+5522	20	X?	f	doubtful
+5522	20	6	o	sign
+5522	20	ex	non	sign
+5522	20	p_	s	sign
+5522	20	=|	e	sign
+5522	20	-o	d	sign
+5522	20	p	e	sign
+5522	20	1	c	sign
+5522	20	2/	i	sign
+5522	20	q	a	sign
+5522	20	3	p	sign
+5522	20	x	a	sign
+5522	20	4	r	sign
+5522	20	h	t	sign
+5522	20	r	i	sign
+5522	20	4	r	sign
+5522	20	=|	e	sign
+5522	20	-o	d	sign
+5522	20	V^	a	sign
+5522	21	2	l	sign
+5522	21	x	a	sign
+5522	21	cs	m	sign
+5522	21	r	i	sign
+5522	21	4	r	sign
+5522	21	q	a	sign
+5522	21	H	n	sign
+5522	21	-o	d	sign
+5522	21	.+.	o	sign
+5522	21	2	l	sign
+5522	21	q	a	sign
+5522	21	d#		null
+5522	21	ccs		null
+5522	21	cur		null
+5522	21	qn		null
+5522	21		{et che esso faza tuto quelo gli dira messer Tiberto . non saria}	clear
+5522	22		{altro che bene che la S. V. fose a parlare con Pieropolo , quale gli dira de questo fato , e che gli fosse misso}	clear
+5522	23		{silentio . a mia satisfacion ne aviso la S. V. a la quale me recomando . data ut in litteris}	clear
+5522	24		{Idem Servitor Johannes bonus}	clear
