@@ -1,10 +1,12 @@
-# Historical Cipher Decipherment Lab — Technical Report (`EXP00`–`EXP26`)
+# Historical Cipher Decipherment Lab — Technical Report (`EXP00`–`EXP27`)
 
 **Author:** Jakub Frąckiewicz · **Frozen Seed:** `20261215` · **Date:** 15 December 2026
 
 ---
 
 ## Overview
+
+**[EXP27 · Pietro Cotta's letters](docs/sforza_cotta.md) and [R5445](docs/sforza_r5445.md), 16 December 2026.** The [decoder](experiments/exp27_sforza_cotta/run.py) applies two key pages of ms. Albertoni 97 to eleven slips. Two letters survive in two encipherments each, and the copies agree at 0.937 and 0.957, against at most 0.782 and 0.789 for 200 keys with shuffled values. Both keys were identified by Andrew Beling, who also read one slip and decoded four in part; prabal-rje decoded R5445 in part. Three doubtful signs, all in R5507, and several holes and blots remain. The transcription was not repeated blind.
 
 **[EXP26 · Sforza R5581](docs/sforza_r5581.md), 16 December 2026.** The [decoder](experiments/exp26_sforza_r5581/run.py) applies the same key to both pages: 2,714 letters, 69 word signs, 45 nulls, 5 damaged signs and 14 gaps in the paper. The letter is dated the last day of February, one day before R5488. Its account of Pagnano's arrest and of the Venetian prisoners agrees with Fumi and Belotti. We found no earlier public transcription; prabal-rje had reported 54 signs of page 2 without showing them. We claim no priority over the literature.
 
@@ -24,7 +26,7 @@ The [follow-up script](experiments/exp21_wessel_dorffler/review.py) replays 75 l
 
 **Addendum, 16 December 2026.** The [R5464 pair test](docs/sforza_r5464_s07.md) uses the public CypherSolver v3 key and 3,279 tokens. The [follow-up](docs/sforza_r5464_cross_read.md) credits the November rule to CypherSolver, replays all 3,169 edited tokens and checks eight predictions for s29 across three alternate transcriptions. The earlier W80 experiment uses 3,360 tokens and remains unchanged. See also the [I/3 comparison](docs/machiavelli_i3.md) for the limits of the signature and superscript evidence.
 
-The original `EXP00`–`EXP20` pipeline is documented below. EXP21 to EXP26 have their own source lists and reproduction instructions in the linked studies.
+The original `EXP00`–`EXP20` pipeline is documented below. EXP21 to EXP27 have their own source lists and reproduction instructions in the linked studies.
 
 ## EXP00 — Archival Research & Disjoint Catalog (`experiments/exp00_research_and_target_catalog/metrics.json`)
 

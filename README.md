@@ -20,6 +20,10 @@ Independent AI-assisted research initiative
 
 ![](assets/nav-document.svg) [Sforza – R5581](docs/sforza_r5581.md) ![W trakcie badań](assets/nav-ongoing.svg)
 
+![](assets/nav-document.svg) [Sforza – Pietro Cotta, 1453](docs/sforza_cotta.md) ![W trakcie badań](assets/nav-ongoing.svg)
+
+![](assets/nav-document.svg) [Sforza – R5445](docs/sforza_r5445.md) ![W trakcie badań](assets/nav-ongoing.svg)
+
 ![](assets/nav-document.svg) [Wessel – 1771](docs/wessel_1771.md) ![W trakcie badań](assets/nav-ongoing.svg)
 
 ![](assets/nav-document.svg) [Dörffler – 1689](docs/dorffler_1689.md) ![W trakcie badań](assets/nav-ongoing.svg)
@@ -31,11 +35,11 @@ Independent AI-assisted research initiative
 ## Research reports and data
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](requirements.txt)
-[![Experiments](https://img.shields.io/badge/experiments-EXP00--EXP26-111111.svg)](REPORT.md)
+[![Experiments](https://img.shields.io/badge/experiments-EXP00--EXP27-111111.svg)](REPORT.md)
 [![Blind Benchmarks](https://img.shields.io/badge/blind%20benchmarks-7%2F9%20lang%20%C2%B7%206%2F6%20mono%2Fhomoph-1b5e20.svg)](#blind-benchmark-results-exp03)
 [![Machiavelli 1510](https://img.shields.io/badge/Machiavelli%201510-two%20partial%20decodes-8b1e3f.svg)](docs/cyphersolver_submission_machiavelli_1510.md)
 [![Wave 3 Sforza Breakthrough](https://img.shields.io/badge/Wave%203%20R5464-91.2%25%20lock%20%C2%B7%2080.7%25%20cross--LM%20%C2%B7%20%2B34%CF%83-0d3b66.svg)](#wave-3-breakthrough-over-clustered-sforza-r5464-edition-exp14exp16)
-[![Unit Tests](https://img.shields.io/badge/tests-89%2F89%20passing-2a7b6f.svg)](tests/)
+[![Unit Tests](https://img.shields.io/badge/tests-94%2F94%20passing-2a7b6f.svg)](tests/)
 [![License: MIT](https://img.shields.io/badge/code%20license-MIT-lightgrey.svg)](LICENSE)
 
 **By [Jakub Frąckiewicz](https://github.com/KubaFracek)** · *Computational cryptanalysis of 15th–19th century European archival ciphers (monoalphabetic, homophonic, null-augmented, and diplomatic nomenclators) — with negative controls and explicit transcription doubts.*
@@ -57,6 +61,10 @@ Independent AI-assisted research initiative
 **[Sforza R5488 · EXP25](docs/sforza_r5488.md)** · One page in the same key, dated 1 March, almost certainly 1472. The spy fears that the arrested Galeazzo Pagnano has named him, sends his goods to Milan and prepares to flee. Luigi Fumi knew no letter of his after 23 February. The key match, first transcription and gloss are by prabal-rje.
 
 **[Sforza R5581 · EXP26](docs/sforza_r5581.md)** · Two damaged pages in the same key, dated the last day of February, 1472 by inference. The spy tells how Galeazzo Pagnano was caught, reports Colleoni's threat to hang a traitor, and asks for a pass without his name. We found no earlier public transcription. The gaps are marked.
+
+**[Pietro Cotta's letters · EXP27](docs/sforza_cotta.md)** · Ten cipher slips from Genoa, about 1453, read through with a key that Andrew Beling found in Cremona. For four of them, R5496, R5497, R5498 and R5507, we found no earlier reading. Cotta distrusts the Doge, accuses the Florentine ambassador Niccolò Soderini of talking to a spy, and asks to be recalled. [Texts and translations](docs/sforza_cotta_texts.md).
+
+**[Sforza R5445 · EXP27](docs/sforza_r5445.md)** · A postscript by Johannes Bonus on a plan to take Castelbaldo, read through with the key page that Beling had proposed for related letters. It builds on a partial decode by prabal-rje.
 
 **R5464 follow-up, 16 December 2026.** The [comparison of transcriptions](docs/sforza_r5464_cross_read.md) supports *per li bisogni* and *per satisfare* and proposes *ma ese[n]do venvto a Milano*. The [24-pair test](docs/sforza_r5464_s07.md) evaluates a rule already recorded by CypherSolver on 7 November. The [image review](docs/sforza_r5464_review.md) confirms all 24 pairs on the scans and finds one more *t*. Other signs remain open. The earlier W80 percentages measure key stability.
 
