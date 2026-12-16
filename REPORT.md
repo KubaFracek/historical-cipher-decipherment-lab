@@ -1,4 +1,4 @@
-# Historical Cipher Decipherment Lab — Technical Report (`EXP00`–`EXP20`)
+# Historical Cipher Decipherment Lab — Technical Report (`EXP00`–`EXP21`)
 
 **Author:** Jakub Frąckiewicz · **Frozen Seed:** `20261215` · **Date:** 15 December 2026
 
@@ -6,9 +6,11 @@
 
 ## Overview
 
+**[EXP21 · Wessel and Dörffler](docs/wessel_dorffler.md), 16 December 2026.** A scan comparison and a parallel dated 11 March 1771 support *korczyńskiemi* in the Wessel letter. A Warsaw dispatch of January 1689 yields a partial German reading across images 418 and 419. The [replay](experiments/exp21_wessel_dorffler/replay.py) checks seven source hashes, measures the dot patterns and applies both published keys.
+
 **Addendum, 16 December 2026.** The [R5464 pair test](docs/sforza_r5464_s07.md) uses the public CypherSolver v3 key and 3,279 tokens. The [follow-up](docs/sforza_r5464_cross_read.md) credits the November rule to CypherSolver, replays all 3,169 edited tokens and checks eight predictions for s29 across three alternate transcriptions. The earlier W80 experiment uses 3,360 tokens and remains unchanged. See also the [I/3 comparison](docs/machiavelli_i3.md) for the limits of the signature and superscript evidence.
 
-This report documents the complete `EXP00`–`EXP20` experimental pipeline of `historical-cipher-decipherment-lab`. Every quantitative claim is directly reproducible from the committed JSON metrics in `experiments/exp0*/metrics.json` and `data/processed/`.
+The original `EXP00`–`EXP20` pipeline is documented below. EXP21 has its own source list and reproduction instructions in the linked study.
 
 ## EXP00 — Archival Research & Disjoint Catalog (`experiments/exp00_research_and_target_catalog/metrics.json`)
 
