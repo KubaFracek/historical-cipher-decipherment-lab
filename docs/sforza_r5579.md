@@ -118,7 +118,7 @@ I wish faithfully to put before Your Lordship one means of saving the reputation
 4. He employed his son Francesco as a messenger. The writer of R5579 sent a letter by *uno mio fiolo*.
 5. He sometimes signed with a simple cross. A cross stands below the text here and in [R5528](sforza_r5528.md).
 
-**His real name was probably Ambrogio Vismara.** He was a Milanese in Colleoni's service, arrested with his son Francesco and executed in April 1472. Fumi treated Vismara and Nicolò da Bologna as two men, though he asked whether this very letter was Vismara's. Bortolo Belotti (*[La vita di Bartolomeo Colleoni](https://archive.org/details/belotti-la-vita-di-bartolomeo-colleoni)*, 1923, ch. XXVII and XXX) identified them, citing Vismara's confession that he signed *Nicolo da Bologna* or sometimes made a cross (ASMi, Sezione storica, Processi, b. 40). We have not seen the trial papers. Part of the confession was obtained under torture.
+**His real name was probably Ambrogio Vismara.** He was a Milanese in Colleoni's service, arrested with his son Francesco and executed in April 1472. Fumi treated Vismara and Nicolò da Bologna as two men, though he asked whether this very letter was Vismara's. Bortolo Belotti (*[La vita di Bartolomeo Colleoni](https://archive.org/details/belotti-la-vita-di-bartolomeo-colleoni)*, 1923, ch. XXVII and XXX) identified them, citing Vismara's confession that he signed *Nicolo da Bologna* or sometimes made a cross (ASMi, Sezione storica, Processi, b. 40). A third letter in the same key, [R5488](sforza_r5488.md), fits this identification. We have not seen the trial papers. Part of the confession was obtained under torture.
 
 | Name in the letter | Person | Status |
 |---|---|---|

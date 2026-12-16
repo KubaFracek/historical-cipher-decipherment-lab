@@ -16,6 +16,8 @@ Independent AI-assisted research initiative
 
 ![](assets/nav-document.svg) [Sforza – R5579](docs/sforza_r5579.md) ![W trakcie badań](assets/nav-ongoing.svg)
 
+![](assets/nav-document.svg) [Sforza – R5488](docs/sforza_r5488.md) ![W trakcie badań](assets/nav-ongoing.svg)
+
 ![](assets/nav-document.svg) [Wessel – 1771](docs/wessel_1771.md) ![W trakcie badań](assets/nav-ongoing.svg)
 
 ![](assets/nav-document.svg) [Dörffler – 1689](docs/dorffler_1689.md) ![W trakcie badań](assets/nav-ongoing.svg)
@@ -27,11 +29,11 @@ Independent AI-assisted research initiative
 ## Research reports and data
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](requirements.txt)
-[![Experiments](https://img.shields.io/badge/experiments-EXP00--EXP24-111111.svg)](REPORT.md)
+[![Experiments](https://img.shields.io/badge/experiments-EXP00--EXP25-111111.svg)](REPORT.md)
 [![Blind Benchmarks](https://img.shields.io/badge/blind%20benchmarks-7%2F9%20lang%20%C2%B7%206%2F6%20mono%2Fhomoph-1b5e20.svg)](#blind-benchmark-results-exp03)
 [![Machiavelli 1510](https://img.shields.io/badge/Machiavelli%201510-two%20partial%20decodes-8b1e3f.svg)](docs/cyphersolver_submission_machiavelli_1510.md)
 [![Wave 3 Sforza Breakthrough](https://img.shields.io/badge/Wave%203%20R5464-91.2%25%20lock%20%C2%B7%2080.7%25%20cross--LM%20%C2%B7%20%2B34%CF%83-0d3b66.svg)](#wave-3-breakthrough-over-clustered-sforza-r5464-edition-exp14exp16)
-[![Unit Tests](https://img.shields.io/badge/tests-83%2F83%20passing-2a7b6f.svg)](tests/)
+[![Unit Tests](https://img.shields.io/badge/tests-86%2F86%20passing-2a7b6f.svg)](tests/)
 [![License: MIT](https://img.shields.io/badge/code%20license-MIT-lightgrey.svg)](LICENSE)
 
 **By [Jakub Frąckiewicz](https://github.com/KubaFracek)** · *Computational cryptanalysis of 15th–19th century European archival ciphers (monoalphabetic, homophonic, null-augmented, and diplomatic nomenclators) — with negative controls and explicit transcription doubts.*
@@ -49,6 +51,8 @@ Independent AI-assisted research initiative
 **[Sforza R5528 · EXP23](docs/sforza_r5528.md)** · A letter of 21 August 1471 (year inferred) by the same spy as R5579, read with the archive's key sheet; one sign stays open. The Duke of Modena is dying, and Bartolomeo Colleoni urges Venice to let him attack. The key match, first transcription and partial gloss are by prabal-rje.
 
 **[Sforza R5579 · EXP24](docs/sforza_r5579.md)** · Two pages read with the same key. A spy signing as Nicolò da Bologna, probably Ambrogio Vismara, writes to the Duke of Milan on 19 February 1472 about the duel with Colleoni. The Sforza chancery deciphered the letter at the time and Luigi Fumi summarised it in 1912; the modern key match and first transcription are by prabal-rje.
+
+**[Sforza R5488 · EXP25](docs/sforza_r5488.md)** · One page in the same key, dated 1 March, almost certainly 1472. The spy fears that the arrested Galeazzo Pagnano has named him, sends his goods to Milan and prepares to flee. Luigi Fumi knew no letter of his after 23 February. The key match, first transcription and gloss are by prabal-rje.
 
 **R5464 follow-up, 16 December 2026.** The [comparison of transcriptions](docs/sforza_r5464_cross_read.md) supports *per li bisogni* and *per satisfare* and proposes *ma ese[n]do venvto a Milano*. The [24-pair test](docs/sforza_r5464_s07.md) evaluates a rule already recorded by CypherSolver on 7 November. The [image review](docs/sforza_r5464_review.md) confirms all 24 pairs on the scans and finds one more *t*. Other signs remain open. The earlier W80 percentages measure key stability.
 
