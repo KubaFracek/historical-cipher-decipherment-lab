@@ -4,7 +4,7 @@
 
 The December key and the November corrections answer different questions. Combining them recovers *scrivere* and *pvblico* directly in the older transcription. A separate test with three alternate segmentations supports *per li bisogni* and *per satisfare* without supplying letters from the edited Italian. There is also a possible new division of words before *a Milano* on the second page.
 
-No image was inspected here. All locations refer to detected rows and tokens, numbered from one, in the [December input](https://github.com/dbourdeau/cyphersolver/blob/08ef4d3ac094b30ce81751003821fc63246aa657/targets/sforza1597/ctts/r5464_best/tokens_s37split.txt). Row numbers survive deletions. The [December edition](https://github.com/dbourdeau/cyphersolver/blob/08ef4d3ac094b30ce81751003821fc63246aa657/targets/sforza1597/r5464_reading.md) remains the basis for comparison. No change to its 72% figure is proposed.
+The later [image review](sforza_r5464_review.md) supports *n* at L75.24 by eye and shows that L50 is the archival stamp. No image was inspected here. All locations refer to detected rows and tokens, numbered from one, in the [December input](https://github.com/dbourdeau/cyphersolver/blob/08ef4d3ac094b30ce81751003821fc63246aa657/targets/sforza1597/ctts/r5464_best/tokens_s37split.txt). Row numbers survive deletions. The [December edition](https://github.com/dbourdeau/cyphersolver/blob/08ef4d3ac094b30ce81751003821fc63246aa657/targets/sforza1597/r5464_reading.md) remains the basis for comparison. No change to its 72% figure is proposed.
 
 ## A possible reading before Milan, L75–76
 

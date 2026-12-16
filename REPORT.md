@@ -12,6 +12,8 @@
 
 The [follow-up script](experiments/exp21_wessel_dorffler/review.py) replays 75 lines with the published key and records 28 proposed changes in the transcription. See the [six articles in modern Polish](docs/wessel_1771.md) and [Dörffler’s cipher groups](docs/dorffler_1689.md) for the April parallels and the alternatives at the binding.
 
+**R5464 image review, 16 December 2026.** The [comparison with the scans](docs/sforza_r5464_review.md) confirms 24 pairs of `s07` + `s15` as *t*. A first similarity test also accepted 70 of 75 false pairs and was replaced by a narrower one, which accepts 24 of 24 and 1 of 75. That one is a further *t*.
+
 **Addendum, 16 December 2026.** The [R5464 pair test](docs/sforza_r5464_s07.md) uses the public CypherSolver v3 key and 3,279 tokens. The [follow-up](docs/sforza_r5464_cross_read.md) credits the November rule to CypherSolver, replays all 3,169 edited tokens and checks eight predictions for s29 across three alternate transcriptions. The earlier W80 experiment uses 3,360 tokens and remains unchanged. See also the [I/3 comparison](docs/machiavelli_i3.md) for the limits of the signature and superscript evidence.
 
 The original `EXP00`–`EXP20` pipeline is documented below. EXP21 and EXP22 have their own source lists and reproduction instructions in the linked studies.

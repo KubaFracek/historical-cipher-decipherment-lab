@@ -2,6 +2,8 @@
 
 **ASMi, Carteggio Sforzesco, cart. 1597, no. 164 · DECODE R5464 · 16 December 2026 · Provisional**
 
+**Update, 16 December 2026.** The [image review](sforza_r5464_review.md) confirms all 24 pairs and adds one *t* at L41.06. The text below was written before the scans were available.
+
 In the [CypherSolver reading](https://github.com/dbourdeau/cyphersolver/blob/08ef4d3ac094b30ce81751003821fc63246aa657/targets/sforza1597/r5464_reading.md), the cluster `s07` has the default value *m*. The editors supply *t* in several places. **Priority correction.** CypherSolver's [7 November script](https://github.com/dbourdeau/cyphersolver/blob/08ef4d3ac094b30ce81751003821fc63246aa657/targets/sforza1597/token_rules.py) already implements the rule. We initially overlooked it. Our [replay of the November edits](sforza_r5464_cross_read.md) accounts for all 24 sites and the earlier correction of *scri.ere* on L04. Here we test the rule on the later v3 transcription. **Read `s07` as t if the next token in the same detected row is `s15`. Keep m elsewhere.** Leave `s15` silent and retain every other v3 value. This changes 24 of 101 sites across 21 rows. It leaves the 51 other occurrences of `s15` alone, including the unresolved *scri.ere* on L04.
 
 The test uses the transcription and the public bounding boxes. We have not inspected the restricted images. The first question for someone with access is whether the two boxes together cover one sign. An adjacent mark or a transcription artefact could also explain the association. Please compare both the paired and the single forms before changing the key. We retain the project's partial status and make no new word count.
