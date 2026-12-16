@@ -1,10 +1,12 @@
-# Historical Cipher Decipherment Lab — Technical Report (`EXP00`–`EXP25`)
+# Historical Cipher Decipherment Lab — Technical Report (`EXP00`–`EXP26`)
 
 **Author:** Jakub Frąckiewicz · **Frozen Seed:** `20261215` · **Date:** 15 December 2026
 
 ---
 
 ## Overview
+
+**[EXP26 · Sforza R5581](docs/sforza_r5581.md), 16 December 2026.** The [decoder](experiments/exp26_sforza_r5581/run.py) applies the same key to both pages: 2,714 letters, 69 word signs, 45 nulls, 5 damaged signs and 14 gaps in the paper. The letter is dated the last day of February, one day before R5488. Its account of Pagnano's arrest and of the Venetian prisoners agrees with Fumi and Belotti. We found no earlier public transcription and claim no priority over the literature.
 
 **[EXP25 · Sforza R5488](docs/sforza_r5488.md), 16 December 2026.** The [decoder](experiments/exp25_sforza_r5488/run.py) applies the same key to 1,341 signs, all with a value. The letter of 1 March names Galeazzo Pagnano, arrested on 25 February 1472, and Carlo Visconti, who tried to free him. It is a week later than the last letter of the spy Nicolò da Bologna known to Fumi.
 
@@ -22,7 +24,7 @@ The [follow-up script](experiments/exp21_wessel_dorffler/review.py) replays 75 l
 
 **Addendum, 16 December 2026.** The [R5464 pair test](docs/sforza_r5464_s07.md) uses the public CypherSolver v3 key and 3,279 tokens. The [follow-up](docs/sforza_r5464_cross_read.md) credits the November rule to CypherSolver, replays all 3,169 edited tokens and checks eight predictions for s29 across three alternate transcriptions. The earlier W80 experiment uses 3,360 tokens and remains unchanged. See also the [I/3 comparison](docs/machiavelli_i3.md) for the limits of the signature and superscript evidence.
 
-The original `EXP00`–`EXP20` pipeline is documented below. EXP21 to EXP25 have their own source lists and reproduction instructions in the linked studies.
+The original `EXP00`–`EXP20` pipeline is documented below. EXP21 to EXP26 have their own source lists and reproduction instructions in the linked studies.
 
 ## EXP00 — Archival Research & Disjoint Catalog (`experiments/exp00_research_and_target_catalog/metrics.json`)
 

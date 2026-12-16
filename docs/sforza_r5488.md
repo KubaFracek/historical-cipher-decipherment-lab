@@ -84,7 +84,7 @@ As for me, my lord, I have decided to send cautiously to Milan what I can of my 
 
 **The writer is the spy who signed himself Nicolò da Bologna.** The key sheet carries that name, and a cross stands below the text. His letter of 23 February 1472, cited by Fumi, also concerns Pagnano.
 
-**This letter appears to be later than his last known one.** Fumi took the letter of 23 February as the spy's last, after which “non se ne sa più nulla”. R5488 is dated seven days later. We found no mention of it in Fumi or Belotti, but have not searched the later literature, including Cerioni (1970).
+**This letter appears to be later than his last known one.** Fumi took the letter of 23 February as the spy's last, after which “non se ne sa più nulla”. R5488 is dated seven days later, and [R5581](sforza_r5581.md), in the same key, one day before it. We found no mention of it in Fumi or Belotti, but have not searched the later literature, including Cerioni (1970).
 
 **The end of the story fits Belotti's identification.** Belotti held that Nicolò da Bologna was Ambrogio Vismara, a Milanese in Colleoni's service. Vismara was betrayed by Pagnano, confessed in the first days of March, and was executed with his son in April 1472. In this letter the spy fears exactly what Pagnano then did, and the place where he sends his goods is Milan. This supports the identification but does not prove it.
 
