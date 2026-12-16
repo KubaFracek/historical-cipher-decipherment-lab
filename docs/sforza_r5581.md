@@ -6,7 +6,7 @@ The spy Nicolò da Bologna writes to the Duke of Milan from the circle of the co
 
 The letter is dated *die ultima februarii*. The year is 1472 by inference, a leap year, so the date is 29 February, one day before R5488.
 
-Two pages in cipher survive, with a large hole at the foot of the sheet and damage at the left edge. We found no public transcription or decode of this record. The key is the archive's own sheet, DECODE R5347, whose match to this group of letters was published by [prabal-rje](https://github.com/prabal-rje/branicki-1757/tree/main/sforza-160-records). We do not claim to be the first to read the letter: the Sforza chancery could read it, and we have not searched all the later literature.
+Two pages in cipher survive, with a large hole at the foot of the sheet and damage at the left edge. We found no public transcription or decode of this record. In November 2026 prabal-rje [reported](https://github.com/prabal-rje/branicki-1757/blob/main/sforza-160-records/README.md) that the key sheet gave 54 signs on page 2, too few to be sure, and did not show them. The key is the archive's own sheet, DECODE R5347, whose match to this group of letters was published by [prabal-rje](https://github.com/prabal-rje/branicki-1757/tree/main/sforza-160-records). We do not claim to be the first to read the letter: the Sforza chancery could read it, and we have not searched all the later literature.
 
 ## Text
 

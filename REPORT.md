@@ -6,7 +6,7 @@
 
 ## Overview
 
-**[EXP26 · Sforza R5581](docs/sforza_r5581.md), 16 December 2026.** The [decoder](experiments/exp26_sforza_r5581/run.py) applies the same key to both pages: 2,714 letters, 69 word signs, 45 nulls, 5 damaged signs and 14 gaps in the paper. The letter is dated the last day of February, one day before R5488. Its account of Pagnano's arrest and of the Venetian prisoners agrees with Fumi and Belotti. We found no earlier public transcription and claim no priority over the literature.
+**[EXP26 · Sforza R5581](docs/sforza_r5581.md), 16 December 2026.** The [decoder](experiments/exp26_sforza_r5581/run.py) applies the same key to both pages: 2,714 letters, 69 word signs, 45 nulls, 5 damaged signs and 14 gaps in the paper. The letter is dated the last day of February, one day before R5488. Its account of Pagnano's arrest and of the Venetian prisoners agrees with Fumi and Belotti. We found no earlier public transcription; prabal-rje had reported 54 signs of page 2 without showing them. We claim no priority over the literature.
 
 **[EXP25 · Sforza R5488](docs/sforza_r5488.md), 16 December 2026.** The [decoder](experiments/exp25_sforza_r5488/run.py) applies the same key to 1,341 signs, all with a value. The letter of 1 March names Galeazzo Pagnano, arrested on 25 February 1472, and Carlo Visconti, who tried to free him. It is a week later than the last letter of the spy Nicolò da Bologna known to Fumi.
 
