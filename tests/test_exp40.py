@@ -30,3 +30,8 @@ def test_adjudication_table():
     rows = list(csv.DictReader(open(HERE / "adjudication_r5528.tsv", encoding="utf8"), delimiter="\t"))
     assert rows and all(r["verdict"] in {"ours", "both open", "same sign", "same letter"} for r in rows)
     assert sum(r["verdict"] == "both open" for r in rows) == 1
+
+
+def test_adjudication_r5579():
+    rows = list(csv.DictReader(open(HERE / "adjudication_r5579.tsv", encoding="utf8"), delimiter="\t"))
+    assert rows and all(r["verdict"] in {"ours", "ours by sense", "same sign"} for r in rows)

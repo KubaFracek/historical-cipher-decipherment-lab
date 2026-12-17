@@ -37,7 +37,7 @@ So in R5528, 730 of our 784 signs are the same sign in an independent reader's l
 
 ## R5579 and R5488: what is left
 
-The class differences above were checked on a sample of places on each page. The isolated places listed by `run.py` have not yet all been looked at on the images: 27 in R5579 p. 1, 22 in p. 2 and 49 in R5488. Until they have, these two letters stay as they are: complete readings from one reader's sign lists, now backed by an independent transcription that gives the same sign as ours at 88–93% of places before any class is merged.
+The class differences above were checked on a sample of places on each page. On page 1 of R5579, the places where his sign stands against ours were looked at on the image ([`adjudication_r5579.tsv`](../experiments/exp40_sforza_second_check/adjudication_r5579.tsv)). All support our reading. One of them, *compositione* in row 33, is supported by sense: the h and the cross are written in one movement. One more thing came to light: in row 20 the writer added the *u* of *augumento* above the line, and his list leaves it out. The places where he left a sign open on that page, and the isolated places of page 2 (22) and of R5488 (49), have not yet all been looked at. Until they have, these two letters stay as they are: complete readings from one reader's sign lists, now backed by an independent transcription that gives the same sign as ours at 88–93% of places before any class is merged.
 
 ## Credits
 
