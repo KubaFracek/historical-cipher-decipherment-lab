@@ -1,0 +1,519 @@
+record	row	sign	value	kind
+5462	1		{Rm Signori mi}	clear
+5462	1	/		null
+5462	1	fl?	l	doubtful
+5462	1	do	i	sign
+5462	1	2e	o	sign
+5462	1	/		null
+5462	1	ttt	u	sign
+5462	1	dp	e	sign
+5462	1	da	d	sign
+5462	1	2e	o	sign
+5462	1	/		null
+5462	1	de	h	sign
+5462	1	dp	e	sign
+5462	1	/		null
+5462	1	dd	c	sign
+5462	1	2e	o	sign
+5462	1	4	m	sign
+5462	1	2i	p	sign
+5462	1	dp	e	sign
+5462	1	2o	n	sign
+5462	1	da	d	sign
+5462	1	2e	o	sign
+5462	1	/		null
+5462	1	dd	c	sign
+5462	1	de	h	sign
+5462	1	do	i	sign
+5462	1	bt	a	sign
+5462	1	2	r	sign
+5462	1	bt	a	sign
+5462	1	4	m	sign
+5462	1	dp	e	sign
+5462	1	2o	n	sign
+5462	1	tt	t	sign
+5462	1	dp	e	sign
+5462	1	/		null
+5462	1	8	che	sign
+5462	2	d6	b	sign
+5462	2	do	i	sign
+5462	2	to	s	sign
+5462	2	2e	o	sign
+5462	2	du	g	sign
+5462	2	2o	n	sign
+5462	2	bt	a	sign
+5462	2	/		null
+5462	2	tp	s	sign
+5462	2	2e	o	sign
+5462	2	tp	s	sign
+5462	2	tt	t	sign
+5462	2	dp	e	sign
+5462	2	2o	n	sign
+5462	2	do	i	sign
+5462	2	2	r	sign
+5462	2	dp	e	sign
+5462	2	/		null
+5462	2	2i	p	sign
+5462	2	do	i	sign
+5462	2	ttt	u	sign
+5462	2	/		null
+5462	2	dd	c	sign
+5462	2	bt	a	sign
+5462	2	2	r	sign
+5462	2	bt	a	sign
+5462	2	/		null
+5462	2	24	l	sign
+5462	2	bt	a	sign
+5462	2	/		null
+5462	2	2i	p	sign
+5462	2	bt	a	sign
+5462	2	dd	c	sign
+5462	2	dp	e	sign
+5462	2	/		null
+5462	2	2i	p	sign
+5462	2	dp	e	sign
+5462	2	2	r	sign
+5462	3	d6	b	sign
+5462	3	dp	e	sign
+5462	3	2o	n	sign
+5462	3	dp	e	sign
+5462	3	/		null
+5462	3	dp	e	sign
+5462	3	tt	t	sign
+5462	3	/		null
+5462	3	ttt	u	sign
+5462	3	tt	t	sign
+5462	3	do	i	sign
+5462	3	24	l	sign
+5462	3	do	i	sign
+5462	3	tt	t	sign
+5462	3	bt	a	sign
+5462	3	/		null
+5462	3	da	d	sign
+5462	3	dp	e	sign
+5462	3	24	l	sign
+5462	3	/		null
+5462	3	Li	[Li]	sign
+5462	3	/		null
+5462	3	2a	qu	sign
+5462	3	bt	a	sign
+5462	3	24	l	sign
+5462	3	dp	e	sign
+5462	3	/		null
+5462	3	de	h	sign
+5462	3	bt	a	sign
+5462	3	/		null
+5462	3	da	d	sign
+5462	3	dp	e	sign
+5462	3	/		null
+5462	3	d6	b	sign
+5462	3	do	i	sign
+5462	3	to	s	sign
+5462	3	2e	o	sign
+5462	4	du	g	sign
+5462	4	2o	n	sign
+5462	4	2e	o	sign
+5462	4	/		null
+5462	4	du	g	sign
+5462	4	2	r	sign
+5462	4	bt	a	sign
+5462	4	2o	n	sign
+5462	4	da	d	sign
+5462	4	bt	a	sign
+5462	4	4	m	sign
+5462	4	dp	e	sign
+5462	4	2o	n	sign
+5462	4	tt	t	sign
+5462	4	2e	o	sign
+5462	4	/		null
+5462	4	da	d	sign
+5462	4	dp	e	sign
+5462	4	24	l	sign
+5462	4	/		null
+5462	4	di	f	sign
+5462	4	bt	a	sign
+5462	4	ttt	u	sign
+5462	4	2e	o	sign
+5462	4	2	r	sign
+5462	4	dp	e	sign
+5462	4	/		null
+5462	4	da	d	sign
+5462	4	dp	e	sign
+5462	4	/		null
+5462	4	24	l	sign
+5462	4	do	i	sign
+5462	4	/		null
+5462	4	Lt	[Lt]	sign
+5462	4	/		null
+5462	4	2i	p	sign
+5462	4	dp	e	sign
+5462	4	2	r	sign
+5462	5	de	h	sign
+5462	5	bt	a	sign
+5462	5	ttt	u	sign
+5462	5	dp	e	sign
+5462	5	2	r	sign
+5462	5	dp	e	sign
+5462	5	/		null
+5462	5	24	l	sign
+5462	5	bt	a	sign
+5462	5	/		null
+5462	5	du	g	sign
+5462	5	dp	e	sign
+5462	5	2o	n	sign
+5462	5	tt	t	sign
+5462	5	dp	e	sign
+5462	5	/		null
+5462	5	tp	s	sign
+5462	5	ttt	u	sign
+5462	5	bt	a	sign
+5462	5	/		null
+5462	5	dd	c	sign
+5462	5	2e	o	sign
+5462	5	2o	n	sign
+5462	5	tt	t	sign
+5462	5	x	r	sign
+5462	5	bt	a	sign
+5462	5	/		null
+5462	5	24	l	sign
+5462	5	2e	o	sign
+5462	5	/		null
+5462	5	Le	[Le]	sign
+5462	5	/		null
+5462	5	dp	e	sign
+5462	5	tt	t	sign
+5462	5	do	i	sign
+5462	5	da	d	sign
+5462	5	dp	e	sign
+5462	5	2e	o	sign
+5462	6	ttt	u	sign
+5462	6	dp	e	sign
+5462	6	da	d	sign
+5462	6	2e	o	sign
+5462	6	/		null
+5462	6	8	che	sign
+5462	6	/		null
+5462	6	2e	o	sign
+5462	6	2i3	p	sign
+5462	6	2e	o	sign
+5462	6	zi_	r	sign
+5462	6	tt	t	sign
+5462	6	dp	e	sign
+5462	6	tt	t	sign
+5462	6	/		null
+5462	6		{bibere calicem}	clear
+5462	6	/		null
+5462	6	dp	e	sign
+5462	6	tt	t	sign
+5462	6	/		null
+5462	6	de	h	sign
+5462	6	ttt	u	sign
+5462	6	dp	e	sign
+5462	6	2	r	sign
+5462	6	dp	e	sign
+5462	6	/		null
+5462	6	2i	p	sign
+5462	6	bt	a	sign
+5462	6	tt	t	sign
+5462	6	do	i	sign
+5462	6	dp	e	sign
+5462	6	2o	n	sign
+5462	7	tt	t	sign
+5462	7	do	i	sign
+5462	7	bt	a	sign
+5462	7	/		null
+5462	7	de	h	sign
+5462	7	dp	e	sign
+5462	7	/		null
+5462	7	dd	c	sign
+5462	7	2e	o	sign
+5462	7	6a	s	sign
+5462	7	do	i	sign
+5462	7	/		null
+5462	7	dd	c	sign
+5462	7	2e	o	sign
+5462	7	4	m	sign
+5462	7	2i	p	sign
+5462	7	dp	e	sign
+5462	7	2o	n	sign
+5462	7	da	d	sign
+5462	7	2e	o	sign
+5462	7	/		null
+5462	7	dd	c	sign
+5462	7	de	h	sign
+5462	7	do	i	sign
+5462	7	bt	a	sign
+5462	7	2	r	sign
+5462	7	bt	a	sign
+5462	7	4	m	sign
+5462	7	dp	e	sign
+5462	7	2o	n	sign
+5462	7	tt	t	sign
+5462	7	dp	e	sign
+5462	7	/		null
+5462	7	8	che	sign
+5462	7	/		null
+5462	7	24	l	sign
+5462	7	bt	a	sign
+5462	8	dd	c	sign
+5462	8	2e	o	sign
+5462	8	6a	s	sign
+5462	8	bt	a	sign
+5462	8	/		null
+5462	8	tp	s	sign
+5462	8	dp	e	sign
+5462	8	/		null
+5462	8	de	h	sign
+5462	8	bt	a	sign
+5462	8	ttt	u	sign
+5462	8	dp	e	sign
+5462	8	x	r	sign
+5462	8	bt	a	sign
+5462	8	/		null
+5462	8	de	h	sign
+5462	8	bt	a	sign
+5462	8	tt	t	sign
+5462	8	dp	e	sign
+5462	8	2	r	sign
+5462	8	4	m	sign
+5462	8	do	i	sign
+5462	8	2o	n	sign
+5462	8	bt	a	sign
+5462	8	2	r	sign
+5462	8	dp	e	sign
+5462	8	/		null
+5462	8	dd	c	sign
+5462	8	2e	o	sign
+5462	8	4	m	sign
+5462	8	2e	o	sign
+5462	8	/		null
+5462	8	do	i	sign
+5462	8	2o	n	sign
+5462	9	2a	qu	sign
+5462	9	dp	e	sign
+5462	9	24	l	sign
+5462	9	bt	a	sign
+5462	9	/		null
+5462	9	tp	s	sign
+5462	9	2e	o	sign
+5462	9	4	m	sign
+5462	9	bt	a	sign
+5462	9	/		null
+5462	9	da	d	sign
+5462	9	dp	e	sign
+5462	9	/		null
+5462	9	24	l	sign
+5462	9	do	i	sign
+5462	9	/		null
+5462	9	tt	t	sign
+5462	9	2	r	sign
+5462	9	dp	e	sign
+5462	9	2o	n	sign
+5462	9	tt	t	sign
+5462	9	bt	a	sign
+5462	9	4	m	sign
+5462	9	do	i	sign
+5462	9	fl	l	sign
+5462	9	bt	a	sign
+5462	9	/		null
+5462	9	di	f	sign
+5462	9	24	l	sign
+5462	9	2e	o	sign
+5462	9	2	r	sign
+5462	9	do	i	sign
+5462	9	2o	n	sign
+5462	9	do	i	sign
+5462	9	/		null
+5462	9	da	d	sign
+5462	9	bt	a	sign
+5462	10	2	r	sign
+5462	10	dp	e	sign
+5462	10	2o	n	sign
+5462	10	2e	o	sign
+5462	10	/		null
+5462	10	dp	e	sign
+5462	10	tt	t	sign
+5462	10	/		null
+5462	10	2o	n	sign
+5462	10	dp	e	sign
+5462	10	24	l	sign
+5462	10	/		null
+5462	10	4	m	sign
+5462	10	do	i	sign
+5462	10	2e	o	sign
+5462	10	/		null
+5462	10	ttt	u	sign
+5462	10	dp	e	sign
+5462	10	da	d	sign
+5462	10	dp	e	sign
+5462	10	2	r	sign
+5462	10	dp	e	sign
+5462	10	/		null
+5462	10	du	g	sign
+5462	10	do	i	sign
+5462	10	bt	a	sign
+5462	10	/		null
+5462	10	4	m	sign
+5462	10	2e	o	sign
+5462	10	2o	n	sign
+5462	10	tp	s	sign
+5462	10	do	i	sign
+5462	11	du	g	sign
+5462	11	2e	o	sign
+5462	11	2	r	sign
+5462	11	dp	e	sign
+5462	11	/		null
+5462	11	da	d	sign
+5462	11	dp	e	sign
+5462	11	/		null
+5462	11	d6	b	sign
+5462	11	2	r	sign
+5462	11	2e	o	sign
+5462	11	6a	s	sign
+5462	11	bt	a	sign
+5462	11	/		null
+5462	11	dd	c	sign
+5462	11	2	r	sign
+5462	11	dp	e	sign
+5462	11	da	d	sign
+5462	11	2e	o	sign
+5462	11	/		null
+5462	11	2o	n	sign
+5462	11	dp	e	sign
+5462	11	/		null
+5462	11	de	h	sign
+5462	11	d6	b	sign
+5462	11	do	i	sign
+5462	11	bt	a	sign
+5462	11	/		null
+5462	11	da	d	sign
+5462	11	bt	a	sign
+5462	11	tt	t	sign
+5462	11	2e	o	sign
+5462	12	tp	s	sign
+5462	12	2i	p	sign
+5462	12	dp	e	sign
+5462	12	2	r	sign
+5462	12	bt	a	sign
+5462	12	2o	n	sign
+5462	12	te	z	sign
+5462	12	bt	a	sign
+5462	13	24	l	sign
+5462	13	2e	o	sign
+5462	13	/		null
+5462	13	2i	p	sign
+5462	13	2	r	sign
+5462	13	do	i	sign
+5462	13	2o	n	sign
+5462	13	dd	c	sign
+5462	13	do	i	sign
+5462	13	2i	p	sign
+5462	13	2e	o	sign
+5462	13	/		null
+5462	13	da	d	sign
+5462	13	dp	e	sign
+5462	13	/		null
+5462	13	24	l	sign
+5462	13	2e	o	sign
+5462	13	x	r	sign
+5462	13	dp	e	sign
+5462	13	2o	n	sign
+5462	13	du	g	sign
+5462	13	do	i	sign
+5462	13	bt	a	sign
+5462	13	/		null
+5462	13	tp	s	sign
+5462	13	dp	e	sign
+5462	13	/		null
+5462	13	24	l	sign
+5462	13	dp	e	sign
+5462	13	ttt	u	sign
+5462	13	bt	a	sign
+5462	13	tt	t	sign
+5462	13	2e	o	sign
+5462	13	/		null
+5462	13	da	d	sign
+5462	13	bt	a	sign
+5462	14	d6	b	sign
+5462	14	bt	a	sign
+5462	14	tp	s	sign
+5462	14	do	i	sign
+5462	14	24	l	sign
+5462	14	dp	e	sign
+5462	14	bt	a	sign
+5462	14	/		null
+5462	14	dd	c	sign
+5462	14	2e	o	sign
+5462	14	2o	n	sign
+5462	14	/		null
+5462	14	tp	s	sign
+5462	14	dp	e	sign
+5462	14	tp	s	sign
+5462	14	4	m	sign
+5462	14	do	i	sign
+5462	14	fl	l	sign
+5462	14	do	i	sign
+5462	14	bt	a	sign
+5462	14	/		null
+5462	14	2i	p	sign
+5462	14	dp	e	sign
+5462	14	2	r	sign
+5462	14	tp	s	sign
+5462	14	2e	o	sign
+5462	14	2o	n	sign
+5462	14	dp	e	sign
+5462	14	/		null
+5462	14	2i	p	sign
+5462	14	dp	e	sign
+5462	14	2	r	sign
+5462	14	/		null
+5462	14	bt	a	sign
+5462	14	2o	n	sign
+5462	14	da	d	sign
+5462	14	bt	a	sign
+5462	14	2	r	sign
+5462	14	dp	e	sign
+5462	15	dd	c	sign
+5462	15	2e	o	sign
+5462	15	2o	n	sign
+5462	15	tt	t	sign
+5462	15	x	r	sign
+5462	15	bt	a	sign
+5462	15	/		null
+5462	15	24	l	sign
+5462	15	2e	o	sign
+5462	15	/		null
+5462	15	Li	[Li]	sign
+5462	15	/		null
+5462	15	de	h	sign
+5462	15	dp	e	sign
+5462	15	/		null
+5462	15	tp	s	sign
+5462	15	dp	e	sign
+5462	15	x	r	sign
+5462	15	bt	a	sign
+5462	15	/		null
+5462	15	ttt	u	sign
+5462	15	2o	n	sign
+5462	15	bt	a	sign
+5462	15	/		null
+5462	15	4	m	sign
+5462	15	2e	o	sign
+5462	15	tp	s	sign
+5462	15	dd	c	sign
+5462	15	bt	a	sign
+5462	15	tp	s	sign
+5462	15	2e	o	sign
+5462	15	2i	p	sign
+5462	15	x	r	sign
+5462	15	bt	a	sign
+5462	15	/		null
+5462	15	ttt	u	sign
+5462	15	2i?	p	doubtful
+5462	15	2e	o	sign
+5462	16	tt	t	sign
+5462	16	do	i	sign
+5462	16	4	m	sign
+5462	16	2e	o	sign
+5462	16	2o	n	sign
+5462	16	dp	e	sign
