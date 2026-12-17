@@ -1,0 +1,13 @@
+# R5577 (ASMi, Carteggio Sforzesco cart. 1598, no. 103; DECODE R5577): read from the DECODE scan, 17 Dec 2026. Numbers are the manuscript rows.
+# The slip of accounts below the letter on the same scan is not in cipher and is not transcribed here.
+1 q pp y a 8 o+ 7 o+ X rr p q x X c 9 3 k p c t+ 3 x tt m o+ 9 m tt x c 5 k rr S m rb pp tt x 3 c a q 7 5 v rr k pp 9 7 rb 8 tt v o+ xrb
+2 tt 7 o+ k mb o+ rb k c 9 x q v nb m 3 pp o+ 9 v x pp 9 k q+ o+ v a 7 c 9 X t+ ff 5 rr 3 m tt rr x c xrb q v k x c p q mb
+3 nb ff q x o+ 9 ff 8 nb 3 p c k 3 xrb x c t+ 7 q m tt 9 8 q pp t+ k o+ z x o+ 7 m c rb pp z k q m c y a X c m mb k
+4 5 tt X a 8 mb o+ rb 8 o+ q p 3 pp c x c m 9 pp 3 x 8 c rr 7 rb v tt p 3 mb k o+ 7 o+ c x a xrb c m t+ v 5 rb p o+ q p 3 m
+5 tt v rr S m tt x o+ 7 o+ 5 v S k tt rr 3 v t+ 9 xrb tt t+ pp tt 7 o+ k o+ 5 v rb mb 3 8 5 ff q+ c X 9 m mb 7 p o+ q x 3 7 y a m
+6 tt 9 k tt m t+ 9 x rb + 3 pp 8 5 7 c 9 m 3 6 w 3 8 t+ m 3 xrb + tt m 3 5 p 3 x c x nb m q x rb X nb v o+ mb 9 k c 7 nb ff
+7 rr v 7 9 k 3 o+ m 3 xrb rr S pp rr 7 tt mb S k t+ 3 k rb y tt 7 8 rb m tt x 3 c 5 q k 5 mb rr 7 v k + mb tt 7 q+ o+ k q x
+8 q 5 rr X 9 mb y a X 3 8 o+ 9 p t+ m 3 pp d t+ x q v 3 m rr pp 3 9 v rb x mb tt 9 3 x rr 9 ff + mb tt k q+ o+ mb 5 7 q+ c v
+9 X 9 m t+ 3 pp q+ X 3 x rb p q 7 o+ 8 pp 9 m c tt v q+ o+ 7 3 m rr S pp mb 7 o+ x tt v 8 tt m 3 a ff 9 7 pp y 5 8 o+ q 7 o+ k o+ tt x
+10 t+ 7 q m tt w 6 tt x 8 q 7 q+ o+ mb rb 7 q k ff o+ 9 m o+ q 7 x tt m 3 pp + 7 o+ tt m 3 5 v q xrb 3 m q pp tt a x mb c
+11 5 tt 9 3 v tt v rb x tt mb q+ o+ 7 3 ff m tt 8 3 z x o+ x q v x q m rr v rb k tt x t+ 9 v rb k ff 5 c v mb pp 9 rr x 9 m 3 X

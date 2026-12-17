@@ -6,10 +6,10 @@
 5 qb 8 rb v q+ c mb 7 q v c X 3 rr v a pp tt rr S k rb 8 o+ q X 9 k t+ m 3 tt x o+ 9 v 3 pp q ff y 5 X tt v tt q X v o+
 6 q m tt mb q m 3 v 7 pp 9 m d t+ pp rr 9 x 9 v 7 o+ m q ff rr 7 tt pp o+ k 5 m rb 8 tt pp t+ a 3 x c tt v q+ o+ 7 3 t+ 8 3 x tt pp
 7 q v t+ 3 m o+ q pp 3 x p c rr 5 o+ t+ p 3 9 ff 9 k rr a rb rb m tt pp 3 c a q 7 a v xrb 8 q a m 3 9 v 9 pp rr S m
-8 tt a X tt v q+ o+ 7 3 v p m c nb X rr ff 7 t+ c v q+ 8 3 pp t+ m 3 9 7 rb 8 d ff o+ k m c y a X c x v o+ 9 m o+ q x 9 pp
+8 tt a X tt v q+ o+ 7 3 v p m c nb X rr ff 7 + c v q+ 8 3 pp t+ m 3 9 7 rb 8 d ff o+ k m c y a X c x v o+ 9 m o+ q x 9 pp
 9 rb t+ 8 3 m c x rr 7 tt m q x rr 7 3 tt v rr X mb o+ c v t+ 3 mb rb ff rb k a v rb m o+ 9 ff q x v rb t+ 7 3 9 X o+
 10 9 v X rr S ff 8 rr p q X o+ xrb 8 nb v 3 m o+ z X 9 3 7 5 X v c m rr 7 tt pp rb 7 c 9 xrb ff o+ 5 mb o 5 t+ X 9 m o+ k o+
 11 o+ m tt rr 3 v a 7 8 c 9 3 xrb x tt m o+ q xrb c X o+ v rr 7 q m rb k rr 7 rb k x v c y a p c pp 8 o+ rr S 7 X a mb tt 8 v
-12 q x a o+ 7 X rb t+ X tt mb 8 9 xrb 3 x a m o+ v rr mb X o+ k rr S v tt m rr a o+ q xrb 5 m t+ ff q X v 7 5 8 o+ q+ p
+12 q x a o+ 7 X rb + X tt mb 8 9 xrb 3 x a m o+ v rr mb X o+ k rr S v tt m rr a o+ q xrb 5 m t+ ff q X v 7 5 8 o+ q+ p
 13 c m X z xrb q 7 a pp 5 X g+ m o+ v 3 X nb 8 3 t+ 3 p d v rr S m 8 nb mb 3 x o+ z X m t+ 7 v 8 o+ q p 3 m X 3 7
-14 rb p tt p 3 z 8 o+ m q v x y 5 mb o+ 9 k q x rr m rb t+ 3 v tt x 9 rr m 9 pp 3 8
+14 rb p tt p 3 z 8 o+ m q v x y 5 mb o+ 9 k q x rr m rb + 3 v tt x 9 rr m 9 pp 3 8

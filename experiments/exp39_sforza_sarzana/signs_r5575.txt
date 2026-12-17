@@ -1,0 +1,23 @@
+# R5575 (ASMi, Carteggio Sforzesco cart. 1598, no. 101; DECODE R5575): read from the DECODE scan, 17 Dec 2026. Numbers are the manuscript rows.
+# [#] marks a sign struck through by the writer.
+1 3 m tt t+ 7 o+ q k 8 c X n 7 tt 9 3 p 3 v rr x 5 a 9 8 S m 3 mb rr S x o+ v rr 7 q x rb k S 8 tt pp rb t+ 3 m rr k o+ nb xrb 3 9 X
+2 9 xrb rb m tt x 3 c 5 q 7 n mb rr k rr v 3 rr 8 c p tt t+ m rr mb 8 c v 9 p q x c tt mb q+ o+ 7 3 pp rb p + x o+ q+ c mb
+3 S x tt c 3 v t+ 9 7 X t+ xrb mb rb p o+ q 8 9 xrb p q v 3 rr x rr S pp rr pp 3 9 mb rb m z x o+ ff rr S v tt 7 o+ k 9 3 p
+4 m c tt v q+ o+ 7 3 m x c a v tt 7 o+ k rr p d 7 o+ x rr S m c x tt 5 x rr k tt pp o+ k o+ t+ X tt o- tt x o+ 7 + m o+ pp
+5 rb x tt m 3 c a q 7 a mb rr xrb t+ m 3 9 8 c v X a mb tt ff m tt 9 8 9 k rb 7 c 9 mb q v mb o+ tt a tt t+ x rr 9 7
+6 q m c mb tt 7 v m tt t+ pp tt 7 rb mb rb 7 tt 9 3 X a 8 c 8 c m 9 pp 3 8 q x o+ v rr 7 q x rb k v c t+ x 3 rr S m
+7 5 x q m o+ q 7 c xrb mb k v o+ 9 8 c nb p o+ 9 x tt v 8 7 3 q mb o+ 8 v rr S m rb v nb 5 tt pp rb p o+ q X 9 8 c X
+8 m c x rr 9 v 7 o+ m q v c 8 rr X o+ rr m c X 3 v X q mb 5 7 c 9 m 3 o- 3 8 c 8 y 5 x c m [#] p rr m t+ 9 8 v
+9 o+ 7 o+ t+ m 3 5 7 q+ c v X rr S m mb 7 o+ pp S p a m tt ÷ tt x rb p t+ m 3 pp d 9 v o+ q+ a m 3 pp q x rb mb
+10 7 q+ o+ v tt mb o+ v tt 9 3 k a rb + 3 8 rb m o+ 9 k m rr 7 tt v x tt 5 rr m q a 9 7 x c 9 pp rb t+ 7 o+ 7 o+ rr k
+11 rb mb o+ z X nb v o+ 7 8 k rr 9 7 + 3 x o+ m X o+ rr S k 8 c 7 3 p q+ c v X o+ q m 3 7 tt m rb v o+ m t+ 7 9 m 3 k
+12 a X c m 3 X 9 3 X 9 p o+ 9 7 tt m q+ 5 v 3 k c 7 3 q v o+ m o+ 7 tt 9 3 k rr 5 rb o+ v rr 7 q m rb k [#] o+ 7 o+
+13 rb v t+ 8 3 m S p + v p 9 x X nb 8 3 x p c 9 3 8 t+ 3 7 5 v tt mb 7 o+ pp t+ m 3 rr S pp rb mb t+ X 3 m S X a x 3
+14 9 7 c 9 8 5 mb p k q+ o+ v 3 g+ q+ v o+ x m 9 8 rb x tt m 3 c a q xrb 5 mb rr 7 m t+ xrb ff mb o+ rr 3 m tt rr v 9 xrb
+15 rr S x v 7 S p + v 8 X rr m t+ 9 8 9 k q v rr 9 xrb 7 nb ff rr v k o+ 7 o+ q v rb m o+ k nb p 9 m rr k rb 7 5 v
+16 t+ 8 3 x rb pp q+ c v xrb mb k S x o+ q+ p c m p z k rb v q mb tt o- tt m y 5 m tt 9 mb q v X nb ff 3 x o+ z 8
+17 S 8 a m 3 S X 5 a 9 xrb c m 9 x 3 8 q X mb 7 5 8 o+ rr 7 tt rr v X rr S m 5 7 c m tt x rb 8 o+ q X 3 m 5 o+ 7
+18 q m c v tt 7 mb p c q 5 rr 8 mb 7 S p o+ mb t+ x 3 + 7 o+ 8 rr 8 d k o+ x pp rr S m q+ c v a 7 c m 5 p rb 8 o+
+19 q 8 3 x a o+ xrb t+ v m 3 xrb q X c rr X 3 ÷ 3 x 9 7 nb 8 rb v q+ c v 7 q mb c X 3 rr mb a x tt rr S k rr k rb x
+20 tt 5 xrb ff o+ 9 3 v o+ tt mb rr 7 m t+ 3 X 9 v rr 7 q v c X c mb o+ q+ 5 x m q m c t+ 8 x tt pp tt x 3 z x o+ pp
+21 q v m 5 mb q+ m tt v rb 7 nb m + 3 5 X 3 mb v pp 9 rr m 9 x 3 8

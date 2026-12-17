@@ -1,4 +1,5 @@
-"""Decode R5562, a letter from Sarzana in sign family B, solved from its own text.
+"""Decode the seven letters from Sarzana in sign family B (R5562, R5572, R5573,
+R5575-R5577); the key was found from R5562 alone and then read the others.
 
 signs_r5562.txt and key.tsv are our own readings of the DECODE image; no image
 is needed here and none is stored in the repository.
@@ -16,7 +17,7 @@ from experiments.exp27_sforza_cotta import run as cotta  # noqa: E402
 
 HERE = Path(__file__).resolve().parent
 OUT = ROOT / "data/processed/sarzana_reading.tsv"
-RECORDS = ["5562"]
+RECORDS = ["5562", "5572", "5573", "5575", "5576", "5577"]
 
 
 def decode(record, key=None):

@@ -1,0 +1,14 @@
+# R5573 (ASMi, Carteggio Sforzesco cart. 1598, no. 99; DECODE R5573): read from the DECODE scan, 17 Dec 2026.
+# The scan shows two cipher slips and a slip in clear. Rows 1-6 are the slip numbered 150 (top), rows 7-12 the slip numbered 149 (middle).
+1 pp c rb m tt w o- tt 7 q x 9 k rb 8 tt v o+ 7 m 9 k 3 o+ X 9 7 q m rr k 3 tt v rr 8 q mb rr x S p a m 3 9 3 k a X
+2 9 k m c X tt 8 9 7 y a m c x rr 7 tt pp v o+ t+ 8 rr mb nb v rr k rb X rr S m ff k rr 8 o+ 9 x m 3 X ff o+ t+ x o+
+3 tt v m 3 7 q x rb 7 a m 3 tt mb t+ x 3 tt a X tt t+ x rr v 8 c ff 9 p c m rr 7 tt x k rr 7 3 tt pp q v y a X rb mb
+4 tt k o+ 7 t+ X 3 5 9 x tt v rb 5 c m p y 5 x c pp q mb tt x c 5 p c x q+ c v k rr 3 pp q xrb tt m 3 7 p rb v c 8 o+ k
+5 q m t+ 7 mb t+ X tt y 5 8 x tt p 9 v tt nb [blot] 3 k t+ mb 5 p t+ mb x o+ xrb tt x 3 z 8 o+ pp q v x 5 ff o+ 9 mb
+6 9 3 m rb 8 3 rr v ff x 9 rr m 9 x 3 X
+7 8 c t+ 3 m tt x o+ 9 pp o+ 7 o+ S p m c tt v q+ o+ k 3 m X q a t+ v 9 8 3 x q m 9 k rb p d ff o+ 7 mb o+ c x rr 7 tt x q pp rr k 3 tt v rr 8
+8 rb pp tt m 3 c 5 q 7 a v rr k rb 7 tt 9 3 8 o+ 7 o+ rr a 3 p 3 m q x c X q mb q+ o+ v 9 p q x c rr k o+ tt mb q+ c v xrb tt m 3 rr S pp q a
+9 t+ mb 9 p x tt m 3 t+ 7 mb rr S v p rb 8 9 7 p rb v c x o+ 7 tt k 9 xrb 9 x c m t+ 3 x 9 x d 9 k m 9 8 rr pp 9 x o+ q xrb q 5 t+ ff
+10 9 X rb 8 o+ rr S p 3 pp q x nb p a 7 3 m 8 nb v 3 m o+ z p q 7 5 x S p rb 8 o+ q p 9 7 X rr k o+ tt a c 9 p 3 x m 9 5 y 5 x 3 m c 8 3 pp
+11 q m c p t+ x 3 9 v o+ 8 rr ff p q x 9 k 3 v o+ 7 q x c nb v m tt rr 7 c xrb S 7 X tt p mb rr k o+ nb 7 3 9 X 9 xrb rb 8 pp c 7 t+ 5 3 tt m
+12 q+ a v 9 x c p o+ 8 9 g+ 3 p tt a 8 tt x 3 z x o+ m q v pp 5 mb o+ 9 ff 9 3 m rb p mb ff m 9 rr x 9 x 3 p

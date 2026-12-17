@@ -14,9 +14,8 @@ Work on these stopped when the assistant's automated safeguards interrupted the 
 ## No scan on disk (DECODE download needed by hand)
 The DECODE site cannot be reached from the analysis container, and this work does not drive a browser on DECODE. These need the PDFs saved by hand into scratch/ (e.g. a ZIP like decode_sforza_2).
 
-- R5462 (cart. 1597 family I, with R5453): no scan on disk.
-- R5482, R5485 (cart. 1598 family Q, catalogue 2644): code (capital letter + superscript number); no scan on disk, and a codebook is likely needed.
-- Other unread 1598 families with no scan on disk: B (2629: R5562, R5572, R5573, R5575-R5577, R5586), C (2630: R5502-R5506, R5514, R5515, R5517, R5518), E (2632: R5520, R5523, R5535, R5537, R5541), K (2638: R5511-R5513), L (2639: R5564, R5565, R5582-R5584), O (2642: R5524, R5529), P (2643: R5521, R5542), Z (2645: 38 singletons).
+- Resolved on 17 Dec 2026 by a package of scans saved by hand (scratch/Paczka_rano_17.12.2026): R5462 (EXP38) and family B R5562, R5572, R5573, R5575-R5577 (EXP39). Also on disk now, not yet read: R5586 (family B), family C (R5501-R5506, R5514, R5515, R5517, R5518), R5482 and R5485 (family Q; R5482 is a code of capital letters with numbers, R5485 a letter of Antonio de Leyva of 1529 in another cipher), key sheets R2629 and R2630.
+- Other unread 1598 families with no scan on disk: E (2632: R5520, R5523, R5535, R5537, R5541), K (2638: R5511-R5513), L (2639: R5564, R5565, R5582-R5584), O (2642: R5524, R5529), P (2643: R5521, R5542), Z (2645: 38 singletons).
 - Other unread 1597 families with no scan on disk: C (R5415, R5417, R5418, R5424), D (R5416, R5419, R5456), G cipher passages (R5436, R5440, R5442, R5446, R5451, R5452, R5461, R5472-R5474), I (R5453), J (R5380, R5439).
 
 ## Claimed by others or otherwise held
