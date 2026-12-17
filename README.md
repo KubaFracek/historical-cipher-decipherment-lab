@@ -8,11 +8,11 @@ Independent AI-assisted research initiative
 
 <!-- reading-status:start -->
 
-**19 editions of cipher letters** · 19 read in at least 95% of their words · 3 checked on the scans against a second, independent transcription.
+**20 editions of cipher letters** · 20 read in at least 95% of their words · 3 checked on the scans against a second, independent transcription.
 
 The bar shows the share of cipher words in our edition that read as sense. A word with a gap (`[...]`) or a question mark counts as unread; clear text is not counted. Sign values set from the sense do not lower the bar; the write-up of each letter lists them. *Full reading* is one reader's reading; *Checked on the scans* means that the signs were compared with a second, independent transcription and every difference was looked at on the image ([EXP40](docs/sforza_second_check.md)). Each write-up gives the text in the original language with English and Polish translations.
 
-*Po polsku:* 19 edycji listów, 19 przeczytanych w co najmniej 95% słów, 3 sprawdzone na skanach z drugą, niezależną transkrypcją. Pasek to odsetek słów szyfru, które czytają się jako sens; większość opisów ma też tłumaczenie na polski.
+*Po polsku:* 20 edycji listów, 20 przeczytanych w co najmniej 95% słów, 3 sprawdzone na skanach z drugą, niezależną transkrypcją. Pasek to odsetek słów szyfru, które czytają się jako sens; większość opisów ma też tłumaczenie na polski.
 
 ### Sforza chancery · 1453–1460
 
@@ -26,6 +26,7 @@ The bar shows the share of cipher words in our edition that read as sense. A wor
 | [Federico of Urbino and Jacopo Piccinino](docs/sforza_urbino.md) | 1458–59 | R5555, R5556, R5559, R5563 | ![99.8%](assets/progress/p0998.svg) | ![Full reading](assets/status/full.svg) |  |
 | [A secret league of Milan, the king of Sicily and the pope](docs/sforza_r5464.md) | 1450s | R5464 | ![100%](assets/progress/p1000.svg) | ![Full reading](assets/status/full.svg) |  |
 | [Letters to Otto del Carretto](docs/sforza_carretto.md) | 1458 | R5448, R5449, R5486, R5487, R5530 | ![98.8%](assets/progress/p0988.svg) | ![Full reading](assets/status/full.svg) |  |
+| [The Doge of Genoa and the King of France](docs/sforza_fiesco.md) | c. 1457–58 | R5564, R5565, R5582–R5584 | ![99.4%](assets/progress/p0994.svg) | ![Full reading](assets/status/full.svg) | lower slip of R5582 in another cipher unread |
 | [Blasio de Gradi in Genoa](docs/sforza_blasio.md) | from 1458 | R5391, R5568, R5574 | ![100%](assets/progress/p1000.svg) | ![Full reading](assets/status/full.svg) |  |
 | [The galleys of Genoa and Provence](docs/sforza_galee.md) | 1459/60 | R5459, R5460 | ![100%](assets/progress/p1000.svg) | ![Full reading](assets/status/full.svg) |  |
 | [A letter on learning to break ciphers](docs/sforza_r5463.md) | — | R5463 | ![100%](assets/progress/p1000.svg) | ![Full reading](assets/status/full.svg) |  |
@@ -73,11 +74,11 @@ The bar shows the share of cipher words in our edition that read as sense. A wor
 ## Research reports and data
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](requirements.txt)
-[![Experiments](https://img.shields.io/badge/experiments-EXP00--EXP41-111111.svg)](REPORT.md)
+[![Experiments](https://img.shields.io/badge/experiments-EXP00--EXP42-111111.svg)](REPORT.md)
 [![Blind Benchmarks](https://img.shields.io/badge/blind%20benchmarks-7%2F9%20lang%20%C2%B7%206%2F6%20mono%2Fhomoph-1b5e20.svg)](#blind-benchmark-results-exp03)
 [![Machiavelli 1510](https://img.shields.io/badge/Machiavelli%201510-two%20partial%20decodes-8b1e3f.svg)](docs/cyphersolver_submission_machiavelli_1510.md)
 [![Wave 3 Sforza Breakthrough](https://img.shields.io/badge/Wave%203%20R5464-91.2%25%20lock%20%C2%B7%2080.7%25%20cross--LM%20%C2%B7%20%2B34%CF%83-0d3b66.svg)](#wave-3-breakthrough-over-clustered-sforza-r5464-edition-exp14exp16)
-[![Unit Tests](https://img.shields.io/badge/tests-136%2F136%20passing-2a7b6f.svg)](tests/)
+[![Unit Tests](https://img.shields.io/badge/tests-148%2F148%20passing-2a7b6f.svg)](tests/)
 [![License: MIT](https://img.shields.io/badge/code%20license-MIT-lightgrey.svg)](LICENSE)
 
 **By [Jakub Frąckiewicz](https://github.com/KubaFracek)** · *Computational cryptanalysis of 15th–19th century European archival ciphers (monoalphabetic, homophonic, null-augmented, and diplomatic nomenclators) — with negative controls and explicit transcription doubts.*
@@ -107,6 +108,8 @@ The bar shows the share of cipher words in our edition that read as sense. A wor
 **[Federico of Urbino on a secret league · EXP35](docs/sforza_r5464.md)** · R5464, two pages and about 3,150 signs, read from the first line to the close with the key sheet of EXP29 and EXP32. The King of Sicily offers the Duke of Milan a secret league and a joint contract for the writer, with the Pope as third party. The writer, very probably Federico, is inferred from the key and the content. CypherSolver, prabal-rje and William L. L. Williams V had earlier recovered much of the text from the ciphertext alone.
 
 **[A second transcription for three Bologna letters · EXP40](docs/sforza_second_check.md)** · Our sign lists of R5528, R5579 and R5488 compared with prabal-rje's earlier, independent transcription of the same DECODE images: the same sign at 88–93% of places, the rest mostly in a few shape classes he merges and we split (the closed-loop *a*, two nulls). Every difference in all three letters was checked on the image and supports our reading; one sign stays open (R5528).
+
+**[Five letters from Genoa on the Doge and the King of France · EXP42](docs/sforza_fiesco.md)** · Sign family L of cart. 1598 (R5564, R5565, R5582–R5584), read in sentences with a key found from the letters alone; prabal-rje had first decoded them without word division. An agent in Genoa, very probably in 1457–58, reports how the French party pays the Doge and arms galleys, while the Duke of Calabria waits at Marseille with four thousand archers. A key solved from three of the letters also reads the other two.
 
 **[Antonio de Leyva, 1529 · EXP41](docs/leyva_1529.md)** · Work in progress: a first transcription of the coded runs in R5485 (278 signs) and what they show about the system (code-list entries with numbers, letter signs with vowel-like marks). R5482 transcribed as well. Nothing deciphered: two short letters with no shared code group are too little to rebuild the code list.
 

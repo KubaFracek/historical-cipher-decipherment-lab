@@ -44,7 +44,7 @@ Neither slip is dated. What follows is inference.
 
 - **R5435, row 2:** *fa se si e*. Two signs are doubtful. We take it as *fasse, si e per accordare*, "what is done is for an agreement". The subject is not expressed.
 - **R5435, row 1:** the *M* is written in clear, with the rest of the name left out. It may stand for Milan. A similar sign on the key means *gente d'arme*, which does not fit here.
-- **R5435, rows 4 and 5:** *fa prasta*, for *presta*, "quickly"; two signs are doubtful. There is a hole before *non*, and a sign struck out after it.
+- **R5435, rows 4 and 5:** *fa prasta*, for *presta*, "quickly"; two signs are doubtful. There is a hole before *non*; on the better scan it touches only the foot of that sign, so nothing is lost. A sign is struck out after it.
 - **R5435, row 6:** the end of *d'accordo* has the sign for *me* where we expect *do*. The two are triangles that point to opposite sides.
 - **R5435, row 1:** the sign means *Fiorentini*; the sentence needs *fiorentino*.
 - **R5433, row 4:** *mentoate*, for *mentovate*. **Row 6:** we take *la pace* as the end of the sentence; the signs after it count for nothing.

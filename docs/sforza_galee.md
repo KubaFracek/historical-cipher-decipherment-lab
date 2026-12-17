@@ -54,7 +54,7 @@ The slips give day and month but no year. The rest is inference.
 
 - **R5459, row 5:** *invagita* is clear sign by sign, but its sense is not. We take it as *invaghita*, "taken with, eager for". *In vagità*, "in uncertainty", is also possible. **Row 4:** a hole before *i quali*; we supply *l*. *Andate* has the feminine ending, as if said of the galleys.
 - **R5459, row 1:** we take it that the galleys turned back after 2 December and left again on the 10th. The slip itself only says that they left on the 10th "because they returned".
-- **R5460, row 1:** the first sign has a small cross stroke, like the sign for *x*; the word needs *t*. **Row 3:** the cipher has *da le atre*; we supply *l*. **Row 6:** a hole after *E*; we supply *l*. **Row 8:** *crenza* in clear has an abbreviation and stands for *credenza*.
+- **R5460, row 1:** the first sign has a small cross stroke, like the sign for *x*; the word needs *t*. **Row 3:** the cipher has *da le atre*; we supply *l*. **Row 6:** a hole after *E*; we supply *l*. The better scan shows only the ends of one sign around the hole, too little to read. **Row 8:** *crenza* in clear has an abbreviation and stands for *credenza*.
 - One AI-assisted reader (Anthropic Claude) made the sign lists, knowing the context. There was no blind second transcription. The decode is mechanical, but that does not prove that every sign is read correctly.
 
 ## Reproduce

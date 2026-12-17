@@ -52,6 +52,8 @@ SECTIONS = [
          [("exp35_sforza_r5464", ["5464"])], ""),
         ("Letters to Otto del Carretto", "sforza_carretto.md", "1458", "R5448, R5449, R5486, R5487, R5530", "full",
          [("exp30_sforza_carretto", ["5530", "5487", "5486", "5449", "5448"])], ""),
+        ("The Doge of Genoa and the King of France", "sforza_fiesco.md", "c. 1457–58", "R5564, R5565, R5582–R5584", "full",
+         [("exp42_sforza_fiesco", ["5564", "5565", "5582", "5583", "5584"])], "lower slip of R5582 in another cipher unread"),
         ("Blasio de Gradi in Genoa", "sforza_blasio.md", "from 1458", "R5391, R5568, R5574", "full",
          [("exp33_sforza_blasio", ["5391", "5568", "5574"])], ""),
         ("The galleys of Genoa and Provence", "sforza_galee.md", "1459/60", "R5459, R5460", "full",
