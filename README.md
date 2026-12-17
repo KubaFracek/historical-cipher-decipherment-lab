@@ -32,6 +32,8 @@ Independent AI-assisted research initiative
 
 ![](assets/nav-document.svg) [Sforza – Nicodemo Tranchedini](docs/sforza_nicodemo.md) ![W trakcie badań](assets/nav-ongoing.svg)
 
+![](assets/nav-document.svg) [Sforza – Blasio de Gradi in Genoa](docs/sforza_blasio.md) ![W trakcie badań](assets/nav-ongoing.svg)
+
 ![](assets/nav-document.svg) [Wessel – 1771](docs/wessel_1771.md) ![W trakcie badań](assets/nav-ongoing.svg)
 
 ![](assets/nav-document.svg) [Dörffler – 1689](docs/dorffler_1689.md) ![W trakcie badań](assets/nav-ongoing.svg)
@@ -43,11 +45,11 @@ Independent AI-assisted research initiative
 ## Research reports and data
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](requirements.txt)
-[![Experiments](https://img.shields.io/badge/experiments-EXP00--EXP31-111111.svg)](REPORT.md)
+[![Experiments](https://img.shields.io/badge/experiments-EXP00--EXP33-111111.svg)](REPORT.md)
 [![Blind Benchmarks](https://img.shields.io/badge/blind%20benchmarks-7%2F9%20lang%20%C2%B7%206%2F6%20mono%2Fhomoph-1b5e20.svg)](#blind-benchmark-results-exp03)
 [![Machiavelli 1510](https://img.shields.io/badge/Machiavelli%201510-two%20partial%20decodes-8b1e3f.svg)](docs/cyphersolver_submission_machiavelli_1510.md)
 [![Wave 3 Sforza Breakthrough](https://img.shields.io/badge/Wave%203%20R5464-91.2%25%20lock%20%C2%B7%2080.7%25%20cross--LM%20%C2%B7%20%2B34%CF%83-0d3b66.svg)](#wave-3-breakthrough-over-clustered-sforza-r5464-edition-exp14exp16)
-[![Unit Tests](https://img.shields.io/badge/tests-110%2F110%20passing-2a7b6f.svg)](tests/)
+[![Unit Tests](https://img.shields.io/badge/tests-114%2F114%20passing-2a7b6f.svg)](tests/)
 [![License: MIT](https://img.shields.io/badge/code%20license-MIT-lightgrey.svg)](LICENSE)
 
 **By [Jakub Frąckiewicz](https://github.com/KubaFracek)** · *Computational cryptanalysis of 15th–19th century European archival ciphers (monoalphabetic, homophonic, null-augmented, and diplomatic nomenclators) — with negative controls and explicit transcription doubts.*
@@ -73,6 +75,8 @@ Independent AI-assisted research initiative
 **[The Duke's letters to Otto del Carretto · EXP30](docs/sforza_carretto.md)** · Five letters of Francesco Sforza to his ambassador in Rome (R5448, R5449, R5486, R5487, R5530), read in sentences with a key sheet that we found in the Milanese register. A decipherment of the time under one letter confirms the key. The Duke prepares for the death of Calixtus III in 1458, and in secret takes back his recommendation of a French protonotary.
 
 **[Nicodemo Tranchedini from Florence · EXP31](docs/sforza_nicodemo.md)** · Two postscripts, R5433 and R5435, read with the key sheet that bdudout had identified as Nicodemo's. They report on messer Roberto's contract with Venice and on Gian Filippo Fieschi's plans, very probably at Genoa.
+
+**[Blasio de Gradi in Genoa · EXP33](docs/sforza_blasio.md)** · Three letters signed *Blasius* (R5391, R5568, R5574), read in sentences with a key sheet of 22 November 1458 that we found in the Milanese register. A decipherment of the time under R5391 confirms the key. Blasio presses archbishop Paolo Fregoso to make himself lord of Genoa, and promises the Duke that his hand in it will never be proved. prabal-rje had decoded rows of R5574 from the ciphertext, and ajbeling had transcribed the old decipherment.
 
 **[Federico of Urbino and Count Jacopo Piccinino · EXP29](docs/sforza_urbino.md)** · R5555, R5556, R5559 and R5563, read in sentences with a key sheet of 10 June 1457 that we found in the Milanese register. Federico warns that Piccinino is deceiving the King of Aragon; Piccinino, very probably in December 1458, names his terms for giving back Assisi. prabal-rje had decoded parts of two records.
 

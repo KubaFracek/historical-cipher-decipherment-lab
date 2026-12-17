@@ -1,10 +1,12 @@
-# Historical Cipher Decipherment Lab — Technical Report (`EXP00`–`EXP31`)
+# Historical Cipher Decipherment Lab — Technical Report (`EXP00`–`EXP33`)
 
 **Author:** Jakub Frąckiewicz · **Frozen Seed:** `20261215` · **Date:** 15 December 2026
 
 ---
 
 ## Overview
+
+**[EXP33 · Three letters of Blasio de Gradi](docs/sforza_blasio.md), 17 December 2026.** The [decoder](experiments/exp33_sforza_blasio/run.py) applies a key sheet of ms. Albertoni 97 (DECODE R2853, image P97, left page) to R5391, R5568 (first slip) and R5574. The decode of R5391 has a likeness of 0.966 to the decipherment that a hand of the time wrote under it; the best of 200 shuffled keys reaches 0.242. The other two slips of R5568 are in other ciphers and are not read. The transcription was not repeated blind.
 
 **[EXP31 · Two postscripts of Nicodemo Tranchedini](docs/sforza_nicodemo.md), 17 December 2026.** The [decoder](experiments/exp31_sforza_nicodemo/run.py) applies the key sheet DECODE R5318, which bdudout had identified, to R5433 and R5435. Five signs of R5435 are doubtful. The transcription was not repeated blind.
 
@@ -34,7 +36,7 @@ The [follow-up script](experiments/exp21_wessel_dorffler/review.py) replays 75 l
 
 **Addendum, 16 December 2026.** The [R5464 pair test](docs/sforza_r5464_s07.md) uses the public CypherSolver v3 key and 3,279 tokens. The [follow-up](docs/sforza_r5464_cross_read.md) credits the November rule to CypherSolver, replays all 3,169 edited tokens and checks eight predictions for s29 across three alternate transcriptions. The earlier W80 experiment uses 3,360 tokens and remains unchanged. See also the [I/3 comparison](docs/machiavelli_i3.md) for the limits of the signature and superscript evidence.
 
-The original `EXP00`–`EXP20` pipeline is documented below. EXP21 to EXP31 have their own source lists and reproduction instructions in the linked studies.
+The original `EXP00`–`EXP20` pipeline is documented below. EXP21 to EXP33 have their own source lists and reproduction instructions in the linked studies.
 
 ## EXP00 — Archival Research & Disjoint Catalog (`experiments/exp00_research_and_target_catalog/metrics.json`)
 
