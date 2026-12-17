@@ -8,59 +8,61 @@ Independent AI-assisted research initiative
 
 <!-- reading-status:start -->
 
-**19 edycji listów szyfrowanych** · 19 przeczytanych w co najmniej 95% słów · 3 sprawdzone na skanach z drugą, niezależną transkrypcją.
+**19 editions of cipher letters** · 19 read in at least 95% of their words · 3 checked on the scans against a second, independent transcription.
 
-Pasek pokazuje, jaka część słów szyfru w naszej edycji czyta się jako sens. Słowa z luką (`[...]`) lub znakiem zapytania liczą się jako nieprzeczytane, a tekstu jawnego nie liczymy. Wartości znaków ustalone z sensu nie obniżają paska; wymienia je opis każdego listu. Status „Pełny odczyt” to odczyt jednego czytelnika; „Sprawdzone na skanach” znaczy, że znaki porównano z drugą, niezależną transkrypcją i każdą różnicę obejrzano na skanie ([EXP40](docs/sforza_second_check.md)).
+The bar shows the share of cipher words in our edition that read as sense. A word with a gap (`[...]`) or a question mark counts as unread; clear text is not counted. Sign values set from the sense do not lower the bar; the write-up of each letter lists them. *Full reading* is one reader's reading; *Checked on the scans* means that the signs were compared with a second, independent transcription and every difference was looked at on the image ([EXP40](docs/sforza_second_check.md)). Each write-up gives the text in the original language with English and Polish translations.
 
-### Kancelaria Sforzów · lata 1453–1460
+*Po polsku:* 19 edycji listów, 19 przeczytanych w co najmniej 95% słów, 3 sprawdzone na skanach z drugą, niezależną transkrypcją. Pasek to odsetek słów szyfru, które czytają się jako sens; większość opisów ma też tłumaczenie na polski.
 
-| Dokument | Rok | Rekordy | Przeczytane słowa | Status | Uwagi |
+### Sforza chancery · 1453–1460
+
+| Document | Year | Records | Words read | Status | Notes |
 | --- | --- | --- | --- | --- | --- |
-| [Pietro Cotta](docs/sforza_cotta.md) | 1453 | R5437, R5443, R5444, R5467, R5495–R5499, R5507 | ![100%](assets/progress/p1000.svg) | ![Pełny odczyt](assets/status/full.svg) |  |
-| [Johannes Bonus](docs/sforza_bonus.md) | 1453 | R5516, R5519, R5522 | ![100%](assets/progress/p1000.svg) | ![Pełny odczyt](assets/status/full.svg) | dopisek pod R5516 w innym szyfrze nieczytany |
-| [R5445](docs/sforza_r5445.md) | 1453 | R5445 | ![100%](assets/progress/p1000.svg) | ![Pełny odczyt](assets/status/full.svg) |  |
-| [Nicodemo Tranchedini](docs/sforza_nicodemo.md) | ok. 1455 | R5433, R5435 | ![100%](assets/progress/p1000.svg) | ![Pełny odczyt](assets/status/full.svg) |  |
-| [Federico z Urbino do księcia](docs/sforza_r5465.md) | 1457–58 | R5465 | ![99,8%](assets/progress/p0998.svg) | ![Pełny odczyt](assets/status/full.svg) |  |
-| [Federico z Urbino i Jacopo Piccinino](docs/sforza_urbino.md) | 1458–59 | R5555, R5556, R5559, R5563 | ![99,8%](assets/progress/p0998.svg) | ![Pełny odczyt](assets/status/full.svg) |  |
-| [Tajna liga Mediolanu, króla Sycylii i papieża](docs/sforza_r5464.md) | lata 1450. | R5464 | ![100%](assets/progress/p1000.svg) | ![Pełny odczyt](assets/status/full.svg) |  |
-| [Listy do Ottona del Carretto](docs/sforza_carretto.md) | 1458 | R5448, R5449, R5486, R5487, R5530 | ![98,8%](assets/progress/p0988.svg) | ![Pełny odczyt](assets/status/full.svg) |  |
-| [Blasio de Gradi w Genui](docs/sforza_blasio.md) | od 1458 | R5391, R5568, R5574 | ![100%](assets/progress/p1000.svg) | ![Pełny odczyt](assets/status/full.svg) |  |
-| [Galery Genui i Prowansji](docs/sforza_galee.md) | 1459/60 | R5459, R5460 | ![100%](assets/progress/p1000.svg) | ![Pełny odczyt](assets/status/full.svg) |  |
-| [List o nauce łamania szyfrów](docs/sforza_r5463.md) | — | R5463 | ![100%](assets/progress/p1000.svg) | ![Pełny odczyt](assets/status/full.svg) |  |
+| [Pietro Cotta](docs/sforza_cotta.md) | 1453 | R5437, R5443, R5444, R5467, R5495–R5499, R5507 | ![100%](assets/progress/p1000.svg) | ![Full reading](assets/status/full.svg) |  |
+| [Johannes Bonus](docs/sforza_bonus.md) | 1453 | R5516, R5519, R5522 | ![100%](assets/progress/p1000.svg) | ![Full reading](assets/status/full.svg) | postscript to R5516 in another cipher unread |
+| [R5445](docs/sforza_r5445.md) | 1453 | R5445 | ![100%](assets/progress/p1000.svg) | ![Full reading](assets/status/full.svg) |  |
+| [Nicodemo Tranchedini](docs/sforza_nicodemo.md) | c. 1455 | R5433, R5435 | ![100%](assets/progress/p1000.svg) | ![Full reading](assets/status/full.svg) |  |
+| [Federico of Urbino to the duke](docs/sforza_r5465.md) | 1457–58 | R5465 | ![99.8%](assets/progress/p0998.svg) | ![Full reading](assets/status/full.svg) |  |
+| [Federico of Urbino and Jacopo Piccinino](docs/sforza_urbino.md) | 1458–59 | R5555, R5556, R5559, R5563 | ![99.8%](assets/progress/p0998.svg) | ![Full reading](assets/status/full.svg) |  |
+| [A secret league of Milan, the king of Sicily and the pope](docs/sforza_r5464.md) | 1450s | R5464 | ![100%](assets/progress/p1000.svg) | ![Full reading](assets/status/full.svg) |  |
+| [Letters to Otto del Carretto](docs/sforza_carretto.md) | 1458 | R5448, R5449, R5486, R5487, R5530 | ![98.8%](assets/progress/p0988.svg) | ![Full reading](assets/status/full.svg) |  |
+| [Blasio de Gradi in Genoa](docs/sforza_blasio.md) | from 1458 | R5391, R5568, R5574 | ![100%](assets/progress/p1000.svg) | ![Full reading](assets/status/full.svg) |  |
+| [The galleys of Genoa and Provence](docs/sforza_galee.md) | 1459/60 | R5459, R5460 | ![100%](assets/progress/p1000.svg) | ![Full reading](assets/status/full.svg) |  |
+| [A letter on learning to break ciphers](docs/sforza_r5463.md) | — | R5463 | ![100%](assets/progress/p1000.svg) | ![Full reading](assets/status/full.svg) |  |
 
-### Kancelaria Sforzów · lata 1464–1472
+### Sforza chancery · 1464–1472
 
-| Dokument | Rok | Rekordy | Przeczytane słowa | Status | Uwagi |
+| Document | Year | Records | Words read | Status | Notes |
 | --- | --- | --- | --- | --- | --- |
-| [Siedem listów z Sarzany](docs/sforza_sarzana.md) | ok. 1464–68 | R5562, R5572, R5573, R5575–R5577 | ![100%](assets/progress/p1000.svg) | ![Pełny odczyt](assets/status/full.svg) | drugi niezależny odczyt po CypherSolver |
-| [Szpieg w Bolonii · R5528](docs/sforza_r5528.md) | 1471 | R5528 | ![99,4%](assets/progress/p0994.svg) | ![Sprawdzone na skanach](assets/status/verified.svg) | druga transkrypcja + skany; 1 znak otwarty |
-| [Szpieg w Bolonii · R5579](docs/sforza_r5579.md) | 1472 | R5579 | ![100%](assets/progress/p1000.svg) | ![Sprawdzone na skanach](assets/status/verified.svg) | druga transkrypcja + skany; 2 miejsca z sensu |
-| [Szpieg w Bolonii · R5488](docs/sforza_r5488.md) | 1472 | R5488 | ![100%](assets/progress/p1000.svg) | ![Sprawdzone na skanach](assets/status/verified.svg) | druga transkrypcja + skany; 8 miejsc z sensu |
-| [Szpieg w Bolonii · R5581](docs/sforza_r5581.md) | 1472 | R5581 | ![97,2%](assets/progress/p0972.svg) | ![Pełny odczyt](assets/status/full.svg) | dziury i uszkodzenia w 14 miejscach |
+| [Seven letters from Sarzana](docs/sforza_sarzana.md) | c. 1464–68 | R5562, R5572, R5573, R5575–R5577 | ![100%](assets/progress/p1000.svg) | ![Full reading](assets/status/full.svg) | second, independent reading after CypherSolver |
+| [A spy in Bologna · R5528](docs/sforza_r5528.md) | 1471 | R5528 | ![99.4%](assets/progress/p0994.svg) | ![Checked on the scans](assets/status/verified.svg) | second transcription + scans; 1 sign open |
+| [A spy in Bologna · R5579](docs/sforza_r5579.md) | 1472 | R5579 | ![100%](assets/progress/p1000.svg) | ![Checked on the scans](assets/status/verified.svg) | second transcription + scans; 2 places by sense |
+| [A spy in Bologna · R5488](docs/sforza_r5488.md) | 1472 | R5488 | ![100%](assets/progress/p1000.svg) | ![Checked on the scans](assets/status/verified.svg) | second transcription + scans; 8 places by sense |
+| [A spy in Bologna · R5581](docs/sforza_r5581.md) | 1472 | R5581 | ![97.2%](assets/progress/p0972.svg) | ![Full reading](assets/status/full.svg) | holes and damage in 14 places |
 
-### Kancelaria Sforzów · bez daty i XVI wiek
+### Sforza chancery · undated and 16th century
 
-| Dokument | Rok | Rekordy | Przeczytane słowa | Status | Uwagi |
+| Document | Year | Records | Words read | Status | Notes |
 | --- | --- | --- | --- | --- | --- |
-| [Pokój i marsz z Bazylei](docs/sforza_basilea.md) | — | R5462 | ![100%](assets/progress/p1000.svg) | ![Pełny odczyt](assets/status/full.svg) | trzy znaki kodu bez objaśnienia |
-| [Artykuły dla najemnych kapitanów](docs/sforza_summario.md) | — | R5493 | ![100%](assets/progress/p1000.svg) | ![Pełny odczyt](assets/status/full.svg) |  |
-| [Papież, Medyceusze i Szwajcarzy](docs/sforza_verulano.md) | ok. 1513–15 | R5500, R5553 | ![98,2%](assets/progress/p0982.svg) | ![Pełny odczyt](assets/status/full.svg) |  |
+| [Peace and a march from Basel](docs/sforza_basilea.md) | — | R5462 | ![100%](assets/progress/p1000.svg) | ![Full reading](assets/status/full.svg) | three code signs unexplained |
+| [Articles for hired captains](docs/sforza_summario.md) | — | R5493 | ![100%](assets/progress/p1000.svg) | ![Full reading](assets/status/full.svg) |  |
+| [The pope, the Medici and the Swiss](docs/sforza_verulano.md) | c. 1513–15 | R5500, R5553 | ![98.2%](assets/progress/p0982.svg) | ![Full reading](assets/status/full.svg) |  |
 
-### Inne archiwa
+### Other archives
 
-| Dokument | Rok | Rekordy | Przeczytane słowa | Status | Uwagi |
+| Document | Year | Records | Words read | Status | Notes |
 | --- | --- | --- | --- | --- | --- |
-| [Machiavelli · dwie depesze](docs/cyphersolver_submission_machiavelli_1510.md) | 1510 | BNCF V/125, V/134 | — | ![Sprawdzenie odczytu](assets/status/check.svg) | porównanie z wydaniem Fachard 2011 |
-| [Simon Dörffler](docs/dorffler_1689.md) | 1689 | Riksarkivet | — | ![Odczyt częściowy](assets/status/partial.svg) | fragment w liczbach |
-| [Teodor Wessel](docs/wessel_1771.md) | 1771 | AP Łódź | — | ![Odczyt częściowy](assets/status/partial.svg) | niepewne uzupełnienia |
+| [Machiavelli · two dispatches](docs/cyphersolver_submission_machiavelli_1510.md) | 1510 | BNCF V/125, V/134 | — | ![Check of a reading](assets/status/check.svg) | compared with the Fachard 2011 edition |
+| [Simon Dörffler](docs/dorffler_1689.md) | 1689 | Riksarkivet | — | ![Partial reading](assets/status/partial.svg) | numeric fragment |
+| [Teodor Wessel](docs/wessel_1771.md) | 1771 | AP Łódź | — | ![Partial reading](assets/status/partial.svg) | uncertain supplements |
 
-### Następne cele
+### Next targets
 
-| Dokument | Rok | Rekordy | Przeczytane słowa | Status | Uwagi |
+| Document | Year | Records | Words read | Status | Notes |
 | --- | --- | --- | --- | --- | --- |
-| [R5586 z Sarzany](docs/BLOCKED.md) | ok. 1464–68 | R5586 | — | ![W kolejce](assets/status/queue.svg) | CypherSolver ok. 85%; dziura w karcie |
-| [Rodzina C (Brandolini)](docs/BLOCKED.md) | 1453 | R5502–R5518 | — | ![W kolejce](assets/status/queue.svg) | CypherSolver ok. 65%; skany 200 dpi za słabe |
-| [Antonio de Leyva, nomenklator](docs/leyva_1529.md) | 1529 | R5482, R5485 | — | ![W kolejce](assets/status/queue.svg) | EXP41: oba listy przepisane; za mało tekstu, czeka na klucz |
+| [R5586 from Sarzana](docs/BLOCKED.md) | c. 1464–68 | R5586 | — | ![Queued](assets/status/queue.svg) | CypherSolver c. 85%; hole in the leaf |
+| [Family C (Brandolini)](docs/BLOCKED.md) | 1453 | R5502–R5518 | — | ![Queued](assets/status/queue.svg) | CypherSolver c. 65%; 200 dpi scans too weak |
+| [Antonio de Leyva, nomenclator](docs/leyva_1529.md) | 1529 | R5482, R5485 | — | ![Queued](assets/status/queue.svg) | EXP41: both letters transcribed; too little text, waits for the key |
 
 <!-- reading-status:end -->
 
