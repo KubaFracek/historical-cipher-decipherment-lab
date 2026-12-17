@@ -35,9 +35,13 @@ Each isolated place where the two transcriptions differ in R5528 was looked at o
 
 So in R5528, 730 of our 784 signs are the same sign in an independent reader's list. The places where the lists differ were checked on the image, the closed-loop class on a sample, and the image supports our sign each time. One sign is open, and the word it sits in, *de*, is read by sense. Every word of the letter reads as Italian sense.
 
-## R5579 and R5488: what is left
+## R5579: every difference looked at on the image
 
-The class differences above were checked on a sample of places on each page. On page 1 of R5579, the places where his sign stands against ours were looked at on the image ([`adjudication_r5579.tsv`](../experiments/exp40_sforza_second_check/adjudication_r5579.tsv)). All support our reading. One of them, *compositione* in row 33, is supported by sense: the h and the cross are written in one movement. Two more things came to light: in row 20 of page 1 the writer added the *u* of *augumento* above the line, and in row 3 of page 2 the *e* of *mezo*; his list leaves both out. On page 2, rows 3, 15 and 16 were checked too. The places where he left a sign open, the rest of page 2 and the isolated places of R5488 (49) have not yet all been looked at. Until they have, these two letters stay as they are: complete readings from one reader's sign lists, now backed by an independent transcription that gives the same sign as ours at 88–93% of places before any class is merged.
+On both pages of R5579, every place where his sign stands against ours, every place he left open, and samples of each class were looked at on the image ([`adjudication_r5579.tsv`](../experiments/exp40_sforza_second_check/adjudication_r5579.tsv)). All support our reading. Two places rest on sense: in page 1 row 33, *compositione*, the h and the cross are written in one movement; in row 20 the o of *condictione* is under an ink blot. The check also found two letters that the writer added above the line, the *u* of *augumento* (p. 1, row 20) and the *e* of *mezo* (p. 2, row 3). His list leaves both out. It also found a sign that the writer struck through inside *denar* (p. 1, row 30).
+
+## R5488: what is left
+
+The class differences were checked on a sample of places (rows 1 and 2). The 49 isolated places have not yet all been looked at on the image.
 
 ## Credits
 
@@ -47,4 +51,4 @@ prabal-rje: the independent transcription and the first decodes of the three pag
 
 ## Po polsku (skrót)
 
-Nasze odczyty R5528, R5579 i R5488 opierały się na transkrypcji jednego czytelnika. Dlatego CypherSolver trzyma je w stanie *read in part*. Porównaliśmy je znak po znaku z wcześniejszą, niezależną transkrypcją prabal-rje. Ten sam znak w 88–93% miejsc. Prawie wszystkie różnice to kilka klas znaków, które on łączy, a my rozdzielamy: zamknięta pętla z nóżką w środku (a) i q (r), m z długą kreską (null) i zwykłe m (e), g ze złączonym krzyżykiem (null). W R5528 obejrzeliśmy na skanie każdą pojedynczą różnicę i próbki klas; wszędzie skan potwierdza nasz znak. Otwarty zostaje jeden znak, „3” w *d[e] questo*. W R5579 i R5488 trzeba jeszcze obejrzeć pojedyncze różnice.
+Nasze odczyty R5528, R5579 i R5488 opierały się na transkrypcji jednego czytelnika. Dlatego CypherSolver trzyma je w stanie *read in part*. Porównaliśmy je znak po znaku z wcześniejszą, niezależną transkrypcją prabal-rje. Ten sam znak w 88–93% miejsc. Prawie wszystkie różnice to kilka klas znaków, które on łączy, a my rozdzielamy: zamknięta pętla z nóżką w środku (a) i q (r), m z długą kreską (null) i zwykłe m (e), g ze złączonym krzyżykiem (null). W R5528 obejrzeliśmy na skanie każdą pojedynczą różnicę i próbki klas; wszędzie skan potwierdza nasz znak. Otwarty zostaje jeden znak, „3” w *d[e] questo*. W R5579 obejrzeliśmy wszystkie różnice i wszystkie miejsca, których on nie odczytał: skan potwierdza nasz odczyt, dwa miejsca czytamy z sensu. W R5488 pojedyncze różnice czekają na sprawdzenie.

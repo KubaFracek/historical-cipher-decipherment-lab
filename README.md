@@ -8,7 +8,7 @@ Independent AI-assisted research initiative
 
 <!-- reading-status:start -->
 
-**19 edycji listów szyfrowanych** · 19 przeczytanych w co najmniej 95% słów · 1 sprawdzona na skanach z drugą, niezależną transkrypcją.
+**19 edycji listów szyfrowanych** · 19 przeczytanych w co najmniej 95% słów · 2 sprawdzone na skanach z drugą, niezależną transkrypcją.
 
 Pasek pokazuje, jaka część słów szyfru w naszej edycji czyta się jako sens. Słowa z luką (`[...]`) lub znakiem zapytania liczą się jako nieprzeczytane, a tekstu jawnego nie liczymy. Wartości znaków ustalone z sensu nie obniżają paska; wymienia je opis każdego listu. Status „Pełny odczyt” to odczyt jednego czytelnika; „Sprawdzone na skanach” znaczy, że znaki porównano z drugą, niezależną transkrypcją i każdą różnicę obejrzano na skanie ([EXP40](docs/sforza_second_check.md)).
 
@@ -34,7 +34,7 @@ Pasek pokazuje, jaka część słów szyfru w naszej edycji czyta się jako sens
 | --- | --- | --- | --- | --- | --- |
 | [Siedem listów z Sarzany](docs/sforza_sarzana.md) | ok. 1464–68 | R5562, R5572, R5573, R5575–R5577 | ![100%](assets/progress/p1000.svg) | ![Pełny odczyt](assets/status/full.svg) | drugi niezależny odczyt po CypherSolver |
 | [Szpieg w Bolonii · R5528](docs/sforza_r5528.md) | 1471 | R5528 | ![99,4%](assets/progress/p0994.svg) | ![Sprawdzone na skanach](assets/status/verified.svg) | druga transkrypcja + skany; 1 znak otwarty |
-| [Szpieg w Bolonii · R5579](docs/sforza_r5579.md) | 1472 | R5579 | ![100%](assets/progress/p1000.svg) | ![Weryfikacja w toku](assets/status/checking.svg) | druga transkrypcja; skany w toku |
+| [Szpieg w Bolonii · R5579](docs/sforza_r5579.md) | 1472 | R5579 | ![100%](assets/progress/p1000.svg) | ![Sprawdzone na skanach](assets/status/verified.svg) | druga transkrypcja + skany; 2 miejsca z sensu |
 | [Szpieg w Bolonii · R5488](docs/sforza_r5488.md) | 1472 | R5488 | ![100%](assets/progress/p1000.svg) | ![Weryfikacja w toku](assets/status/checking.svg) | druga transkrypcja; skany w toku |
 | [Szpieg w Bolonii · R5581](docs/sforza_r5581.md) | 1472 | R5581 | ![97,2%](assets/progress/p0972.svg) | ![Pełny odczyt](assets/status/full.svg) | dziury i uszkodzenia w 14 miejscach |
 

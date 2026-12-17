@@ -64,8 +64,8 @@ SECTIONS = [
          [("exp39_sforza_sarzana", ["5562", "5572", "5573", "5575", "5576", "5577"])], "drugi niezależny odczyt po CypherSolver"),
         ("Szpieg w Bolonii · R5528", "sforza_r5528.md", "1471", "R5528", "verified",
          [("exp23_sforza_r5528", [None])], "druga transkrypcja + skany; 1 znak otwarty"),
-        ("Szpieg w Bolonii · R5579", "sforza_r5579.md", "1472", "R5579", "checking",
-         [("exp24_sforza_r5579", [None])], "druga transkrypcja; skany w toku"),
+        ("Szpieg w Bolonii · R5579", "sforza_r5579.md", "1472", "R5579", "verified",
+         [("exp24_sforza_r5579", [None])], "druga transkrypcja + skany; 2 miejsca z sensu"),
         ("Szpieg w Bolonii · R5488", "sforza_r5488.md", "1472", "R5488", "checking",
          [("exp25_sforza_r5488", [None])], "druga transkrypcja; skany w toku"),
         ("Szpieg w Bolonii · R5581", "sforza_r5581.md", "1472", "R5581", "full",
@@ -174,7 +174,7 @@ def build():
         lines.append("")
     head = [START, "",
             f"**{letters} edycji listów szyfrowanych** · {full} przeczytanych w co najmniej 95% słów · "
-            f"{verified} sprawdzona na skanach z drugą, niezależną transkrypcją.", "",
+            f"{verified} sprawdzone na skanach z drugą, niezależną transkrypcją.", "",
             "Pasek pokazuje, jaka część słów szyfru w naszej edycji czyta się jako sens. Słowa z luką (`[...]`) "
             "lub znakiem zapytania liczą się jako nieprzeczytane, a tekstu jawnego nie liczymy. Wartości znaków "
             "ustalone z sensu nie obniżają paska; wymienia je opis każdego listu. Status „Pełny odczyt” to odczyt "
