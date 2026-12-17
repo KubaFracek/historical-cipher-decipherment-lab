@@ -22,4 +22,6 @@ def test_numbers_are_fixed_per_shape():
         if m.isdigit():
             seen.setdefault(b, set()).add(m)
     assert len(toks) == 278
+    r5482 = [t for _, r in exp41.read_tokens(HERE / "r5482_tokens.txt") for t in r]
+    assert len(r5482) == 316
     assert all(len(v) == 1 for b, v in seen.items() if b != "M87")

@@ -1,0 +1,16 @@
+# R5482 (one page, signed "Idem"), first pass from the DECODE image (research use only). Same notation as r5485_p1_tokens.txt.
+# S = sigma-like sign with a flag; d/ = d with a flag; &/& = alpha-like sign; 5/ = 5 with a bar; f/ = looped f with a stroke; H/ = H with a stroke;
+# Z+ = z with a stroke through its foot; q/ = q with a stroke below; m+ n+ = m, n with a crossed tail; xo = x with a small o; pi = two-legged sign
+01 L2 H30 p o t o 4 b m+ A13 a 7 H3 H/ f/ Z19 y H6 H29 M2 e39 H1 H26 L4 A13
+02 A2 m+ H28 M2 L3 t o q/ H27 m+ L3 H2 H7 A14 D20 Z16 Z16 y H26 A11 e38 M5 D
+03 L3 A11 5/ q/ H Z+ H5 a 5/ c N17 Z+ H4 Z1 H26 &19 N6 H1 Z2 A8 M2 B Z16 Z2 q/
+04 L5 M9 e36 + H27 Z11 4 x H2 H9 M9 7 n+ H20 e1 M8 A11 H2 B M9 A13
+05 A2 H23 S10 A11 S14 A8 & e35 M5 H26 H26 y n+ Z+ H1 S10 & r c t o m+ A2 N20
+06 D N7 m+ H27 N7 n+ Z16 e11 M2 L3 a e1 S14 Z19 Z4 A15 H29 D A11 + A1 xo N7
+07 M1 o t o f/ y n+ n o H1 5/ q/ L2 + A8 N19 H28 e37 M2 L4 M14 o c S10 Z19 e38 d/ N19
+08 H20 H29 7 r & H2 e15 A15 f/ t o q e38 d/ N18 H29 e8 pi3 y H9 7 L4 A13 A2 q/ H28 D
+09 L3 t o m+ H27 q/ L3 H2 S10 N8 Z16 Z2 D L3 a pi H26 n+ e38 H6 N6 5/ c S14 A8 Z4 A12 q/
+10 L5 L4 H2 M5 o t o y n+ Z+ H1 A8 H2 H/ M6 H7 S10 H7 e10 m+ N19 N8 N16 r 7 A11
+11 M9 H9 N16 H20 D H8 d/ N19 H3 D S14 A11 e38 d/ N19 H7 H3 M2 S6 M6 5/ S10
+12 S14 N8 Z16 Z2 M2 L3 a g p A11 Z2 H3 H26 S14 H7 L5 Z2 D e36 + e35 H2
+13 e19 Z+ H4 N17 H27 N18 + 4 H29 L4 A15 5/ f/ e20 H7 A12 Z2 A8 H29 L3 e21 H2

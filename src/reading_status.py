@@ -88,7 +88,7 @@ SECTIONS = [
     ("Następne cele", [
         ("R5586 z Sarzany", "BLOCKED.md", "ok. 1464–68", "R5586", "queue", [], "CypherSolver ok. 85%; dziura w karcie"),
         ("Rodzina C (Brandolini)", "BLOCKED.md", "1453", "R5502–R5518", "queue", [], "CypherSolver ok. 65%; skany 200 dpi za słabe"),
-        ("Antonio de Leyva, nomenklator", "leyva_1529.md", "1529", "R5482, R5485", "queue", [], "EXP41: transkrypcja R5485 s. 1, odczytu brak"),
+        ("Antonio de Leyva, nomenklator", "leyva_1529.md", "1529", "R5482, R5485", "queue", [], "EXP41: oba listy przepisane; za mało tekstu, czeka na klucz"),
     ]),
 ]
 

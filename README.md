@@ -60,7 +60,7 @@ Pasek pokazuje, jaka część słów szyfru w naszej edycji czyta się jako sens
 | --- | --- | --- | --- | --- | --- |
 | [R5586 z Sarzany](docs/BLOCKED.md) | ok. 1464–68 | R5586 | — | ![W kolejce](assets/status/queue.svg) | CypherSolver ok. 85%; dziura w karcie |
 | [Rodzina C (Brandolini)](docs/BLOCKED.md) | 1453 | R5502–R5518 | — | ![W kolejce](assets/status/queue.svg) | CypherSolver ok. 65%; skany 200 dpi za słabe |
-| [Antonio de Leyva, nomenklator](docs/leyva_1529.md) | 1529 | R5482, R5485 | — | ![W kolejce](assets/status/queue.svg) | EXP41: transkrypcja R5485 s. 1, odczytu brak |
+| [Antonio de Leyva, nomenklator](docs/leyva_1529.md) | 1529 | R5482, R5485 | — | ![W kolejce](assets/status/queue.svg) | EXP41: oba listy przepisane; za mało tekstu, czeka na klucz |
 
 <!-- reading-status:end -->
 
@@ -106,7 +106,7 @@ Pasek pokazuje, jaka część słów szyfru w naszej edycji czyta się jako sens
 
 **[A second transcription for three Bologna letters · EXP40](docs/sforza_second_check.md)** · Our sign lists of R5528, R5579 and R5488 compared with prabal-rje's earlier, independent transcription of the same DECODE images: the same sign at 88–93% of places, the rest mostly in a few shape classes he merges and we split (the closed-loop *a*, two nulls). Every difference in all three letters was checked on the image and supports our reading; one sign stays open (R5528).
 
-**[Antonio de Leyva, 1529 · EXP41](docs/leyva_1529.md)** · Work in progress: a first transcription of the coded runs in R5485 (278 signs) and what they show about the system (code-list entries with numbers, letter signs with vowel-like marks). Nothing deciphered yet.
+**[Antonio de Leyva, 1529 · EXP41](docs/leyva_1529.md)** · Work in progress: a first transcription of the coded runs in R5485 (278 signs) and what they show about the system (code-list entries with numbers, letter signs with vowel-like marks). R5482 transcribed as well. Nothing deciphered: two short letters with no shared code group are too little to rebuild the code list.
 
 **[Seven letters from Sarzana on Florence, Genoa and Corsica · EXP39](docs/sforza_sarzana.md)** · Sign family B of cart. 1598 (R5562, R5572, R5573, R5575–R5577), an independent second reading of a family first solved on CypherSolver (`sarzana1477`). It adds the unread second letter of R5573, reads Genoa where the first reading has Siena, resolves several open words and argues for a date before 1470. An agent at Sarzana reports on the Campofregoso lords Ludovico and Tomasino, Ludovico's hope of being made governor of Genoa by the duchess, Tomasino's plans for Corsica, Florence, Iovan Coscia and duke John, and his own election as chancellor of Volterra.
 
