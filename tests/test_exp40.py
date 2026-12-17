@@ -35,3 +35,9 @@ def test_adjudication_table():
 def test_adjudication_r5579():
     rows = list(csv.DictReader(open(HERE / "adjudication_r5579.tsv", encoding="utf8"), delimiter="\t"))
     assert rows and all(r["verdict"] in {"ours", "ours by sense", "same sign"} for r in rows)
+
+
+def test_adjudication_r5488():
+    rows = list(csv.DictReader(open(HERE / "adjudication_r5488.tsv", encoding="utf8"), delimiter="\t"))
+    assert rows and all(r["verdict"] in {"ours", "ours by sense", "same sign"} for r in rows)
+    assert all(len(r) == 6 and None not in r.values() for r in rows)
