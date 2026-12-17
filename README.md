@@ -47,7 +47,7 @@ Independent AI-assisted research initiative
 ## Research reports and data
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](requirements.txt)
-[![Experiments](https://img.shields.io/badge/experiments-EXP00--EXP38-111111.svg)](REPORT.md)
+[![Experiments](https://img.shields.io/badge/experiments-EXP00--EXP39-111111.svg)](REPORT.md)
 [![Blind Benchmarks](https://img.shields.io/badge/blind%20benchmarks-7%2F9%20lang%20%C2%B7%206%2F6%20mono%2Fhomoph-1b5e20.svg)](#blind-benchmark-results-exp03)
 [![Machiavelli 1510](https://img.shields.io/badge/Machiavelli%201510-two%20partial%20decodes-8b1e3f.svg)](docs/cyphersolver_submission_machiavelli_1510.md)
 [![Wave 3 Sforza Breakthrough](https://img.shields.io/badge/Wave%203%20R5464-91.2%25%20lock%20%C2%B7%2080.7%25%20cross--LM%20%C2%B7%20%2B34%CF%83-0d3b66.svg)](#wave-3-breakthrough-over-clustered-sforza-r5464-edition-exp14exp16)
@@ -79,6 +79,8 @@ Independent AI-assisted research initiative
 **[Nicodemo Tranchedini from Florence · EXP31](docs/sforza_nicodemo.md)** · Two postscripts, R5433 and R5435, read with the key sheet that bdudout had identified as Nicodemo's. They report on messer Roberto's contract with Venice and on Gian Filippo Fieschi's plans, very probably at Genoa.
 
 **[Federico of Urbino on a secret league · EXP35](docs/sforza_r5464.md)** · R5464, two pages and about 3,150 signs, read from the first line to the close with the key sheet of EXP29 and EXP32. The King of Sicily offers the Duke of Milan a secret league and a joint contract for the writer, with the Pope as third party. The writer, very probably Federico, is inferred from the key and the content. CypherSolver, prabal-rje and William L. L. Williams V had earlier recovered much of the text from the ciphertext alone.
+
+**[A letter from Sarzana on Florence and Corsica · EXP39](docs/sforza_sarzana.md)** · R5562, the first letter of sign family B of cart. 1598 to be read, solved from its own text without any key. An agent at Sarzana reports on Florence, on Iovan Galeazo seeking a contract with the Florentines, on Tomasino's plans for Corsica and on a Venetian ambassador on his way to Florence and Rome. We found no earlier reading on CypherSolver.
 
 **[A letter on peace and a march from Basel · EXP38](docs/sforza_basilea.md)** · R5462, one page, solved from its own text without any key. The writer urges his lords to hold peace dear and "drink the cup", expects the matter to end as with a sum of thirty thousand Rhenish florins, and reports that the prince of *Lorengia* has left Basel with six thousand men. Three code signs for the parties are not explained. We found no earlier reading of R5462 on CypherSolver.
 
