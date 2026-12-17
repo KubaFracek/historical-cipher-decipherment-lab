@@ -1,4 +1,4 @@
-# Historical Cipher Decipherment Lab — Technical Report (`EXP00`–`EXP39`)
+# Historical Cipher Decipherment Lab — Technical Report (`EXP00`–`EXP40`)
 
 **Author:** Jakub Frąckiewicz · **Frozen Seed:** `20261215` · **Date:** 15 December 2026
 
@@ -7,6 +7,8 @@
 ## Overview
 
 **[EXP35 · A secret league of Milan, the King of Sicily and the Pope](docs/sforza_r5464.md), 17 December 2026.** The [decoder](experiments/exp35_sforza_r5464/run.py) applies ms. Albertoni 97, f. 75r, the sheet of EXP29 and EXP32, to the two pages of R5464. A letter-pair model built only from the EXP29 letters scores the decode at −2.37 a letter, against −2.96 for the best of 200 shuffled keys. Our letters agree at 0.83 with the earlier text made from the ciphertext alone. Sender and date are inferences, and a few places stay doubtful. The transcription was not repeated blind.
+
+**[EXP40 · A second transcription for three Bologna letters](docs/sforza_second_check.md), 17 December 2026.** CypherSolver keeps our readings of R5528, R5579 and R5488 (`nicolobologna1472`) at *read in part*: one reader, no second transcription. prabal-rje's earlier transcription of the same images was aligned with ours by [`run.py`](experiments/exp40_sforza_second_check/run.py). It gives the same sign at 93.1% of R5528, 93.0% and 91.3% of the two pages of R5579 and 88.1% of R5488. Most differences fall in a few classes: he reads the closed loop with a middle stem (A2, *a*) as r, and two nulls of the key sheet's null line as letters. In R5528 every isolated difference, and samples of each class, were looked at on the image, and all support our signs ([verdicts](experiments/exp40_sforza_second_check/adjudication_r5528.tsv)). One sign, a bare 3 in *d[e] questo*, stays open. The isolated differences in R5579 and R5488 are not yet all checked.
 
 **[EXP39 · Seven letters from Sarzana on Florence, Genoa and Corsica](docs/sforza_sarzana.md), 17 December 2026.** R5562, sign family B of cart. 1598, was solved from the ciphertext alone with simulated annealing on four-letter runs of Renaissance Italian; a few values were set by hand from the words. The same key then read R5572, R5573 (two letters), R5575, R5576 and R5577, adding only a lone cross for *b*, a plain *n* for *v* and five nulls. The [decoder](experiments/exp39_sforza_sarzana/run.py) gives Italian for 3,712 signs; a few words are flagged as not understood. Letter pairs of five other Sforza editions score the key at −2.39 a letter, against −3.42 for the best of 200 shuffled keys. CypherSolver had solved the family first (`targets/sarzana1477`, 15 Nov 2026); we found that after our readings were made and used none of it, so this is an independent second reading. New here are the second letter of R5573, *Zenoa* for the first reading's *Seno*, several resolved words and a dating argument (Piero di Cosimo, John of Anjou and Giovanni Cossa alive) for 1464–1468 rather than 1477–1479. R5586 is not read here. The transcriptions were not repeated blind.
 
@@ -50,7 +52,7 @@ The [follow-up script](experiments/exp21_wessel_dorffler/review.py) replays 75 l
 
 **Addendum, 16 December 2026.** The [R5464 pair test](docs/sforza_r5464_s07.md) uses the public CypherSolver v3 key and 3,279 tokens. The [follow-up](docs/sforza_r5464_cross_read.md) credits the November rule to CypherSolver, replays all 3,169 edited tokens and checks eight predictions for s29 across three alternate transcriptions. The earlier W80 experiment uses 3,360 tokens and remains unchanged. See also the [I/3 comparison](docs/machiavelli_i3.md) for the limits of the signature and superscript evidence.
 
-The original `EXP00`–`EXP20` pipeline is documented below. EXP21 to EXP39 have their own source lists and reproduction instructions in the linked studies.
+The original `EXP00`–`EXP20` pipeline is documented below. EXP21 to EXP40 have their own source lists and reproduction instructions in the linked studies.
 
 ## EXP00 — Archival Research & Disjoint Catalog (`experiments/exp00_research_and_target_catalog/metrics.json`)
 
