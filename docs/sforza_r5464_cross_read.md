@@ -1,5 +1,7 @@
 # R5464 · Comparing two generations of transcription
 
+> **Update, 17 December 2026.** The key sheet has been found and the whole letter is read in [EXP35](sforza_r5464.md). This page records the earlier work.
+
 **ASMi, Carteggio Sforzesco, cart. 1597, no. 164 · EXP15 follow-up · 16 December 2026 · Partial reading**
 
 The December key and the November corrections answer different questions. Combining them recovers *scrivere* and *pvblico* directly in the older transcription. A separate test with three alternate segmentations supports *per li bisogni* and *per satisfare* without supplying letters from the edited Italian. There is also a possible new division of words before *a Milano* on the second page.

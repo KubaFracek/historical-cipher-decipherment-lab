@@ -10,7 +10,7 @@ Independent AI-assisted research initiative
 
 ![](assets/nav-document.svg) [Sforza – R5463](docs/sforza_r5463.md) ![W trakcie badań](assets/nav-ongoing.svg)
 
-![](assets/nav-document.svg) [Sforza – R5464](docs/sforza_r5464_cross_read.md) ![W trakcie badań](assets/nav-ongoing.svg)
+![](assets/nav-document.svg) [Sforza – R5464](docs/sforza_r5464.md) ![W trakcie badań](assets/nav-ongoing.svg)
 
 ![](assets/nav-document.svg) [Sforza – R5528](docs/sforza_r5528.md) ![W trakcie badań](assets/nav-ongoing.svg)
 
@@ -47,11 +47,11 @@ Independent AI-assisted research initiative
 ## Research reports and data
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](requirements.txt)
-[![Experiments](https://img.shields.io/badge/experiments-EXP00--EXP34-111111.svg)](REPORT.md)
+[![Experiments](https://img.shields.io/badge/experiments-EXP00--EXP35-111111.svg)](REPORT.md)
 [![Blind Benchmarks](https://img.shields.io/badge/blind%20benchmarks-7%2F9%20lang%20%C2%B7%206%2F6%20mono%2Fhomoph-1b5e20.svg)](#blind-benchmark-results-exp03)
 [![Machiavelli 1510](https://img.shields.io/badge/Machiavelli%201510-two%20partial%20decodes-8b1e3f.svg)](docs/cyphersolver_submission_machiavelli_1510.md)
 [![Wave 3 Sforza Breakthrough](https://img.shields.io/badge/Wave%203%20R5464-91.2%25%20lock%20%C2%B7%2080.7%25%20cross--LM%20%C2%B7%20%2B34%CF%83-0d3b66.svg)](#wave-3-breakthrough-over-clustered-sforza-r5464-edition-exp14exp16)
-[![Unit Tests](https://img.shields.io/badge/tests-123%2F123%20passing-2a7b6f.svg)](tests/)
+[![Unit Tests](https://img.shields.io/badge/tests-128%2F128%20passing-2a7b6f.svg)](tests/)
 [![License: MIT](https://img.shields.io/badge/code%20license-MIT-lightgrey.svg)](LICENSE)
 
 **By [Jakub Frąckiewicz](https://github.com/KubaFracek)** · *Computational cryptanalysis of 15th–19th century European archival ciphers (monoalphabetic, homophonic, null-augmented, and diplomatic nomenclators) — with negative controls and explicit transcription doubts.*
@@ -78,6 +78,8 @@ Independent AI-assisted research initiative
 
 **[Nicodemo Tranchedini from Florence · EXP31](docs/sforza_nicodemo.md)** · Two postscripts, R5433 and R5435, read with the key sheet that bdudout had identified as Nicodemo's. They report on messer Roberto's contract with Venice and on Gian Filippo Fieschi's plans, very probably at Genoa.
 
+**[Federico of Urbino on a secret league · EXP35](docs/sforza_r5464.md)** · R5464, two pages and about 3,150 signs, read from the first line to the close with the key sheet of EXP29 and EXP32. The King of Sicily offers the Duke of Milan a secret league and a joint contract for the writer, with the Pope as third party. The writer, very probably Federico, is inferred from the key and the content. CypherSolver, prabal-rje and William L. L. Williams V had earlier recovered much of the text from the ciphertext alone.
+
 **[The galleys of Genoa and Provence · EXP34](docs/sforza_galee.md)** · R5459 and R5460, two unsigned slips from Genoa, read in sentences with the key sheet of Blasio de Gradi. On 20 December the galleys are back from the Kingdom of Naples, and six are missing after a storm; a day later the corsair Scarinchio has left to go raiding with those of Provence. The year is probably 1459 or 1460. We found no earlier reading on CypherSolver.
 
 **[Blasio de Gradi in Genoa · EXP33](docs/sforza_blasio.md)** · Three letters signed *Blasius* (R5391, R5568, R5574), read in sentences with a key sheet of 22 November 1458 that we found in the Milanese register. A decipherment of the time under R5391 confirms the key. Blasio presses archbishop Paolo Fregoso to make himself lord of Genoa, and promises the Duke that his hand in it will never be proved. prabal-rje had decoded rows of R5574 from the ciphertext, and ajbeling had transcribed the old decipherment.
@@ -92,7 +94,7 @@ Independent AI-assisted research initiative
 
 **[Sforza R5445 · EXP27](docs/sforza_r5445.md)** · A postscript by Johannes Bonus on a plan to take Castelbaldo, read through with the key page that Beling had proposed for related letters. It builds on a partial decode by prabal-rje.
 
-**R5464 follow-up, 16 December 2026.** The [comparison of transcriptions](docs/sforza_r5464_cross_read.md) supports *per li bisogni* and *per satisfare* and proposes *ma ese[n]do venvto a Milano*. The [24-pair test](docs/sforza_r5464_s07.md) evaluates a rule already recorded by CypherSolver on 7 November. The [image review](docs/sforza_r5464_review.md) confirms all 24 pairs on the scans and finds one more *t*. Other signs remain open. The earlier W80 percentages measure key stability.
+**R5464 follow-up, 16 December 2026 (superseded by EXP35).** The [comparison of transcriptions](docs/sforza_r5464_cross_read.md) supports *per li bisogni* and *per satisfare* and proposes *ma ese[n]do venvto a Milano*. The [24-pair test](docs/sforza_r5464_s07.md) evaluates a rule already recorded by CypherSolver on 7 November. The [image review](docs/sforza_r5464_review.md) confirms all 24 pairs on the scans and finds one more *t*. Other signs remain open. The earlier W80 percentages measure key stability.
 
 1. **What We Built (`EXP00`–`EXP08`, frozen `seed=20261215`):**
    - A strictly disjoint archival catalog separating **9 historical benchmark ciphers with known keys** (`14,161` tokens across **Latin, Italian, French, German, Spanish, and Polish**) from **15 genuinely unsolved or partially unread archival manuscripts** (`9,558` tokens: `13` verified `0%` unread + `2` partially unread as of 15 December 2026, sourced from DECODE/DECRYPT and MIT-licensed diplomatic transcriptions; zero SHA-256 overlap).

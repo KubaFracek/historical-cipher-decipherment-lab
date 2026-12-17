@@ -1,10 +1,12 @@
-# Historical Cipher Decipherment Lab — Technical Report (`EXP00`–`EXP34`)
+# Historical Cipher Decipherment Lab — Technical Report (`EXP00`–`EXP35`)
 
 **Author:** Jakub Frąckiewicz · **Frozen Seed:** `20261215` · **Date:** 15 December 2026
 
 ---
 
 ## Overview
+
+**[EXP35 · A secret league of Milan, the King of Sicily and the Pope](docs/sforza_r5464.md), 17 December 2026.** The [decoder](experiments/exp35_sforza_r5464/run.py) applies ms. Albertoni 97, f. 75r, the sheet of EXP29 and EXP32, to the two pages of R5464. A letter-pair model built only from the EXP29 letters scores the decode at −2.37 a letter, against −2.96 for the best of 200 shuffled keys. Our letters agree at 0.83 with the earlier text made from the ciphertext alone. Sender and date are inferences, and a few places stay doubtful. The transcription was not repeated blind.
 
 **[EXP34 · Two slips on the galleys of Genoa and Provence](docs/sforza_galee.md), 17 December 2026.** The [decoder](experiments/exp34_sforza_galee/run.py) applies the key sheet of EXP33 to R5459 and R5460, with its nulls and three of its word signs. A letter-pair model built only from the EXP33 letters scores the decode at −2.56 a letter, against −3.71 for the best of 200 shuffled keys. The slips give day and month but no year and no name. The transcription was not repeated blind.
 
@@ -40,7 +42,7 @@ The [follow-up script](experiments/exp21_wessel_dorffler/review.py) replays 75 l
 
 **Addendum, 16 December 2026.** The [R5464 pair test](docs/sforza_r5464_s07.md) uses the public CypherSolver v3 key and 3,279 tokens. The [follow-up](docs/sforza_r5464_cross_read.md) credits the November rule to CypherSolver, replays all 3,169 edited tokens and checks eight predictions for s29 across three alternate transcriptions. The earlier W80 experiment uses 3,360 tokens and remains unchanged. See also the [I/3 comparison](docs/machiavelli_i3.md) for the limits of the signature and superscript evidence.
 
-The original `EXP00`–`EXP20` pipeline is documented below. EXP21 to EXP34 have their own source lists and reproduction instructions in the linked studies.
+The original `EXP00`–`EXP20` pipeline is documented below. EXP21 to EXP35 have their own source lists and reproduction instructions in the linked studies.
 
 ## EXP00 — Archival Research & Disjoint Catalog (`experiments/exp00_research_and_target_catalog/metrics.json`)
 

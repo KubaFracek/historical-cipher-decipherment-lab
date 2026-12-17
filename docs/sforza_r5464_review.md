@@ -1,5 +1,7 @@
 # R5464 · The pair s07 + s15 on the DECODE images
 
+> **Update, 17 December 2026.** The key sheet has been found and the whole letter is read in [EXP35](sforza_r5464.md). This page records the earlier work.
+
 **ASMi, Carteggio Visconteo-Sforzesco, cart. 1597, no. 164 · DECODE R5464, image I30508, two pages · EXP15 follow-up · 16 December 2026 · In progress**
 
 In all 24 places where `s07` is followed by `s15`, the two public boxes cover one sign: two small circles joined by a line, the usual sign for *t*. This confirms on the manuscript a rule that [CypherSolver](https://github.com/dbourdeau/cyphersolver/blob/08ef4d3ac094b30ce81751003821fc63246aa657/targets/sforza1597/token_rules.py) already used in November. It closes the question left open in our [test without images](sforza_r5464_s07.md).
