@@ -60,7 +60,7 @@ Pasek pokazuje, jaka część słów szyfru w naszej edycji czyta się jako sens
 | --- | --- | --- | --- | --- | --- |
 | [R5586 z Sarzany](docs/BLOCKED.md) | ok. 1464–68 | R5586 | — | ![W kolejce](assets/status/queue.svg) | CypherSolver ok. 85%; dziura w karcie |
 | [Rodzina C (Brandolini)](docs/BLOCKED.md) | 1453 | R5502–R5518 | — | ![W kolejce](assets/status/queue.svg) | CypherSolver ok. 65%; skany 200 dpi za słabe |
-| [Antonio de Leyva, nomenklator](docs/BLOCKED.md) | 1529 | R5482, R5485 | — | ![W kolejce](assets/status/queue.svg) | nieczytane przez nikogo |
+| [Antonio de Leyva, nomenklator](docs/leyva_1529.md) | 1529 | R5482, R5485 | — | ![W kolejce](assets/status/queue.svg) | EXP41: transkrypcja R5485 s. 1, odczytu brak |
 
 <!-- reading-status:end -->
 
@@ -71,7 +71,7 @@ Pasek pokazuje, jaka część słów szyfru w naszej edycji czyta się jako sens
 ## Research reports and data
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](requirements.txt)
-[![Experiments](https://img.shields.io/badge/experiments-EXP00--EXP40-111111.svg)](REPORT.md)
+[![Experiments](https://img.shields.io/badge/experiments-EXP00--EXP41-111111.svg)](REPORT.md)
 [![Blind Benchmarks](https://img.shields.io/badge/blind%20benchmarks-7%2F9%20lang%20%C2%B7%206%2F6%20mono%2Fhomoph-1b5e20.svg)](#blind-benchmark-results-exp03)
 [![Machiavelli 1510](https://img.shields.io/badge/Machiavelli%201510-two%20partial%20decodes-8b1e3f.svg)](docs/cyphersolver_submission_machiavelli_1510.md)
 [![Wave 3 Sforza Breakthrough](https://img.shields.io/badge/Wave%203%20R5464-91.2%25%20lock%20%C2%B7%2080.7%25%20cross--LM%20%C2%B7%20%2B34%CF%83-0d3b66.svg)](#wave-3-breakthrough-over-clustered-sforza-r5464-edition-exp14exp16)
@@ -104,7 +104,9 @@ Pasek pokazuje, jaka część słów szyfru w naszej edycji czyta się jako sens
 
 **[Federico of Urbino on a secret league · EXP35](docs/sforza_r5464.md)** · R5464, two pages and about 3,150 signs, read from the first line to the close with the key sheet of EXP29 and EXP32. The King of Sicily offers the Duke of Milan a secret league and a joint contract for the writer, with the Pope as third party. The writer, very probably Federico, is inferred from the key and the content. CypherSolver, prabal-rje and William L. L. Williams V had earlier recovered much of the text from the ciphertext alone.
 
-**[A second transcription for three Bologna letters · EXP40](docs/sforza_second_check.md)** · Our sign lists of R5528, R5579 and R5488 compared with prabal-rje's earlier, independent transcription of the same DECODE images: the same sign at 88–93% of places, the rest mostly in a few shape classes he merges and we split (the closed-loop *a*, two nulls). In R5528 the differences were checked on the image and support our signs; one sign stays open.
+**[A second transcription for three Bologna letters · EXP40](docs/sforza_second_check.md)** · Our sign lists of R5528, R5579 and R5488 compared with prabal-rje's earlier, independent transcription of the same DECODE images: the same sign at 88–93% of places, the rest mostly in a few shape classes he merges and we split (the closed-loop *a*, two nulls). Every difference in all three letters was checked on the image and supports our reading; one sign stays open (R5528).
+
+**[Antonio de Leyva, 1529 · EXP41](docs/leyva_1529.md)** · Work in progress: a first transcription of the coded runs in R5485 (278 signs) and what they show about the system (code-list entries with numbers, letter signs with vowel-like marks). Nothing deciphered yet.
 
 **[Seven letters from Sarzana on Florence, Genoa and Corsica · EXP39](docs/sforza_sarzana.md)** · Sign family B of cart. 1598 (R5562, R5572, R5573, R5575–R5577), an independent second reading of a family first solved on CypherSolver (`sarzana1477`). It adds the unread second letter of R5573, reads Genoa where the first reading has Siena, resolves several open words and argues for a date before 1470. An agent at Sarzana reports on the Campofregoso lords Ludovico and Tomasino, Ludovico's hope of being made governor of Genoa by the duchess, Tomasino's plans for Corsica, Florence, Iovan Coscia and duke John, and his own election as chancellor of Volterra.
 

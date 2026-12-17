@@ -1,0 +1,24 @@
+# R5485 p.1 coded runs, first pass from the DECODE image (research use only). Tokens: base sign + marks.
+# digits = superscript number; + = cross above; - = stroke after; '' = two ticks below; _ = underlined; / = struck through
+# =: equals sign with dots; v = triangle; P = box with a tail; & = alpha-like sign; Y/ = struck y-like sign; † = tall cross
+# clear before: "...per la quale ho visto quanto in essa se contene."
+01 M: vo t5 e24 L m18 y- =: † A/ L17 c'' b/ ss c+ o14 P20 x+ yo+
+02 n- 4 Xo y+ m18 f- x+ g23 b/ g to y- x30 q13 &15 n'' z10 k t5
+03 R+ y+ &/ ye h b d27 n g+ L+ f22 y x30 q13 4+ g d27 t5 m18 c-
+04 p15 L17 ss &/ ie a vo y- i19 t5 g23 h'' y+ m+ c+ G35 p15 yo+ y+
+05 g23 b/ y+ t5 o14 P20 f22 y m+ n i- q/ y- i h n+ p15 o14 d_ & f
+06 v b c_ y+ f =: n m'' =: d27 t5 k_ y h k- ie v a+ m+ f-
+07 k- f22 e24 m- n'' r12 k- m+ c'' L17 r12 h c'' z10 n h_ y+
+# clear: "et facia quello che piu conviene al servitio del Imperatore./ Fatio saper a V.S. come"
+08 p15 N M o14 b- m18 y+ f a+ g23 y- a- m-
+09 i+ A/ L17 g i19 m+ n- h g23 y+ h m'' =: x30 q13 =: m18 c d27 v''
+10 z10 M87_ t5 c'' b/ g Xo t5 g23 h- d y+
+# clear: "in servitio de sua M.ta"
+11 p15 L17 n'' k- =: c+ & Y/ g- c'' & p15 m? h y- t5 e24 &15 g-
+12 d y- =: o14 e24 m- h b- n f22 y b- n'' n- i19 m c'' n+ t5
+13 e24 n'' k- =: c+ & Y/ &15 g- i yo+ c y- R d27 & y+ e24 m+
+14 f- yo+ p b+ f22 x+ g23 4+ & A/ t5 m+ †22 y y- i h
+# clear: "Pero m[i] quest'hora solo ho expedito a quella Impresa, de quanto succedera daro aviso a V.S. la quale prego che piu presto sia poss.le"
+15 d27 &/ L17 r12 h'' v z10 yo+ c m+ =: o14 n_ L17 d27 p15 =: f L17 M N
+16 &e z a/
+# clear: "et avisarme continuam.te di quanto fara acio sapia quello havero da fare"
