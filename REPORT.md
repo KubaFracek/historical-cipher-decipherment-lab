@@ -1,10 +1,14 @@
-# Historical Cipher Decipherment Lab — Technical Report (`EXP00`–`EXP29`)
+# Historical Cipher Decipherment Lab — Technical Report (`EXP00`–`EXP31`)
 
 **Author:** Jakub Frąckiewicz · **Frozen Seed:** `20261215` · **Date:** 15 December 2026
 
 ---
 
 ## Overview
+
+**[EXP31 · Two postscripts of Nicodemo Tranchedini](docs/sforza_nicodemo.md), 17 December 2026.** The [decoder](experiments/exp31_sforza_nicodemo/run.py) applies the key sheet DECODE R5318, which bdudout had identified, to R5433 and R5435. Five signs of R5435 are doubtful. The transcription was not repeated blind.
+
+**[EXP30 · Five letters of the Duke of Milan to Otto del Carretto](docs/sforza_carretto.md), 17 December 2026.** The [decoder](experiments/exp30_sforza_carretto/run.py) applies ms. Albertoni 97, f. 69v to R5448, R5449, R5486, R5487 and R5530. A decipherment of the time under R5530 agrees with the decode at 0.914, against at most 0.326 for 200 keys with shuffled values. An earlier attempt to confirm that decipherment without the key, by fitting simple letters, had not beaten its control, because the cipher has signs for groups of letters. Seven signs are doubtful, and the top of R5448 is lost. The transcription was not repeated blind.
 
 **[EXP29 · Letters of Federico, count of Urbino, and Count Jacopo Piccinino](docs/sforza_urbino.md), 17 December 2026.** The [decoder](experiments/exp29_sforza_urbino/run.py) applies ms. Albertoni 97, f. 75r to R5555, R5556, R5559 and R5563. We derived the letter values before we found the sheet, which then confirmed them; prabal-rje had earlier decoded parts of R5559 and R5563 from the ciphertext alone. R5559 and R5556 encipher the same letter twice, and their decodes agree to 0.92, against at most 0.81 for 200 shuffled keys. The meaning of one name sign, perhaps *Florentini*, stays doubtful. The transcription was not repeated blind.
 
@@ -30,7 +34,7 @@ The [follow-up script](experiments/exp21_wessel_dorffler/review.py) replays 75 l
 
 **Addendum, 16 December 2026.** The [R5464 pair test](docs/sforza_r5464_s07.md) uses the public CypherSolver v3 key and 3,279 tokens. The [follow-up](docs/sforza_r5464_cross_read.md) credits the November rule to CypherSolver, replays all 3,169 edited tokens and checks eight predictions for s29 across three alternate transcriptions. The earlier W80 experiment uses 3,360 tokens and remains unchanged. See also the [I/3 comparison](docs/machiavelli_i3.md) for the limits of the signature and superscript evidence.
 
-The original `EXP00`–`EXP20` pipeline is documented below. EXP21 to EXP29 have their own source lists and reproduction instructions in the linked studies.
+The original `EXP00`–`EXP20` pipeline is documented below. EXP21 to EXP31 have their own source lists and reproduction instructions in the linked studies.
 
 ## EXP00 — Archival Research & Disjoint Catalog (`experiments/exp00_research_and_target_catalog/metrics.json`)
 
