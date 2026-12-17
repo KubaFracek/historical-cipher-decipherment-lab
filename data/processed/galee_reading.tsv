@@ -1,0 +1,600 @@
+record	row	sign	value	kind
+5459	01	d	l	sign
+5459	01	g	e	sign
+5459	01	GAL	[Galee]	sign
+5459	01	E	p	sign
+5459	01	2	a	sign
+5459	01	+	r	sign
+5459	01	r	t	sign
+5459	01	y	i	sign
+5459	01	2#	n	sign
+5459	01	L	o	sign
+5459	01	fp	a	sign
+5459	01	q	d	sign
+5459	01	b	i	sign
+5459	01	dd	d	sign
+5459	01	8	e	sign
+5459	01	oo	c	sign
+5459	01	#	e	sign
+5459	01	q	d	sign
+5459	01	8	e	sign
+5459	01	o/	l	sign
+5459	01	9^	m	sign
+5459	01	g	e	sign
+5459	01	F	i	sign
+5459	01	v	s	sign
+5459	01	8	e	sign
+5459	01	m0		null
+5459	01	E	p	sign
+5459	01	#	e	sign
+5459	01	ff	r	sign
+5459	01	T^	c	sign
+5459	01	cb	h	sign
+5459	01	8	e	sign
+5459	01	+	r	sign
+5459	01	#	e	sign
+5459	01	tt	t	sign
+5459	01	o6	o	sign
+5459	01	ff	r	sign
+5459	01	b'	n	sign
+5459	01	T	a	sign
+5459	01	+	r	sign
+5459	01	Fo	o	sign
+5459	01	2#	n	sign
+5459	01	o6	o	sign
+5459	01	q3_0		null
+5459	02	x0		null
+5459	02	m0		null
+5459	02	#p	p	sign
+5459	02	g	e	sign
+5459	02	ff	r	sign
+5459	02	d	l	sign
+5459	02	Fo	o	sign
+5459	02	tt	t	sign
+5459	02	8	e	sign
+5459	02	2p	m	sign
+5459	02	E	p	sign
+5459	02	o6	o	sign
+5459	02	T^	c	sign
+5459	02	Fo	o	sign
+5459	02	b'	n	sign
+5459	02	r	t	sign
+5459	02	+	r	sign
+5459	02	T	a	sign
+5459	02	ff	r	sign
+5459	02	F	i	sign
+5459	02	L	o	sign
+5459	02	hh0		null
+5459	02	Vo0		null
+5459	02	pp	q	sign
+5459	02	o^	u	sign
+5459	02	8	e	sign
+5459	02	d	l	sign
+5459	02	o/	l	sign
+5459	02	g	e	sign
+5459	02	dd	d	sign
+5459	02	#	e	sign
+5459	02	#p	p	sign
+5459	02	ff	r	sign
+5459	02	o6	o	sign
+5459	02	qq	u	sign
+5459	02	b	i	sign
+5459	02	b'	n	sign
+5459	02	oo	c	sign
+5459	02	y	i	sign
+5459	02	2	a	sign
+5459	02	7	g	sign
+5459	02	F	i	sign
+5459	02	fp	a	sign
+5459	03	p^	s	sign
+5459	03	o6	o	sign
+5459	03	2#	n	sign
+5459	03	Fo	o	sign
+5459	03	E	p	sign
+5459	03	T	a	sign
+5459	03	ff	r	sign
+5459	03	r	t	sign
+5459	03	y	i	sign
+5459	03	tt	t	sign
+5459	03	8	e	sign
+5459	03	q	d	sign
+5459	03	g	e	sign
+5459	03	÷	q	sign
+5459	03	V	u	sign
+5459	03	b	i	sign
+5459	03	ee0		null
+5459	03	x0		null
+5459	03	v	s	sign
+5459	03	oo	c	sign
+5459	03	fp	a	sign
+5459	03	ff	r	sign
+5459	03	y	i	sign
+5459	03	b'	n	sign
+5459	03	T^	c	sign
+5459	03	cb	h	sign
+5459	03	b	i	sign
+5459	03	Fo	o	sign
+5459	03	g	e	sign
+5459	03	tt	t	sign
+5459	03	d	l	sign
+5459	03	L	o	sign
+5459	03	b+	f	sign
+5459	03	o/	l	sign
+5459	03	Fo	o	sign
+5459	03	+	r	sign
+5459	03	#	e	sign
+5459	03	2#	n	sign
+5459	03	r	t	sign
+5459	03	y	i	sign
+5459	03	b'	n	sign
+5459	03	Fo	o	sign
+5459	03	it0		null
+5459	04	-q0		null
+5459	04	p^	s	sign
+5459	04	L	o	sign
+5459	04	2#	n	sign
+5459	04	o6	o	sign
+5459	04	2	a	sign
+5459	04	b'	n	sign
+5459	04	q	d	sign
+5459	04	fp	a	sign
+5459	04	r	t	sign
+5459	04	#	e	sign
+5459	04	T^	c	sign
+5459	04	o^	u	sign
+5459	04	9^	m	sign
+5459	04	o/	l	sign
+5459	04	o6	o	sign
+5459	04	ff	r	sign
+5459	04	Fo	o	sign
+5459	04	[hole]		gap
+5459	04	b	i	sign
+5459	04	÷	q	sign
+5459	04	V	u	sign
+5459	04	fp	a	sign
+5459	04	o/	l	sign
+5459	04	y	i	sign
+5459	04	qq	u	sign
+5459	04	2	a	sign
+5459	04	2#	n	sign
+5459	04	Fo	o	sign
+5459	04	F	i	sign
+5459	04	b'	n	sign
+5459	04	oo	c	sign
+5459	04	o6	o	sign
+5459	04	+	r	sign
+5459	04	p^	s	sign
+5459	04	L	o	sign
+5459	04	no0		null
+5459	04	cg0		null
+5459	04	d	l	sign
+5459	04	fp	a	sign
+5459	05	a^	b	sign
+5459	05	+	r	sign
+5459	05	y	i	sign
+5459	05	p-	g	sign
+5459	05	T	a	sign
+5459	05	tt	t	sign
+5459	05	2	a	sign
+5459	05	ff	r	sign
+5459	05	g	e	sign
+5459	05	v	s	sign
+5459	05	r	t	sign
+5459	05	fp	a	sign
+5459	05	2p	m	sign
+5459	05	o6	o	sign
+5459	05	o/	l	sign
+5459	05	r	t	sign
+5459	05	Fo	o	sign
+5459	05	F	i	sign
+5459	05	2#	n	sign
+5459	05	o^	u	sign
+5459	05	T	a	sign
+5459	05	7	g	sign
+5459	05	b	i	sign
+5459	05	tt	t	sign
+5459	05	fp	a	sign
+5459	05	m0		null
+5459	05	q	d	sign
+5459	05	cy0		null
+5459	05	2	a	sign
+5459	05	tt	t	sign
+5459	05	fp	a	sign
+5459	05	x0		null
+5459	05	F	i	sign
+5459	05	T	a	sign
+5459	05	b'	n	sign
+5459	05	qq	u	sign
+5459	05	8	e	sign
+5459	05	dd	d	sign
+5459	05	b	i	sign
+5459	05	#	e	sign
+5459	06	V	u	sign
+5459	06	y	i	sign
+5459	06	7	g	sign
+5459	06	8	e	sign
+5459	06	v	s	sign
+5459	06	b	i	sign
+5459	06	2p	m	sign
+5459	06	2	a	sign
+5459	06	E	p	sign
+5459	06	+	r	sign
+5459	06	y	i	sign
+5459	06	9^	m	sign
+5459	06	T	a	sign
+5459	06	q	d	sign
+5459	06	cg0		null
+5459	06	g	e	sign
+5459	06	T^	c	sign
+5459	06	x0		null
+5459	06	8	e	sign
+5459	06	m0		null
+5459	06	2p	m	sign
+5459	06	//	b	sign
+5459	06	ff	r	sign
+5459	06	12_0		null
+5459	06	y	i	sign
+5459	06	p^	s	sign
+5459	06	x0		null
+5459	06	do0		null
+5459	06	bb3_0		null
+5459	06	cf0		null
+5459	06	it0		null
+5460	01	r?	t	doubtful
+5460	01	o^	u	sign
+5460	01	tt	t	sign
+5460	01	8	e	sign
+5460	01	d	l	sign
+5460	01	g	e	sign
+5460	01	GAL	[Galee]	sign
+5460	01	q	d	sign
+5460	01	#	e	sign
+5460	01	ZEN	[Zenoa]	sign
+5460	01	8	e	sign
+5460	01	r	t	sign
+5460	01	dd	d	sign
+5460	01	g	e	sign
+5460	01	#p	p	sign
+5460	01	+	r	sign
+5460	01	o6	o	sign
+5460	01	V	u	sign
+5460	01	b	i	sign
+5460	01	2#	n	sign
+5460	01	oo	c	sign
+5460	01	F	i	sign
+5460	01	fp	a	sign
+5460	01	E	p	sign
+5460	01	2	a	sign
+5460	01	ff	r	sign
+5460	01	tt	t	sign
+5460	01	y	i	sign
+5460	01	+	r	sign
+5460	01	o6	o	sign
+5460	01	b'	n	sign
+5460	01	L	o	sign
+5460	01	q	d	sign
+5460	01	m0		null
+5460	01	8	e	sign
+5460	01	d	l	sign
+5460	01	ff	r	sign
+5460	01	#	e	sign
+5460	01	7	g	sign
+5460	01	2#	n	sign
+5460	01	Fo	o	sign
+5460	01	q3_0		null
+5460	01	cy0		null
+5460	02	-q0		null
+5460	02	T	a	sign
+5460	02	q	d	sign
+5460	02	qq	u	sign
+5460	02	b	i	sign
+5460	02	dd	d	sign
+5460	02	F	i	sign
+5460	02	dd	d	sign
+5460	02	cg0		null
+5460	02	do0		null
+5460	02	8	e	sign
+5460	02	q	d	sign
+5460	02	g	e	sign
+5460	02	oo	c	sign
+5460	02	#	e	sign
+5460	02	2p	m	sign
+5460	02	//	b	sign
+5460	02	ff	r	sign
+5460	02	8	e	sign
+5460	02	it0		null
+5460	02	T^	c	sign
+5460	02	b	i	sign
+5460	02	b'	n	sign
+5460	02	pp	q	sign
+5460	02	o^	u	sign
+5460	02	#	e	sign
+5460	02	dd	d	sign
+5460	02	8	e	sign
+5460	02	E	p	sign
+5460	02	ff	r	sign
+5460	02	Fo	o	sign
+5460	02	V	u	sign
+5460	02	y	i	sign
+5460	02	b'	n	sign
+5460	02	T^	c	sign
+5460	02	F	i	sign
+5460	02	2	a	sign
+5460	02	8	e	sign
+5460	02	r	t	sign
+5460	02	qq	u	sign
+5460	02	2#	n	sign
+5460	02	T	a	sign
+5460	02	cf0		null
+5460	03	cy0		null
+5460	03	dd	d	sign
+5460	03	#	e	sign
+5460	03	ZEN	[Zenoa]	sign
+5460	03	v	s	sign
+5460	03	o6	o	sign
+5460	03	2#	n	sign
+5460	03	L	o	sign
+5460	03	E	p	sign
+5460	03	g	e	sign
+5460	03	ff	r	sign
+5460	03	b+	f	sign
+5460	03	Fo	o	sign
+5460	03	+	r	sign
+5460	03	r	t	sign
+5460	03	o^	u	sign
+5460	03	b'	n	sign
+5460	03	fp	a	sign
+5460	03	dd	d	sign
+5460	03	8	e	sign
+5460	03	p^	s	sign
+5460	03	p_	f	sign
+5460	03	g	e	sign
+5460	03	+	r	sign
+5460	03	ff	r	sign
+5460	03	2	a	sign
+5460	03	tt	t	sign
+5460	03	#	e	sign
+5460	03	q	d	sign
+5460	03	fp	a	sign
+5460	03	o/	l	sign
+5460	03	8	e	sign
+5460	03	T	a	sign
+5460	03	r	t	sign
+5460	03	ff	r	sign
+5460	03	#	e	sign
+5460	03	8	e	sign
+5460	03	tt	t	sign
+5460	03	b'	n	sign
+5460	03	o6	o	sign
+5460	03	2#	n	sign
+5460	04	p^	s	sign
+5460	04	g	e	sign
+5460	04	b'	n	sign
+5460	04	8	e	sign
+5460	04	v	s	sign
+5460	04	2	a	sign
+5460	04	2#	n	sign
+5460	04	Fo	o	sign
+5460	04	o^	u	sign
+5460	04	2	a	sign
+5460	04	hh0		null
+5460	04	m0		null
+5460	04	r	t	sign
+5460	04	qq	u	sign
+5460	04	tt	t	sign
+5460	04	g	e	sign
+5460	04	d	l	sign
+5460	04	8	e	sign
+5460	04	fp	a	sign
+5460	04	o/	l	sign
+5460	04	r	t	sign
+5460	04	ff	r	sign
+5460	04	#	e	sign
+5460	04	9	h	sign
+5460	04	o6	o	sign
+5460	04	p-	g	sign
+5460	04	b	i	sign
+5460	04	p^	s	sign
+5460	04	Fo	o	sign
+5460	04	b'	n	sign
+5460	04	L	o	sign
+5460	04	7	g	sign
+5460	04	F	i	sign
+5460	04	o6	o	sign
+5460	04	2#	n	sign
+5460	04	tt	t	sign
+5460	04	8	e	sign
+5460	04	÷	q	sign
+5460	04	V	u	sign
+5460	04	y	i	sign
+5460	04	m0		null
+5460	04	x0		null
+5460	05	12_0		null
+5460	05	m0		null
+5460	05	oo	c	sign
+5460	05	+	r	sign
+5460	05	8	e	sign
+5460	05	dd	d	sign
+5460	05	o6	o	sign
+5460	05	T^	c	sign
+5460	05	cb	h	sign
+5460	05	g	e	sign
+5460	05	pp	q	sign
+5460	05	qq	u	sign
+5460	05	8	e	sign
+5460	05	d	l	sign
+5460	05	o/	l	sign
+5460	05	#	e	sign
+5460	05	q	d	sign
+5460	05	g	e	sign
+5460	05	ZEN	[Zenoa]	sign
+5460	05	dd	d	sign
+5460	05	#	e	sign
+5460	05	o_	z	sign
+5460	05	2	a	sign
+5460	05	ff	r	sign
+5460	05	2p	m	sign
+5460	05	8	e	sign
+5460	05	+	r	sign
+5460	05	2	a	sign
+5460	05	b'	n	sign
+5460	05	Fo	o	sign
+5460	05	cy0		null
+5460	05	q3_0		null
+5460	05	d	l	sign
+5460	05	g	e	sign
+5460	05	fp	a	sign
+5460	05	o/	l	sign
+5460	05	tt	t	sign
+5460	05	+	r	sign
+5460	05	8	e	sign
+5460	05	it0		null
+5460	06	fp	a	sign
+5460	06	2#	n	sign
+5460	06	q	d	sign
+5460	06	g	e	sign
+5460	06	ff	r	sign
+5460	06	2	a	sign
+5460	06	2#	n	sign
+5460	06	Fo	o	sign
+5460	06	T	a	sign
+5460	06	oo	c	sign
+5460	06	fp	a	sign
+5460	06	L_	x	sign
+5460	06	2	a	sign
+5460	06	p^	s	sign
+5460	06	o^	u	sign
+5460	06	T	a	sign
+5460	06	-q0		null
+5460	06	x0		null
+5460	06	8	e	sign
+5460	06	[hole]		gap
+5460	06	v	s	sign
+5460	06	7	g	sign
+5460	06	2	a	sign
+5460	06	+	r	sign
+5460	06	b	i	sign
+5460	06	2#	n	sign
+5460	06	oo	c	sign
+5460	06	9	h	sign
+5460	06	F	i	sign
+5460	06	o6	o	sign
+5460	06	g	e	sign
+5460	06	r	t	sign
+5460	06	o/	l	sign
+5460	06	Fo	o	sign
+5460	06	b+	f	sign
+5460	06	y	i	sign
+5460	06	+	r	sign
+5460	06	g	e	sign
+5460	06	b'	n	sign
+5460	06	tt	t	sign
+5460	06	b	i	sign
+5460	07	2#	n	sign
+5460	07	L	o	sign
+5460	07	x0		null
+5460	07	T	a	sign
+5460	07	b'	n	sign
+5460	07	q	d	sign
+5460	07	#	e	sign
+5460	07	ff	r	sign
+5460	07	2	a	sign
+5460	07	2#	n	sign
+5460	07	L	o	sign
+5460	07	F	i	sign
+5460	07	b'	n	sign
+5460	07	T^	c	sign
+5460	07	o^	u	sign
+5460	07	ff	r	sign
+5460	07	p^	s	sign
+5460	07	Fo	o	sign
+5460	07	cy0		null
+5460	07	m0		null
+5460	07	it0		null
+5460	07	SIC	[Re de Sicilia]	sign
+5460	07	8	e	sign
+5460	07	+	r	sign
+5460	07	2	a	sign
+5460	07	fp	a	sign
+5460	07	T^	c	sign
+5460	07	T	a	sign
+5460	07	#p	p	sign
+5460	07	o6	o	sign
+5460	07	2	a	sign
+5460	07	Vo0		null
+5460	07	fp	a	sign
+5460	07	b+	f	sign
+5460	07	p_	f	sign
+5460	07	8	e	sign
+5460	07	+	r	sign
+5460	07	9^	m	sign
+5460	07	o6	o	sign
+5460	07	cy0		null
+5460	08	÷	q	sign
+5460	08	V	u	sign
+5460	08	g	e	sign
+5460	08	d	l	sign
+5460	08	o/	l	sign
+5460	08	Fo	o	sign
+5460	08		{cum littera de crenza}	clear
+5460	08	x0		null
+5460	08	qq	u	sign
+5460	08	g	e	sign
+5460	08	9	h	sign
+5460	08	fp	a	sign
+5460	08	q	d	sign
+5460	08	F	i	sign
+5460	08	oo	c	sign
+5460	08	r	t	sign
+5460	08	Fo	o	sign
+5460	08	o/	l	sign
+5460	08	V	u	sign
+5460	08	b	i	sign
+5460	08	x+	x	sign
+5460	08	y	i	sign
+5460	08	9^	m	sign
+5460	08	#	e	sign
+5460	08	L	o	sign
+5460	08	p_	f	sign
+5460	08	ff	r	sign
+5460	08	fp	a	sign
+5460	08	dd	d	sign
+5460	08	#	e	sign
+5460	08	d	l	sign
+5460	08	o6	o	sign
+5460	08	cg0		null
+5460	09	no0		null
+5460	09	m0		null
+5460	09	x0		null
+5460	09	8	e	sign
+5460	09	L_	x	sign
+5460	09	y	i	sign
+5460	09	fp	a	sign
+5460	09	b'	n	sign
+5460	09	o^	u	sign
+5460	09	2	a	sign
+5460	09	q	d	sign
+5460	09	F	i	sign
+5460	09	g	e	sign
+5460	09	o^	u	sign
+5460	09	b	i	sign
+5460	09	b'	n	sign
+5460	09	r	t	sign
+5460	09	y	i	sign
+5460	09	q	d	sign
+5460	09	8	e	sign
+5460	09	oo	c	sign
+5460	09	#	e	sign
+5460	09	2p	m	sign
+5460	09	a^	b	sign
+5460	09	+	r	sign
+5460	09	F	i	sign
+5460	09	p^	s	sign
+5460	09	Vo0		null
+5460	09	12_0		null
+5460	09	d2_0		null
+5460	09	q3_0		null
+5460	09	x0		null
+5460	09	m0		null
+5460	10		{Lo figliolo de lo segnor Tiberto hogi e partito de qui, licenciato soto promisione de la fede che}	clear
+5460	11		{retornera de qui a uno meise.}	clear
