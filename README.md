@@ -6,39 +6,63 @@ Independent AI-assisted research initiative
 
 ## Historical Cryptanalysis
 
-![](assets/nav-document.svg) [Machiavelli – 1510](docs/cyphersolver_submission_machiavelli_1510.md)
+<!-- reading-status:start -->
 
-![](assets/nav-document.svg) [Sforza – R5463](docs/sforza_r5463.md) ![W trakcie badań](assets/nav-ongoing.svg)
+**19 edycji listów szyfrowanych** · 19 przeczytanych w co najmniej 95% słów · 1 sprawdzona na skanach z drugą, niezależną transkrypcją.
 
-![](assets/nav-document.svg) [Sforza – R5464](docs/sforza_r5464.md) ![W trakcie badań](assets/nav-ongoing.svg)
+Pasek pokazuje, jaka część słów szyfru w naszej edycji czyta się jako sens. Słowa z luką (`[...]`) lub znakiem zapytania liczą się jako nieprzeczytane, a tekstu jawnego nie liczymy. Wartości znaków ustalone z sensu nie obniżają paska; wymienia je opis każdego listu. Status „Pełny odczyt” to odczyt jednego czytelnika; „Sprawdzone na skanach” znaczy, że znaki porównano z drugą, niezależną transkrypcją i każdą różnicę obejrzano na skanie ([EXP40](docs/sforza_second_check.md)).
 
-![](assets/nav-document.svg) [Sforza – R5528](docs/sforza_r5528.md) ![W trakcie badań](assets/nav-ongoing.svg)
+### Kancelaria Sforzów · lata 1453–1460
 
-![](assets/nav-document.svg) [Sforza – R5579](docs/sforza_r5579.md) ![W trakcie badań](assets/nav-ongoing.svg)
+| Dokument | Rok | Rekordy | Przeczytane słowa | Status | Uwagi |
+| --- | --- | --- | --- | --- | --- |
+| [Pietro Cotta](docs/sforza_cotta.md) | 1453 | R5437, R5443, R5444, R5467, R5495–R5499, R5507 | ![100%](assets/progress/p1000.svg) | ![Pełny odczyt](assets/status/full.svg) |  |
+| [Johannes Bonus](docs/sforza_bonus.md) | 1453 | R5516, R5519, R5522 | ![100%](assets/progress/p1000.svg) | ![Pełny odczyt](assets/status/full.svg) | dopisek pod R5516 w innym szyfrze nieczytany |
+| [R5445](docs/sforza_r5445.md) | 1453 | R5445 | ![100%](assets/progress/p1000.svg) | ![Pełny odczyt](assets/status/full.svg) |  |
+| [Nicodemo Tranchedini](docs/sforza_nicodemo.md) | ok. 1455 | R5433, R5435 | ![100%](assets/progress/p1000.svg) | ![Pełny odczyt](assets/status/full.svg) |  |
+| [Federico z Urbino do księcia](docs/sforza_r5465.md) | 1457–58 | R5465 | ![99,8%](assets/progress/p0998.svg) | ![Pełny odczyt](assets/status/full.svg) |  |
+| [Federico z Urbino i Jacopo Piccinino](docs/sforza_urbino.md) | 1458–59 | R5555, R5556, R5559, R5563 | ![99,8%](assets/progress/p0998.svg) | ![Pełny odczyt](assets/status/full.svg) |  |
+| [Tajna liga Mediolanu, króla Sycylii i papieża](docs/sforza_r5464.md) | lata 1450. | R5464 | ![100%](assets/progress/p1000.svg) | ![Pełny odczyt](assets/status/full.svg) |  |
+| [Listy do Ottona del Carretto](docs/sforza_carretto.md) | 1458 | R5448, R5449, R5486, R5487, R5530 | ![98,8%](assets/progress/p0988.svg) | ![Pełny odczyt](assets/status/full.svg) |  |
+| [Blasio de Gradi w Genui](docs/sforza_blasio.md) | od 1458 | R5391, R5568, R5574 | ![100%](assets/progress/p1000.svg) | ![Pełny odczyt](assets/status/full.svg) |  |
+| [Galery Genui i Prowansji](docs/sforza_galee.md) | 1459/60 | R5459, R5460 | ![100%](assets/progress/p1000.svg) | ![Pełny odczyt](assets/status/full.svg) |  |
+| [List o nauce łamania szyfrów](docs/sforza_r5463.md) | — | R5463 | ![100%](assets/progress/p1000.svg) | ![Pełny odczyt](assets/status/full.svg) |  |
 
-![](assets/nav-document.svg) [Sforza – R5488](docs/sforza_r5488.md) ![W trakcie badań](assets/nav-ongoing.svg)
+### Kancelaria Sforzów · lata 1464–1472
 
-![](assets/nav-document.svg) [Sforza – R5581](docs/sforza_r5581.md) ![W trakcie badań](assets/nav-ongoing.svg)
+| Dokument | Rok | Rekordy | Przeczytane słowa | Status | Uwagi |
+| --- | --- | --- | --- | --- | --- |
+| [Siedem listów z Sarzany](docs/sforza_sarzana.md) | ok. 1464–68 | R5562, R5572, R5573, R5575–R5577 | ![100%](assets/progress/p1000.svg) | ![Pełny odczyt](assets/status/full.svg) | drugi niezależny odczyt po CypherSolver |
+| [Szpieg w Bolonii · R5528](docs/sforza_r5528.md) | 1471 | R5528 | ![99,4%](assets/progress/p0994.svg) | ![Sprawdzone na skanach](assets/status/verified.svg) | druga transkrypcja + skany; 1 znak otwarty |
+| [Szpieg w Bolonii · R5579](docs/sforza_r5579.md) | 1472 | R5579 | ![100%](assets/progress/p1000.svg) | ![Weryfikacja w toku](assets/status/checking.svg) | druga transkrypcja; skany w toku |
+| [Szpieg w Bolonii · R5488](docs/sforza_r5488.md) | 1472 | R5488 | ![100%](assets/progress/p1000.svg) | ![Weryfikacja w toku](assets/status/checking.svg) | druga transkrypcja; skany w toku |
+| [Szpieg w Bolonii · R5581](docs/sforza_r5581.md) | 1472 | R5581 | ![97,2%](assets/progress/p0972.svg) | ![Pełny odczyt](assets/status/full.svg) | dziury i uszkodzenia w 14 miejscach |
 
-![](assets/nav-document.svg) [Sforza – Pietro Cotta, 1453](docs/sforza_cotta.md) ![W trakcie badań](assets/nav-ongoing.svg)
+### Kancelaria Sforzów · bez daty i XVI wiek
 
-![](assets/nav-document.svg) [Sforza – R5445](docs/sforza_r5445.md) ![W trakcie badań](assets/nav-ongoing.svg)
+| Dokument | Rok | Rekordy | Przeczytane słowa | Status | Uwagi |
+| --- | --- | --- | --- | --- | --- |
+| [Pokój i marsz z Bazylei](docs/sforza_basilea.md) | — | R5462 | ![100%](assets/progress/p1000.svg) | ![Pełny odczyt](assets/status/full.svg) | trzy znaki kodu bez objaśnienia |
+| [Artykuły dla najemnych kapitanów](docs/sforza_summario.md) | — | R5493 | ![100%](assets/progress/p1000.svg) | ![Pełny odczyt](assets/status/full.svg) |  |
+| [Papież, Medyceusze i Szwajcarzy](docs/sforza_verulano.md) | ok. 1513–15 | R5500, R5553 | ![98,2%](assets/progress/p0982.svg) | ![Pełny odczyt](assets/status/full.svg) |  |
 
-![](assets/nav-document.svg) [Sforza – Johannes Bonus, 1453](docs/sforza_bonus.md) ![W trakcie badań](assets/nav-ongoing.svg)
+### Inne archiwa
 
-![](assets/nav-document.svg) [Sforza – Federico of Urbino, 1458–59](docs/sforza_urbino.md) ![W trakcie badań](assets/nav-ongoing.svg)
+| Dokument | Rok | Rekordy | Przeczytane słowa | Status | Uwagi |
+| --- | --- | --- | --- | --- | --- |
+| [Machiavelli · dwie depesze](docs/cyphersolver_submission_machiavelli_1510.md) | 1510 | BNCF V/125, V/134 | — | ![Sprawdzenie odczytu](assets/status/check.svg) | porównanie z wydaniem Fachard 2011 |
+| [Simon Dörffler](docs/dorffler_1689.md) | 1689 | Riksarkivet | — | ![Odczyt częściowy](assets/status/partial.svg) | fragment w liczbach |
+| [Teodor Wessel](docs/wessel_1771.md) | 1771 | AP Łódź | — | ![Odczyt częściowy](assets/status/partial.svg) | niepewne uzupełnienia |
 
-![](assets/nav-document.svg) [Sforza – Federico of Urbino to the Duke, 1457–58](docs/sforza_r5465.md) ![W trakcie badań](assets/nav-ongoing.svg)
+### Następne cele
 
-![](assets/nav-document.svg) [Sforza – letters to Otto del Carretto, 1458](docs/sforza_carretto.md) ![W trakcie badań](assets/nav-ongoing.svg)
+| Dokument | Rok | Rekordy | Przeczytane słowa | Status | Uwagi |
+| --- | --- | --- | --- | --- | --- |
+| [R5586 z Sarzany](docs/BLOCKED.md) | ok. 1464–68 | R5586 | — | ![W kolejce](assets/status/queue.svg) | CypherSolver ok. 85%; dziura w karcie |
+| [Rodzina C (Brandolini)](docs/BLOCKED.md) | 1453 | R5502–R5518 | — | ![W kolejce](assets/status/queue.svg) | CypherSolver ok. 65%; skany 200 dpi za słabe |
+| [Antonio de Leyva, nomenklator](docs/BLOCKED.md) | 1529 | R5482, R5485 | — | ![W kolejce](assets/status/queue.svg) | nieczytane przez nikogo |
 
-![](assets/nav-document.svg) [Sforza – Nicodemo Tranchedini](docs/sforza_nicodemo.md) ![W trakcie badań](assets/nav-ongoing.svg)
-
-![](assets/nav-document.svg) [Sforza – Blasio de Gradi in Genoa](docs/sforza_blasio.md) ![W trakcie badań](assets/nav-ongoing.svg)
-
-![](assets/nav-document.svg) [Wessel – 1771](docs/wessel_1771.md) ![W trakcie badań](assets/nav-ongoing.svg)
-
-![](assets/nav-document.svg) [Dörffler – 1689](docs/dorffler_1689.md) ![W trakcie badań](assets/nav-ongoing.svg)
+<!-- reading-status:end -->
 
 [Ancient Writing Systems ↗](https://github.com/KubaFracek/ancient-scripts-decipherment-lab#ancient-writing-systems)
 
