@@ -40,7 +40,7 @@ oo	t	alphabet 2	two rings joined by a bar
 8h	u	alphabet 1	lying 8
 uu	u	alphabet 2	8 crossed by a bar
 zz	z	alphabet 1	tt
-##	x	alphabet 1	two uprights through one bar; unexplained in R5555, row 1
+##	x	alphabet 1	two uprights through one bar; in R5555 row 1 it stands at a word break (pratica | che) and is taken as a null there
 X	x	not on the sheet	plain numeral in a date
 qa	qua	word signs	bar with a dot below
 qd	que	word signs	bar with a dot above
@@ -81,6 +81,6 @@ u~	u	alphabet 1	lying 8 with a tail
 H=	quale	word signs	H with two bars
 quan	quan	word signs	three uprights through a bar
 c°	Duca de Calabria	names (Dux Calabrie)	c with a bar under a small ring
-c-	?	not on the sheet	c with a bar, only in R5465, 1.19; the sheet has c under two bars for La Maesta soa
+c-	?	not on the sheet	reversed c with a short stroke to the right, only in R5465 1.19, right after the clear word vuy and between two sentences; probably a null (image checked 17 Dec); the sheet has c under two bars for La Maesta soa
 cH	signor Malatesta	names (d. Malatesta)	c with a bar and two uprights
 o	o	plain letter	o, cancelled in R5465, 1.39

@@ -40,7 +40,7 @@ oo	t	alphabet 2	two rings joined by a bar
 8h	u	alphabet 1	lying 8
 uu	u	alphabet 2	8 crossed by a bar
 zz	z	alphabet 1	tt
-##	x	alphabet 1	two uprights through one bar; unexplained in R5555, row 1
+##	x	alphabet 1	two uprights through one bar; in R5555 row 1 it stands at a word break (pratica | che) and is taken as a null there
 X	x	not on the sheet	plain numeral in a date
 qa	qua	word signs	bar with a dot below
 qd	que	word signs	bar with a dot above
