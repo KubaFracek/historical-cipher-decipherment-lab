@@ -1,0 +1,43 @@
+name: Letter catalogue
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "docs/letters/**"
+      - "README.md"
+      - "scripts/catalogue.py"
+      - "scripts/test_catalogue.py"
+      - ".github/workflows/catalogue.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: letter-catalogue
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Test the index and refresh the README
+        run: |
+          python3 scripts/test_catalogue.py
+          python3 scripts/catalogue.py
+          python3 scripts/catalogue.py --check
+          git diff --check
+      - name: Publish changes to the index
+        run: |
+          git add -- README.md MANIFEST.sha256
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh the letter catalogue"
+          git push origin HEAD:main

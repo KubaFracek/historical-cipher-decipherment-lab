@@ -1,10 +1,69 @@
-# Historical Cipher Decipherment Laboratory
+<a id="historical-cipher-decipherment-laboratory"></a>
 
-Independent AI-assisted research initiative
+# Historical Ciphers
 
----
+![Historical Ciphers, a letter with a wax seal above a moonlit city](assets/collection.png)
+
+[Letters](#letters) · [Reading notes](#historical-cryptanalysis) · [Research](#research-reports-and-data) · [Ancient Scripts](https://github.com/KubaFracek/ancient-scripts-decipherment-lab#ancient-writing-systems)
+
+Read [a spy’s letter from Bologna](docs/sforza_r5528.md), follow [news from Genoa](docs/sforza_fiesco.md) or visit [the papers of Teodor Wessel](docs/wessel_1771.md). The letters below span three centuries.
+
+*Po polsku* · Wybierz list z poniższego spisu. Wiele opracowań zawiera też polski przekład.
+
+## Letters
+
+Each entry links to an edition or study. Some cover several letters. A date range is listed under its first year.
+
+<!-- catalogue:start -->
+
+**23 catalogue entries** · [1400s](#1400s) · [1500s](#1500s) · [1600s](#1600s) · [1700s](#1700s) · [Undated](#undated)
+
+### 1400s
+
+- **1450s** · [A secret league of Milan, the king of Sicily and the pope](docs/sforza_r5464.md)
+- **1453** · [Johannes Bonus](docs/sforza_bonus.md)
+- **1453** · [Pietro Cotta](docs/sforza_cotta.md)
+- **1453** · [R5445](docs/sforza_r5445.md)
+- **c. 1455** · [Nicodemo Tranchedini](docs/sforza_nicodemo.md)
+- **1457–58** · [Federico of Urbino to the duke](docs/sforza_r5465.md)
+- **c. 1457–58** · [The Doge of Genoa and the King of France](docs/sforza_fiesco.md)
+- **from 1458** · [Blasio de Gradi in Genoa](docs/sforza_blasio.md)
+- **1458–59** · [Federico of Urbino and Jacopo Piccinino](docs/sforza_urbino.md)
+- **1458** · [Letters to Otto del Carretto](docs/sforza_carretto.md)
+- **1459/60** · [The galleys of Genoa and Provence](docs/sforza_galee.md)
+- **c. 1464–68** · [Seven letters from Sarzana](docs/sforza_sarzana.md)
+- **1471** · [A spy in Bologna · R5528](docs/sforza_r5528.md)
+- **1472** · [A spy in Bologna · R5488](docs/sforza_r5488.md)
+- **1472** · [A spy in Bologna · R5579](docs/sforza_r5579.md)
+- **1472** · [A spy in Bologna · R5581](docs/sforza_r5581.md)
+
+### 1500s
+
+- **1510** · [Machiavelli · two dispatches](docs/cyphersolver_submission_machiavelli_1510.md)
+- **c. 1513–15** · [The pope, the Medici and the Swiss](docs/sforza_verulano.md)
+
+### 1600s
+
+- **1689** · [Simon Dörffler](docs/dorffler_1689.md)
+
+### 1700s
+
+- **1771** · [Teodor Wessel](docs/wessel_1771.md)
+
+### Undated
+
+- [A letter on learning to break ciphers](docs/sforza_r5463.md)
+- [Articles for hired captains](docs/sforza_summario.md)
+- [Peace and a march from Basel](docs/sforza_basilea.md)
+
+<!-- catalogue:end -->
+
+[Add a letter](docs/letters/README.md) · [How the index updates](https://github.com/KubaFracek/historical-cipher-decipherment-lab/actions/workflows/catalogue.yml)
 
 ## Historical Cryptanalysis
+
+<details>
+<summary>Open the full register with archive numbers, reading status and editorial notes</summary>
 
 <!-- reading-status:start -->
 
@@ -67,25 +126,16 @@ The bar shows the share of cipher words in our edition that read as sense. A wor
 
 <!-- reading-status:end -->
 
-[Ancient Writing Systems ↗](https://github.com/KubaFracek/ancient-scripts-decipherment-lab#ancient-writing-systems)
-
----
+</details>
 
 ## Research reports and data
 
-[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](requirements.txt)
-[![Experiments](https://img.shields.io/badge/experiments-EXP00--EXP42-111111.svg)](REPORT.md)
-[![Blind Benchmarks](https://img.shields.io/badge/blind%20benchmarks-7%2F9%20lang%20%C2%B7%206%2F6%20mono%2Fhomoph-1b5e20.svg)](#blind-benchmark-results-exp03)
-[![Machiavelli 1510](https://img.shields.io/badge/Machiavelli%201510-two%20partial%20decodes-8b1e3f.svg)](docs/cyphersolver_submission_machiavelli_1510.md)
-[![Wave 3 Sforza Breakthrough](https://img.shields.io/badge/Wave%203%20R5464-91.2%25%20lock%20%C2%B7%2080.7%25%20cross--LM%20%C2%B7%20%2B34%CF%83-0d3b66.svg)](#wave-3-breakthrough-over-clustered-sforza-r5464-edition-exp14exp16)
-[![Unit Tests](https://img.shields.io/badge/tests-148%2F148%20passing-2a7b6f.svg)](tests/)
-[![License: MIT](https://img.shields.io/badge/code%20license-MIT-lightgrey.svg)](LICENSE)
+[Research report](REPORT.md) · [Monograph (PDF)](Historical_Cipher_Decipherment_Lab_Monograph.pdf) · [Python requirements](requirements.txt) · [Tests](tests/) · [Citation](CITATION.cff)
 
-**By [Jakub Frąckiewicz](https://github.com/KubaFracek)** · *Computational cryptanalysis of 15th–19th century European archival ciphers (monoalphabetic, homophonic, null-augmented, and diplomatic nomenclators) — with negative controls and explicit transcription doubts.*
+<details>
+<summary>Original research summary, illustrated plates and technical documentation</summary>
 
-> **Monochrome Academic Monograph (English PDF):** [Historical_Cipher_Decipherment_Lab_Monograph.pdf](Historical_Cipher_Decipherment_Lab_Monograph.pdf) · **Full Technical Report:** [REPORT.md](REPORT.md)
-
----
+[Research report](REPORT.md) · [Benchmark results](#blind-benchmark-results-exp03) · [R5464 edition](#wave-3-breakthrough-over-clustered-sforza-r5464-edition-exp14exp16) · [Code license](LICENSE)
 
 ## Executive Summary: What Was Done, What Broke, and What Did Not Break
 
@@ -213,6 +263,8 @@ Agreement is 1 − character error rate. The review used the printed passages. T
 
 Su concessione del Ministero della Cultura / Biblioteca Nazionale Centrale di Firenze — vietata l'ulteriore riproduzione a scopo di lucro
 
+<a id="wave-3-breakthrough-over-clustered-sforza-r5464-edition-exp14exp16"></a>
+
 ## Wave 3 Breakthrough: Over-Clustered Sforza `R5464` Edition (`EXP14`–`EXP16`)
 
 Building a dedicated **15th–16th century Renaissance diplomatic Italian LM** (`EXP14`, `2.09M` clean chars from Italian Wikisource: Machiavelli *Lettere*, *Il Principe*, *Istorie fiorentine*, *Discorsi*, Castiglione *Cortegiano*; held-out Machiavelli letter `PPL5` dropped from `7.13 → 5.86`, random-noise `lex4` dropped from `8.02% → 5.49%`) and sweeping **over-clustered glyph segmentations** (`|V| = 60 → 70 → 80 → 100`) with vectorized Stage-2 5-gram + null polishing (`EXP15`, [`src/sforza_refiner.py`](src/sforza_refiner.py)) shattered the visual-merge bottleneck on **`DECODE R5464` (`ASMi Carteggio Sforzesco, scat. 1597, no. 164`)**:
@@ -312,9 +364,11 @@ python -u experiments/exp19_machiavelli_1510/render_plate7.py
 python -u experiments/exp08_visual_plates_monochrome_pdf_and_github/build_pdf_monograph.py
 ```
 
----
+</details>
 
 ## Credits, Provenance & Licensing
+
+Independent research by [Jakub Frąckiewicz](https://github.com/KubaFracek) with AI assistance.
 
 - **Code:** MIT License ([LICENSE](LICENSE)) · **Documentation & Plates:** CC BY 4.0 · **Author:** Jakub Frąckiewicz
 - Full dataset attributions, archival call numbers, and third-party licenses (DECODE/DECRYPT, Stockholm/Uppsala University, `dbourdeau/cyphersolver` MIT, Project Gutenberg, Wolne Lektury, The Latin Library) are documented in [NOTICE](NOTICE).
