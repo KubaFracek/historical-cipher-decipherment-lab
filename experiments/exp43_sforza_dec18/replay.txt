@@ -1,0 +1,57 @@
+5420.01 ta ? il magnifico lorenzo per queste uarieta de
+5420.02 conclusione tiene che [la?] maesta del signore re non habia uoglia de pace
+5420.03 et dice che a fiorenza se dubita che dicta sua maiesta non mira ?
+5420.04 altroue che a la lore amicitia et per queste el sta in firma conclusione
+5420.05 de non abandonare li sisignori de romagna et glie intrato in sogecto
+5420.06 cioe che se li laxase che nostro signore et sua maiestate non monstraeeno
+5420.07 de […]amparse li a rimine o a pesaro con sei o sete milia cauaci et che
+5420.08 eci […]endeeino la impresa contra fiorenza doui dice che non gli tadn
+5420.09 hauerecbeno rimedio et dice che noi non hauemo questo sospecto per eeegli
+5420.10 piu da longe et hauerli bologna di mezo ma apertamentepone la iustificatioe
+5420.11 de non laxase dicti signori de romagna per la fede alore data et accio
+5420.12 che non se metteno in braze de signori venetiani subgiungendoel
+5420.13 dicto lorenzo chel non sa come consideramo ancora noi den li facti
+5420.14 nostri
+14 lines, 711 pairs, mean log P -2.358, best of 500 shuffled -3.352
+
+5466.01 messere petro cara respondendo ad uno scrito in [z?]i fera quando
+5466.02 partite me disse [che] haueua grato potere hauere separato parla
+5466.03 mento con ud ad questo efecto [che] la uoleua in citare ad ? desiste
+5466.04 re detore la protectionue den questo stato et io pensaua riuolta
+5466.05 sse fra la mente sua qualche cosa circa el desegno de messere ameo scri
+5466.06 sse questo [che] uidi ud la quale hauendo compreso [che] ? ha uoluto ussire
+5466.07 in questo efecto ud ? setese ancuora leia ltra mente sd la com
+5466.08 erestata salua certi fico pero questa [che] esto e tuto piemolte
+5466.09 se et quando sera bisogno lo dimostrara masi me per losco
+5466.10 ro[z?]o hebe conmi del quale e informato lo
+10 lines, 398 pairs, mean log P -2.246, best of 500 shuffled -3.049
+
+5551.01 ?emichelemoaschianimediceche{totaliter}emalisimoe
+5551.02 contentade?{ito}lisoletimortidefame{sic}nonsare
+5551.03 gosarnarsiselosecretofpeitramo?ti{sic}noninsei?
+5551.04 chelconsiliariasemandasioratoriadoferirsimse[…]
+5551.05 siestatopromeso{hor}selo?lestia?etareinbonahoram[…]
+5551.06 sonocosipochichenonloposonofare{sic}chelsinonma[…]
+5551.07 caradefedemanonsamseooofaranoaltri?intende[…]
+5551.08 mseooochel?leinferirelibatstide?chinons[…]
+5551.09 atempo{hor}legrandeofertede{mandatis}faranoche{mambi}[…]
+5551.10 nsisaremoca?atiuic{hor}diosolianonhabiamope[…]
+10 lines, 360 pairs, mean log P -2.298, best of 500 shuffled -3.002
+
+5561.02 nihamoostra?uoafrbaagustiniolioerade{mandatis}chelinuitairoauenetia
+5561.03 etl?uoleiriocondure?cues?uofa?libra?aoa{speriamo}
+5561.04 oarimohali{cum}uenptiper?ucao{mr}liserpaacatiuofinesiaoo
+5561.05 ingrandisioauergogfnase??nonprouedeprestorecesereoio?
+5561.06 da{mandatis}grandisio?dairio
+5 lines, 185 pairs, mean log P -2.534, best of 500 shuffled -3.012
+
+R5505 p2.1, positions 25–40: miiacomndacesena miiacomodacesena
+R5441: no accepted key. Rows: 10
+IMG_R5420_I30436_P.pdf ca25fb3e9b4789045e18a99bd0a2a9ef75e229c1802ffb74eecddaceff0dfdb3
+IMG_R5441_I30471_P.pdf d0feb5a9926d335631be2ba1f0c6eb6f147b35017556f3776cec086286679b29
+IMG_R5466_I30510_P.pdf 5aba2f020a21bf0f6e1b2b305e4a7481fb036f478284d19a30f6c50c6473f4a6
+IMG_R5505_I30570_P1.pdf 33c6fa81c705dc6fed5ad7272acf8e7907af39716a30b2f99cfde2899514595d
+IMG_R5505_I30570_P2.pdf 5c659a2ead7e050236477642dad5a757ebc618a002ab4e324d38b324eb48de03
+IMG_R5521_I30592_P3 (1).pdf 6cafa7292399e9ba33008473056f2d8e3509af3b5a4fc56837ff3969aa95039c
+IMG_R5551_I30638_P.pdf f3fbf8a62cafdff14348c9dec227b8ca5a18b8f71450c5bd87b84e6c24564c5e
+IMG_R5561_I30650_P.pdf eba055ac9bebdbe80f1d726353057db18fc7965a13bd3ed4eefd4d506027e70a

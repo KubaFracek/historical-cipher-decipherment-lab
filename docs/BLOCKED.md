@@ -9,6 +9,7 @@ Work on these stopped when the assistant's automated safeguards interrupted the 
 - R5490 (cart. 1598 family J, catalogue 2637): stopped mid-analysis of keyless solver output (scratch/e41/r5490.txt).
 - R5457 (cart. 1597 family E3, catalogue 2413): stopped before a reading.
 - Catalogue 2400, cart. 1597 family B: R5420, R5434, R5438, R5441, R5450, R5454, R5455, R5458, R5466: needs the scans read on the DECODE site or saved through a browser; partial notes in scratch/e42.
+- Catalogue 2642, cart. 1598 family O: R5524, R5529: stopped 17 Dec 2026 evening, not retried.
 - Catalogue 2635, cart. 1598 family H: R5551, R5561: needs the scans read on the DECODE site or saved through a browser.
 
 ## No scan on disk (DECODE download needed by hand)
