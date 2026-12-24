@@ -1,5 +1,8 @@
 # György Rákóczi cipher (codebook check & blind transcription)
 <!-- year: 1644 -->
+<!-- read: 85.6% -->
+
+![85.6%](../../../assets/progress/p0856.svg)
 
 - **Group / Grupa:** Germany, Alchemy & Central Europe (1586–1824) (*Niemcy, alchemia i Europa Środkowa (1586–1824)*)
 - **Type / Typ:** Key recovery / reading (*Odzyskanie klucza / odczyt i uzupełnienia*)

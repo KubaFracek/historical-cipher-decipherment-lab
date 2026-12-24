@@ -1,5 +1,8 @@
 # Hurault de Maisse ff. 406 & 410-411 (second blind reading)
 <!-- year: 1593 -->
+<!-- read: 90.8% -->
+
+![90.8%](../../../assets/progress/p0908.svg)
 
 - **Group / Grupa:** France & Early Modern Diplomacy (1559–1737) (*Francja i dyplomacja wczesnonowożytna (1559–1737)*)
 - **Type / Typ:** Key recovery / reading (*Odzyskanie klucza / odczyt i uzupełnienia*)

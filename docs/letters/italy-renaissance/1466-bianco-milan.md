@@ -1,5 +1,8 @@
 # Bianco cipher correspondence (v4 key refinements & Gallica check)
 <!-- year: 1466 -->
+<!-- read: 48.8% -->
+
+![48.8%](../../../assets/progress/p0488.svg)
 
 - **Group / Grupa:** Italy & Renaissance Diplomacy (1464–1593) (*Włochy i dyplomacja renesansowa (1464–1593)*)
 - **Type / Typ:** Key recovery / reading (*Odzyskanie klucza / odczyt i uzupełnienia*)

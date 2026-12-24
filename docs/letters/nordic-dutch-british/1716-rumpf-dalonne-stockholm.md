@@ -1,5 +1,8 @@
 # H. W. Rumpf to Abel Tassin d'Alonne (235 groups, archival find & controls)
 <!-- year: 1716 -->
+<!-- read: 0% -->
+
+![0%](../../../assets/progress/p0000.svg)
 
 - **Group / Grupa:** Nordic, Dutch, British & Portuguese Archives (1645–1736) (*Archiwa skandynawskie, niderlandzkie, brytyjskie i portugalskie (1645–1736)*)
 - **Type / Typ:** Transcription & controlled negative study (*Transkrypcja i kontrolowana analiza negatywna*)

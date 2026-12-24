@@ -1,5 +1,8 @@
 # Mazarin–Fouquet correspondence (independent transcription & Chéruel test)
 <!-- year: 1652 -->
+<!-- read: 92.3% -->
+
+![92.3%](../../../assets/progress/p0923.svg)
 
 - **Group / Grupa:** France & Early Modern Diplomacy (1559–1737) (*Francja i dyplomacja wczesnonowożytna (1559–1737)*)
 - **Type / Typ:** Key recovery / reading (*Odzyskanie klucza / odczyt i uzupełnienia*)

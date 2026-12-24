@@ -1,5 +1,8 @@
 # Fersen correspondence in Riksarkivet (independent blind verification)
 <!-- year: 1677 -->
+<!-- read: 95.9% -->
+
+![95.9%](../../../assets/progress/p0959.svg)
 
 - **Group / Grupa:** Nordic, Dutch, British & Portuguese Archives (1645–1736) (*Archiwa skandynawskie, niderlandzkie, brytyjskie i portugalskie (1645–1736)*)
 - **Type / Typ:** Independent blind verification (*Niezależna ślepa weryfikacja*)

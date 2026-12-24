@@ -1,5 +1,8 @@
 # Ariosto correspondence (independent blind verification)
 <!-- year: 1559 -->
+<!-- read: 62.8% -->
+
+![62.8%](../../../assets/progress/p0628.svg)
 
 - **Group / Grupa:** Italy & Renaissance Diplomacy (1464–1593) (*Włochy i dyplomacja renesansowa (1464–1593)*)
 - **Type / Typ:** Independent blind verification (*Niezależna ślepa weryfikacja*)

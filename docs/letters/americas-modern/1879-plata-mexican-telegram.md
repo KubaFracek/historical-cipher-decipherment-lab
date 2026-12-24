@@ -1,5 +1,8 @@
 # Abraham Plata Mexican military telegram (three-layer key, 139 entries)
 <!-- year: 1879 -->
+<!-- read: 74.1% -->
+
+![74.1%](../../../assets/progress/p0741.svg)
 
 - **Group / Grupa:** Americas & Modern Ciphers (1871–1944) (*Ameryki i szyfry nowożytne/XX w. (1871–1944)*)
 - **Type / Typ:** Key recovery / reading (*Odzyskanie klucza / odczyt i uzupełnienia*)

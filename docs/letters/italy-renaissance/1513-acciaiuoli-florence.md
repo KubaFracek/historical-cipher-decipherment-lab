@@ -1,5 +1,8 @@
 # Roberto Acciaiuoli diplomatic cipher (G120 key shapes & reading)
 <!-- year: 1513 -->
+<!-- read: 95.5% -->
+
+![95.5%](../../../assets/progress/p0955.svg)
 
 - **Group / Grupa:** Italy & Renaissance Diplomacy (1464–1593) (*Włochy i dyplomacja renesansowa (1464–1593)*)
 - **Type / Typ:** Key recovery / reading (*Odzyskanie klucza / odczyt i uzupełnienia*)

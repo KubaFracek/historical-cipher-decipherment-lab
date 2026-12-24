@@ -1,5 +1,8 @@
 # House of Este cipher letters (further reading, clear copy & glosses)
 <!-- year: 1585 -->
+<!-- read: 84.6% -->
+
+![84.6%](../../../assets/progress/p0846.svg)
 
 - **Group / Grupa:** Italy & Renaissance Diplomacy (1464–1593) (*Włochy i dyplomacja renesansowa (1464–1593)*)
 - **Type / Typ:** Key recovery / reading (*Odzyskanie klucza / odczyt i uzupełnienia*)

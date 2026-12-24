@@ -1,5 +1,8 @@
 # Bazin cipher letters 1573 (twelve missing lines & //=c recovery)
 <!-- year: 1573 -->
+<!-- read: 91.2% -->
+
+![91.2%](../../../assets/progress/p0912.svg)
 
 - **Group / Grupa:** France & Early Modern Diplomacy (1559–1737) (*Francja i dyplomacja wczesnonowożytna (1559–1737)*)
 - **Type / Typ:** Key recovery / reading (*Odzyskanie klucza / odczyt i uzupełnienia*)

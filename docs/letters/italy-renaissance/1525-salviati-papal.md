@@ -1,5 +1,8 @@
 # Cardinal Giovanni Salviati (second reading & extended values test)
 <!-- year: 1525 -->
+<!-- read: 91.4% -->
+
+![91.4%](../../../assets/progress/p0914.svg)
 
 - **Group / Grupa:** Italy & Renaissance Diplomacy (1464–1593) (*Włochy i dyplomacja renesansowa (1464–1593)*)
 - **Type / Typ:** Key recovery / reading (*Odzyskanie klucza / odczyt i uzupełnienia*)

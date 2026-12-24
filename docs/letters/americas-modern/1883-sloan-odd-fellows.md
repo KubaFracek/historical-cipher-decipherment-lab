@@ -1,5 +1,8 @@
 # A. C. Sloan 1884 Odd Fellows passwords (100% ciphertext-only break)
 <!-- year: 1883 -->
+<!-- read: 100% -->
+
+![100%](../../../assets/progress/p1000.svg)
 
 - **Group / Grupa:** Americas & Modern Ciphers (1871–1944) (*Ameryki i szyfry nowożytne/XX w. (1871–1944)*)
 - **Type / Typ:** Ciphertext-only break (*Złamanie bez klucza (ciphertext-only)*)

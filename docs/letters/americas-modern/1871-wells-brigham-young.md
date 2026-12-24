@@ -1,5 +1,8 @@
 # Daniel H. Wells to Brigham Young (ciphertext-only break, Sister Grover)
 <!-- year: 1871 -->
+<!-- read: 87% -->
+
+![87%](../../../assets/progress/p0870.svg)
 
 - **Group / Grupa:** Americas & Modern Ciphers (1871–1944) (*Ameryki i szyfry nowożytne/XX w. (1871–1944)*)
 - **Type / Typ:** Ciphertext-only break (*Złamanie bez klucza (ciphertext-only)*)

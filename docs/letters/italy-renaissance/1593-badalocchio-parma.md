@@ -1,5 +1,8 @@
 # Badalocchio cipher letter (rechecked transcription & matched controls)
 <!-- year: 1593 -->
+<!-- read: 0% -->
+
+![0%](../../../assets/progress/p0000.svg)
 
 - **Group / Grupa:** Italy & Renaissance Diplomacy (1464–1593) (*Włochy i dyplomacja renesansowa (1464–1593)*)
 - **Type / Typ:** Transcription & controlled negative study (*Transkrypcja i kontrolowana analiza negatywna*)

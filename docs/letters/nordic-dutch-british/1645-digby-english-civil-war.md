@@ -1,5 +1,8 @@
 # Lord George Digby cipher audit (301/301 groups verified & null test)
 <!-- year: 1645 -->
+<!-- read: 47.9% -->
+
+![47.9%](../../../assets/progress/p0479.svg)
 
 - **Group / Grupa:** Nordic, Dutch, British & Portuguese Archives (1645–1736) (*Archiwa skandynawskie, niderlandzkie, brytyjskie i portugalskie (1645–1736)*)
 - **Type / Typ:** Key recovery / reading (*Odzyskanie klucza / odczyt i uzupełnienia*)

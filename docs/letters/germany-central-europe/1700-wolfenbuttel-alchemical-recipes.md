@@ -1,5 +1,8 @@
 # Wolfenbüttel HAB 123 Blank. alchemical recipes (System 2 key extension)
 <!-- year: 1700 -->
+<!-- read: 62.7% -->
+
+![62.7%](../../../assets/progress/p0627.svg)
 
 - **Group / Grupa:** Germany, Alchemy & Central Europe (1586–1824) (*Niemcy, alchemia i Europa Środkowa (1586–1824)*)
 - **Type / Typ:** Key recovery / reading (*Odzyskanie klucza / odczyt i uzupełnienia*)

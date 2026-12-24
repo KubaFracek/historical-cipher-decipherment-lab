@@ -1,5 +1,8 @@
 # Marquis de Villeneuve BnF fr. 22225 (812/815 blind verification)
 <!-- year: 1737 -->
+<!-- read: 99.6% -->
+
+![99.6%](../../../assets/progress/p0996.svg)
 
 - **Group / Grupa:** France & Early Modern Diplomacy (1559–1737) (*Francja i dyplomacja wczesnonowożytna (1559–1737)*)
 - **Type / Typ:** Independent blind verification (*Niezależna ślepa weryfikacja*)

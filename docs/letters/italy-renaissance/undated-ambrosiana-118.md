@@ -1,5 +1,8 @@
 # Biblioteca Ambrosiana MS 118 f. 154r (independent blind verification)
 <!-- year: undated -->
+<!-- read: 75% -->
+
+![75%](../../../assets/progress/p0750.svg)
 
 - **Group / Grupa:** Italy & Renaissance Diplomacy (1464–1593) (*Włochy i dyplomacja renesansowa (1464–1593)*)
 - **Type / Typ:** Independent blind verification (*Niezależna ślepa weryfikacja*)

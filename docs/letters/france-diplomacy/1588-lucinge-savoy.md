@@ -1,5 +1,8 @@
 # René de Lucinge ff. 134r & 139r-v (second transcription & reading)
 <!-- year: 1588 -->
+<!-- read: 93% -->
+
+![93%](../../../assets/progress/p0930.svg)
 
 - **Group / Grupa:** France & Early Modern Diplomacy (1559–1737) (*Francja i dyplomacja wczesnonowożytna (1559–1737)*)
 - **Type / Typ:** Key recovery / reading (*Odzyskanie klucza / odczyt i uzupełnienia*)

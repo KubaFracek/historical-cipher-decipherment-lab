@@ -1,5 +1,8 @@
 # Brulart de Sillery to Nevers (BnF fr. 3983-3984, Nevers key no. 40)
 <!-- year: 1593 -->
+<!-- read: 88.9% -->
+
+![88.9%](../../../assets/progress/p0889.svg)
 
 - **Group / Grupa:** France & Early Modern Diplomacy (1559–1737) (*Francja i dyplomacja wczesnonowożytna (1559–1737)*)
 - **Type / Typ:** Key recovery / reading (*Odzyskanie klucza / odczyt i uzupełnienia*)

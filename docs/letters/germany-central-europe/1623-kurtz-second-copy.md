@@ -1,5 +1,8 @@
 # Kurtz diplomatic cipher (second separately enciphered copy of 18 Mar 1624)
 <!-- year: 1623 -->
+<!-- read: 95.8% -->
+
+![95.8%](../../../assets/progress/p0958.svg)
 
 - **Group / Grupa:** Germany, Alchemy & Central Europe (1586–1824) (*Niemcy, alchemia i Europa Środkowa (1586–1824)*)
 - **Type / Typ:** Key recovery / reading (*Odzyskanie klucza / odczyt i uzupełnienia*)

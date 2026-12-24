@@ -1,5 +1,8 @@
 # Gondi correspondence ff. 9r-10r (independent blind verification)
 <!-- year: 1594 -->
+<!-- read: 100% -->
+
+![100%](../../../assets/progress/p1000.svg)
 
 - **Group / Grupa:** France & Early Modern Diplomacy (1559–1737) (*Francja i dyplomacja wczesnonowożytna (1559–1737)*)
 - **Type / Typ:** Independent blind verification (*Niezależna ślepa weryfikacja*)

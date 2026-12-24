@@ -1,5 +1,8 @@
 # Jean-Baptiste Colbert relation of Sept 1650 (independent blind verification)
 <!-- year: 1650 -->
+<!-- read: 88.7% -->
+
+![88.7%](../../../assets/progress/p0887.svg)
 
 - **Group / Grupa:** France & Early Modern Diplomacy (1559–1737) (*Francja i dyplomacja wczesnonowożytna (1559–1737)*)
 - **Type / Typ:** Independent blind verification (*Niezależna ślepa weryfikacja*)

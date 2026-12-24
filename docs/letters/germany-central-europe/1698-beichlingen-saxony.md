@@ -1,5 +1,8 @@
 # Wolf Dietrich von Beichlingen cipher (transcription & matched controls)
 <!-- year: 1698 -->
+<!-- read: 0% -->
+
+![0%](../../../assets/progress/p0000.svg)
 
 - **Group / Grupa:** Germany, Alchemy & Central Europe (1586–1824) (*Niemcy, alchemia i Europa Środkowa (1586–1824)*)
 - **Type / Typ:** Transcription & controlled negative study (*Transkrypcja i kontrolowana analiza negatywna*)

@@ -1,5 +1,8 @@
 # Lars Cantersten Westphalia dispatches (independent blind verification)
 <!-- year: 1648 -->
+<!-- read: 98.3% -->
+
+![98.3%](../../../assets/progress/p0983.svg)
 
 - **Group / Grupa:** Nordic, Dutch, British & Portuguese Archives (1645–1736) (*Archiwa skandynawskie, niderlandzkie, brytyjskie i portugalskie (1645–1736)*)
 - **Type / Typ:** Independent blind verification (*Niezależna ślepa weryfikacja*)

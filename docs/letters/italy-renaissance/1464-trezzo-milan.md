@@ -1,5 +1,8 @@
 # Antonio da Trezzo to Francesco Sforza (Cremona key replay)
 <!-- year: 1464 -->
+<!-- read: 0% -->
+
+![0%](../../../assets/progress/p0000.svg)
 
 - **Group / Grupa:** Italy & Renaissance Diplomacy (1464–1593) (*Włochy i dyplomacja renesansowa (1464–1593)*)
 - **Type / Typ:** Key recovery / reading (*Odzyskanie klucza / odczyt i uzupełnienia*)

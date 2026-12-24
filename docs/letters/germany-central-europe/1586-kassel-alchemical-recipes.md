@@ -1,5 +1,8 @@
 # Kassel 4° Ms. chem. 60[3,3 alchemical recipes (ciphertext-only break)
 <!-- year: 1586 -->
+<!-- read: 93.8% -->
+
+![93.8%](../../../assets/progress/p0938.svg)
 
 - **Group / Grupa:** Germany, Alchemy & Central Europe (1586–1824) (*Niemcy, alchemia i Europa Środkowa (1586–1824)*)
 - **Type / Typ:** Ciphertext-only break (*Złamanie bez klucza (ciphertext-only)*)

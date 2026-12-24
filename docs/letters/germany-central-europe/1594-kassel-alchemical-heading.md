@@ -1,5 +1,8 @@
 # Kassel 4° Ms. chem. 60[5,2 f. 1r alchemical heading (100% blind break)
 <!-- year: 1594 -->
+<!-- read: 96.2% -->
+
+![96.2%](../../../assets/progress/p0962.svg)
 
 - **Group / Grupa:** Germany, Alchemy & Central Europe (1586–1824) (*Niemcy, alchemia i Europa Środkowa (1586–1824)*)
 - **Type / Typ:** Ciphertext-only break (*Złamanie bez klucza (ciphertext-only)*)

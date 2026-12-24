@@ -18,20 +18,49 @@ def region(text, markers):
     return text.split(a, 1)[1].split(b, 1)[0]
 
 
+def pct_badge(root, pct_str):
+    """Return a compact inline SVG badge Markdown snippet when a matching asset exists."""
+    if not pct_str:
+        return ""
+    s = pct_str.strip()
+    if s == "partial":
+        rel = "assets/progress/mpartial.svg"
+        return f" ![partial]({rel})" if (root / rel).is_file() else ""
+    m = re.fullmatch(r"(\d+(?:\.\d+)?)%", s)
+    if not m:
+        return ""
+    val = float(m[1])
+    code = f"m{int(round(val * 10)):04d}.svg"
+    rel = f"assets/progress/{code}"
+    if (root / rel).is_file():
+        label = f"{int(val)}%" if val == int(val) else f"{val:.1f}%"
+        return f" ![{label}]({rel})"
+    return ""
+
+
 def published(text):
-    """Reuse the existing edition titles. Planned work stays in the detailed register."""
+    """Reuse the existing edition titles and read shares. Planned work stays in the detailed register."""
     rows = []
     for line in region(text, OLD).splitlines():
         if not line.startswith("| ["):
             continue
-        link, date, _, _, status, _ = [s.strip() for s in line.strip("|").split("|", 5)]
+        link, date, _, words_read, status, _ = [s.strip() for s in line.strip("|").split("|", 5)]
         if "assets/status/queue.svg" in status:
             continue
         match = re.fullmatch(r"\[(.+)\]\((docs/[^)]+\.md)\)", link)
         if not match:
             raise ValueError(f"Unknown register link {link!r}")
         title, path = match.groups()
-        rows.append((date, title, path))
+        pm = re.search(r"!\[(\d+(?:\.\d+)?%)\]\(assets/progress/p\d+\.svg\)", words_read)
+        if pm:
+            pct = pm[1]
+        elif path == "docs/cyphersolver_submission_machiavelli_1510.md":
+            pct = "94.8%"
+        elif "assets/status/partial.svg" in status:
+            pct = "partial"
+        else:
+            pct = ""
+        rows.append((date, title, path, pct))
     if not rows:
         raise ValueError("The published register is empty")
     return rows
@@ -60,7 +89,14 @@ def additions(root):
         else:
             m = re.match(r"(\d{4})(?!\d)", file.stem)
             date = m[1] if m else "undated"
-        yield date, escape(title), file.relative_to(root).as_posix()
+        read_lbl = next((s for s in lines if s.startswith("<!-- read:")), None)
+        pct = ""
+        if read_lbl is not None:
+            rm = re.fullmatch(r"<!-- read:\s*(\d+(?:\.\d+)?%)\s*-->", read_lbl)
+            if not rm:
+                raise ValueError(f"Invalid read comment in {file}")
+            pct = rm[1]
+        yield date, escape(title), file.relative_to(root).as_posix(), pct
 
 
 def year(date):
@@ -70,16 +106,17 @@ def year(date):
 
 def catalogue(root, text):
     entries = published(text)
-    paths = {path for _, _, path in entries}
+    paths = {path for _, _, path, _ in entries}
     entries.extend(row for row in additions(root) if row[2] not in paths)
     groups = {}
-    for date, title, path in sorted(entries, key=lambda x: (year(x[0]), x[1].casefold(), x[2])):
+    for date, title, path, pct in sorted(entries, key=lambda x: (year(x[0]), x[1].casefold(), x[2])):
         if not (root / path).is_file():
             raise ValueError(f"Missing publication: {path}")
         y = year(date)
         group = f"{y // 100 * 100}s" if y != 10000 else "Undated"
         label = f"**{date}** · " if y != 10000 else ""
-        groups.setdefault(group, []).append(f"- {label}[{title}]({quote(path)})")
+        badge = pct_badge(root, pct)
+        groups.setdefault(group, []).append(f"- {label}[{title}]({quote(path)}){badge}")
     nav = " · ".join(f"[{g}](#{g.lower()})" for g in groups)
     lines = [START, "", f"**{len(entries)} catalogue entries** · {nav}", ""]
     for group, links in groups.items():

@@ -1,5 +1,8 @@
 # Michel de Seure diplomatic cipher (BnF fr. 3151 key extension)
 <!-- year: 1559 -->
+<!-- read: 0% -->
+
+![0%](../../../assets/progress/p0000.svg)
 
 - **Group / Grupa:** France & Early Modern Diplomacy (1559–1737) (*Francja i dyplomacja wczesnonowożytna (1559–1737)*)
 - **Type / Typ:** Key recovery / reading (*Odzyskanie klucza / odczyt i uzupełnienia*)

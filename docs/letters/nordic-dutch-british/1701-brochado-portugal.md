@@ -1,5 +1,8 @@
 # José da Cunha Brochado 309 groups (independent blind verification)
 <!-- year: 1701 -->
+<!-- read: 81.3% -->
+
+![81.3%](../../../assets/progress/p0813.svg)
 
 - **Group / Grupa:** Nordic, Dutch, British & Portuguese Archives (1645–1736) (*Archiwa skandynawskie, niderlandzkie, brytyjskie i portugalskie (1645–1736)*)
 - **Type / Typ:** Independent blind verification (*Niezależna ślepa weryfikacja*)

@@ -1,5 +1,8 @@
 # Birago to Nevers 1572 (double-cross e/n split & corrected readings)
 <!-- year: 1572 -->
+<!-- read: 90.7% -->
+
+![90.7%](../../../assets/progress/p0907.svg)
 
 - **Group / Grupa:** France & Early Modern Diplomacy (1559–1737) (*Francja i dyplomacja wczesnonowożytna (1559–1737)*)
 - **Type / Typ:** Key recovery / reading (*Odzyskanie klucza / odczyt i uzupełnienia*)

@@ -1,5 +1,8 @@
 # Jacobite exiles cipher 1736 (full blind transcription check)
 <!-- year: 1736 -->
+<!-- read: 97.7% -->
+
+![97.7%](../../../assets/progress/p0977.svg)
 
 - **Group / Grupa:** Nordic, Dutch, British & Portuguese Archives (1645–1736) (*Archiwa skandynawskie, niderlandzkie, brytyjskie i portugalskie (1645–1736)*)
 - **Type / Typ:** Independent blind verification (*Niezależna ślepa weryfikacja*)

@@ -1,5 +1,8 @@
 # La Croix cipher letter 1607 (clear copy on f. 62 & 164/170 groups read)
 <!-- year: 1607 -->
+<!-- read: 96.5% -->
+
+![96.5%](../../../assets/progress/p0965.svg)
 
 - **Group / Grupa:** France & Early Modern Diplomacy (1559–1737) (*Francja i dyplomacja wczesnonowożytna (1559–1737)*)
 - **Type / Typ:** Key recovery / reading (*Odzyskanie klucza / odczyt i uzupełnienia*)

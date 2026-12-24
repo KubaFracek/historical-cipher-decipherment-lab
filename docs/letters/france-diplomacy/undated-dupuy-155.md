@@ -1,5 +1,8 @@
 # Collection Dupuy 155 f. 41r (independent blind verification)
 <!-- year: undated -->
+<!-- read: 28% -->
+
+![28%](../../../assets/progress/p0280.svg)
 
 - **Group / Grupa:** France & Early Modern Diplomacy (1559–1737) (*Francja i dyplomacja wczesnonowożytna (1559–1737)*)
 - **Type / Typ:** Independent blind verification (*Niezależna ślepa weryfikacja*)

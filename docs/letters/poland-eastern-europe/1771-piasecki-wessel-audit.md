@@ -1,5 +1,8 @@
 # Antoni Piasecki to Teodor Wessel (paleographic audit & grille check)
 <!-- year: 1771 -->
+<!-- read: 0% -->
+
+![0%](../../../assets/progress/p0000.svg)
 
 - **Group / Grupa:** Poland & Eastern Europe (1771–1921) (*Polska i Europa Wschodnia (1771–1921)*)
 - **Type / Typ:** Key recovery / reading (*Odzyskanie klucza / odczyt i uzupełnienia*)

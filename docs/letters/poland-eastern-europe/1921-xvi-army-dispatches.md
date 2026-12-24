@@ -1,5 +1,8 @@
 # XVI Army 1921 radio dispatches 6196-6204 (independent blind verification)
 <!-- year: 1921 -->
+<!-- read: 66.8% -->
+
+![66.8%](../../../assets/progress/p0668.svg)
 
 - **Group / Grupa:** Poland & Eastern Europe (1771–1921) (*Polska i Europa Wschodnia (1771–1921)*)
 - **Type / Typ:** Independent blind verification (*Niezależna ślepa weryfikacja*)

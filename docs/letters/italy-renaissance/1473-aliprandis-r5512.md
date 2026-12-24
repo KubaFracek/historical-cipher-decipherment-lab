@@ -1,5 +1,8 @@
 # Aliprandis cipher dispatch (DECODE R5512, Family K & blind sign audit)
 <!-- year: 1473 -->
+<!-- read: 83.8% -->
+
+![83.8%](../../../assets/progress/p0838.svg)
 
 - **Group / Grupa:** Italy & Renaissance Diplomacy (1464–1593) (*Włochy i dyplomacja renesansowa (1464–1593)*)
 - **Type / Typ:** Key recovery / reading (*Odzyskanie klucza / odczyt i uzupełnienia*)

@@ -1,5 +1,8 @@
 # La Garde to William of Orange (period-7 bidirectional DOMINUS break)
 <!-- year: 1577 -->
+<!-- read: 94.6% -->
+
+![94.6%](../../../assets/progress/p0946.svg)
 
 - **Group / Grupa:** France & Early Modern Diplomacy (1559–1737) (*Francja i dyplomacja wczesnonowożytna (1559–1737)*)
 - **Type / Typ:** Ciphertext-only break (*Złamanie bez klucza (ciphertext-only)*)

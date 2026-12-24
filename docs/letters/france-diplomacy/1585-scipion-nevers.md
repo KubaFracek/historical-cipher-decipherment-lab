@@ -1,5 +1,8 @@
 # Scipion to Nevers (BnF fr. 4696 transcription & key table)
 <!-- year: 1585 -->
+<!-- read: 68.9% -->
+
+![68.9%](../../../assets/progress/p0689.svg)
 
 - **Group / Grupa:** France & Early Modern Diplomacy (1559–1737) (*Francja i dyplomacja wczesnonowożytna (1559–1737)*)
 - **Type / Typ:** Key recovery / reading (*Odzyskanie klucza / odczyt i uzupełnienia*)

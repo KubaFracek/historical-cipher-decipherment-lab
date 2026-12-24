@@ -1,5 +1,8 @@
 # Claes Rålamb second code of 27 Nov 1657 (key rebuilt from period gloss)
 <!-- year: 1657 -->
+<!-- read: 98.6% -->
+
+![98.6%](../../../assets/progress/p0986.svg)
 
 - **Group / Grupa:** Nordic, Dutch, British & Portuguese Archives (1645–1736) (*Archiwa skandynawskie, niderlandzkie, brytyjskie i portugalskie (1645–1736)*)
 - **Type / Typ:** Key recovery / reading (*Odzyskanie klucza / odczyt i uzupełnienia*)
