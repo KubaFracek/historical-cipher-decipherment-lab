@@ -4,11 +4,11 @@
 
 ![Historical Ciphers, a letter with a wax seal above a moonlit city](assets/collection.png)
 
-[Letters](#letters) · [Reading notes](#historical-cryptanalysis) · [Research](#research-reports-and-data) · [Ancient Scripts](https://github.com/KubaFracek/ancient-scripts-decipherment-lab#ancient-writing-systems)
+[Letters](#letters) · [CypherSolver Index (by region & type)](docs/CYPHERSOLVER_INDEX.md) · [Reading notes](#historical-cryptanalysis) · [Research](#research-reports-and-data) · [Ancient Scripts](https://github.com/KubaFracek/ancient-scripts-decipherment-lab#ancient-writing-systems)
 
-Read [a spy’s letter from Bologna](docs/sforza_r5528.md), follow [news from Genoa](docs/sforza_fiesco.md) or visit [the papers of Teodor Wessel](docs/wessel_1771.md). The letters below span three centuries.
+Read [a spy’s letter from Bologna](docs/sforza_r5528.md), follow [news from Genoa](docs/sforza_fiesco.md), explore [50 grouped CypherSolver studies](docs/CYPHERSOLVER_INDEX.md) or visit [the papers of Teodor Wessel](docs/wessel_1771.md). The letters below span five centuries (1450s–1944).
 
-*Po polsku* · Wybierz list z poniższego spisu. Wiele opracowań zawiera też polski przekład.
+*Po polsku* · Wybierz list z poniższego spisu chronologicznego albo przejdź do [zbiorczego indeksu CypherSolver pogrupowanego według regionu i typu](docs/CYPHERSOLVER_INDEX.md). Wiele opracowań zawiera też polski przekład.
 
 ## Letters
 
@@ -16,7 +16,7 @@ Each entry links to an edition or study. Some cover several letters. A date rang
 
 <!-- catalogue:start -->
 
-**23 catalogue entries** · [1400s](#1400s) · [1500s](#1500s) · [1600s](#1600s) · [1700s](#1700s) · [Undated](#undated)
+**73 catalogue entries** · [1400s](#1400s) · [1500s](#1500s) · [1600s](#1600s) · [1700s](#1700s) · [1800s](#1800s) · [1900s](#1900s) · [Undated](#undated)
 
 ### 1400s
 
@@ -31,29 +31,85 @@ Each entry links to an edition or study. Some cover several letters. A date rang
 - **1458–59** · [Federico of Urbino and Jacopo Piccinino](docs/sforza_urbino.md)
 - **1458** · [Letters to Otto del Carretto](docs/sforza_carretto.md)
 - **1459/60** · [The galleys of Genoa and Provence](docs/sforza_galee.md)
+- **1464** · [Antonio da Trezzo to Francesco Sforza (Cremona key replay)](docs/letters/italy-renaissance/1464-trezzo-milan.md)
 - **c. 1464–68** · [Seven letters from Sarzana](docs/sforza_sarzana.md)
+- **1466** · [Bianco cipher correspondence (v4 key refinements &amp; Gallica check)](docs/letters/italy-renaissance/1466-bianco-milan.md)
 - **1471** · [A spy in Bologna · R5528](docs/sforza_r5528.md)
 - **1472** · [A spy in Bologna · R5488](docs/sforza_r5488.md)
 - **1472** · [A spy in Bologna · R5579](docs/sforza_r5579.md)
 - **1472** · [A spy in Bologna · R5581](docs/sforza_r5581.md)
+- **1473** · [Aliprandis cipher dispatch (DECODE R5512, Family K &amp; blind sign audit)](docs/letters/italy-renaissance/1473-aliprandis-r5512.md)
 
 ### 1500s
 
+- **1510** · [Luppi cipher dispatch (full transcription &amp; VI/82 decode)](docs/letters/italy-renaissance/1510-luppi-florence.md)
 - **1510** · [Machiavelli · two dispatches](docs/cyphersolver_submission_machiavelli_1510.md)
+- **1510** · [Niccolò Machiavelli · V/125 full 17-line collation &amp; VI/82 notes](docs/letters/italy-renaissance/1510-machiavelli-v125-collation.md)
+- **1513** · [Roberto Acciaiuoli diplomatic cipher (G120 key shapes &amp; reading)](docs/letters/italy-renaissance/1513-acciaiuoli-florence.md)
 - **c. 1513–15** · [The pope, the Medici and the Swiss](docs/sforza_verulano.md)
+- **1525** · [Cardinal Giovanni Salviati (second reading &amp; extended values test)](docs/letters/italy-renaissance/1525-salviati-papal.md)
+- **1536** · [Rome diplomatic cipher R4239 &amp; R4238 (blind check &amp; running text)](docs/letters/italy-renaissance/1536-rome-r4239.md)
+- **1559** · [Ariosto correspondence (independent blind verification)](docs/letters/italy-renaissance/1559-ariosto-ferrara.md)
+- **1559** · [Michel de Seure diplomatic cipher (BnF fr. 3151 key extension)](docs/letters/france-diplomacy/1559-seure-lisbon.md)
+- **1571** · [René de Birague cipher letter of 1571 (independent blind verification)](docs/letters/france-diplomacy/1571-birago-france.md)
+- **1572** · [Birago to Nevers 1572 (double-cross e/n split &amp; corrected readings)](docs/letters/france-diplomacy/1572-birago-nevers.md)
+- **1573** · [Bazin cipher letters 1573 (twelve missing lines &amp; //=c recovery)](docs/letters/france-diplomacy/1573-bazin-poland.md)
+- **1577** · [La Garde to William of Orange (period-7 bidirectional DOMINUS break)](docs/letters/france-diplomacy/1577-lagarde-william-of-orange.md)
+- **1585** · [House of Este cipher letters (further reading, clear copy &amp; glosses)](docs/letters/italy-renaissance/1585-este-ferrara.md)
+- **1585** · [Scipion to Nevers (BnF fr. 4696 transcription &amp; key table)](docs/letters/france-diplomacy/1585-scipion-nevers.md)
+- **1586** · [Kassel 4° Ms. chem. 60\[3,3 alchemical recipes (ciphertext-only break)](docs/letters/germany-central-europe/1586-kassel-alchemical-recipes.md)
+- **1588** · [René de Lucinge ff. 134r &amp; 139r-v (second transcription &amp; reading)](docs/letters/france-diplomacy/1588-lucinge-savoy.md)
+- **1593** · [Badalocchio cipher letter (rechecked transcription &amp; matched controls)](docs/letters/italy-renaissance/1593-badalocchio-parma.md)
+- **1593** · [Brulart de Sillery to Nevers (BnF fr. 3983-3984, Nevers key no. 40)](docs/letters/france-diplomacy/1593-brulart-de-sillery.md)
+- **1593** · [Hurault de Maisse ff. 406 &amp; 410-411 (second blind reading)](docs/letters/france-diplomacy/1593-maisse-venice.md)
+- **1593** · [Sormano cipher no. 63 f. 115r (blind reading &amp; rr/z split)](docs/letters/italy-renaissance/1593-sormano-milan.md)
+- **1594** · [Gondi correspondence ff. 9r-10r (independent blind verification)](docs/letters/france-diplomacy/1594-gondi-nevers.md)
+- **1594** · [Kassel 4° Ms. chem. 60\[5,2 f. 1r alchemical heading (100% blind break)](docs/letters/germany-central-europe/1594-kassel-alchemical-heading.md)
 
 ### 1600s
 
+- **1607** · [La Croix cipher letter 1607 (clear copy on f. 62 &amp; 164/170 groups read)](docs/letters/france-diplomacy/1607-lacroix-nevers.md)
+- **1623** · [Kurtz diplomatic cipher (second separately enciphered copy of 18 Mar 1624)](docs/letters/germany-central-europe/1623-kurtz-second-copy.md)
+- **1644** · [György Rákóczi cipher (codebook check &amp; blind transcription)](docs/letters/germany-central-europe/1644-rakoczi-transylvania.md)
+- **1645** · [Lord George Digby cipher audit (301/301 groups verified &amp; null test)](docs/letters/nordic-dutch-british/1645-digby-english-civil-war.md)
+- **1648** · [Lars Cantersten Westphalia dispatches (independent blind verification)](docs/letters/nordic-dutch-british/1648-cantersten-westphalia.md)
+- **1650** · [Jean-Baptiste Colbert relation of Sept 1650 (independent blind verification)](docs/letters/france-diplomacy/1650-colbert-relation.md)
+- **1652** · [Mazarin–Fouquet correspondence (independent transcription &amp; Chéruel test)](docs/letters/france-diplomacy/1652-mazarin-fouquet.md)
+- **1657** · [Claes Rålamb second code of 27 Nov 1657 (key rebuilt from period gloss)](docs/letters/nordic-dutch-british/1657-ralamb-constantinople-code2.md)
+- **1677** · [Fersen correspondence in Riksarkivet (independent blind verification)](docs/letters/nordic-dutch-british/1677-fersen-sweden.md)
 - **1689** · [Simon Dörffler](docs/dorffler_1689.md)
+- **1698** · [Wolf Dietrich von Beichlingen cipher (transcription &amp; matched controls)](docs/letters/germany-central-europe/1698-beichlingen-saxony.md)
 
 ### 1700s
 
+- **1700** · [Wolfenbüttel HAB 123 Blank. alchemical recipes (System 2 key extension)](docs/letters/germany-central-europe/1700-wolfenbuttel-alchemical-recipes.md)
+- **1701** · [José da Cunha Brochado 309 groups (independent blind verification)](docs/letters/nordic-dutch-british/1701-brochado-portugal.md)
+- **1716** · [H. W. Rumpf to Abel Tassin d'Alonne (235 groups, archival find &amp; controls)](docs/letters/nordic-dutch-british/1716-rumpf-dalonne-stockholm.md)
+- **1736** · [Jacobite exiles cipher 1736 (full blind transcription check)](docs/letters/nordic-dutch-british/1736-jacobite-exiles.md)
+- **1737** · [Marquis de Villeneuve BnF fr. 22225 (812/815 blind verification)](docs/letters/france-diplomacy/1737-villeneuve-constantinople.md)
+- **1771** · [Antoni Piasecki to Teodor Wessel (paleographic audit &amp; grille check)](docs/letters/poland-eastern-europe/1771-piasecki-wessel-audit.md)
 - **1771** · [Teodor Wessel](docs/wessel_1771.md)
+
+### 1800s
+
+- **1824** · [Amadé / SNA box 136 Saxon cipher (prefix-free grammar &amp; controls)](docs/letters/germany-central-europe/1824-amade-saxon-cipher.md)
+- **1871** · [Daniel H. Wells to Brigham Young (ciphertext-only break, Sister Grover)](docs/letters/americas-modern/1871-wells-brigham-young.md)
+- **1879** · [Abraham Plata Mexican military telegram (three-layer key, 139 entries)](docs/letters/americas-modern/1879-plata-mexican-telegram.md)
+- **1883** · [A. C. Sloan 1884 Odd Fellows passwords (100% ciphertext-only break)](docs/letters/americas-modern/1883-sloan-odd-fellows.md)
+
+### 1900s
+
+- **1921** · [ANCHAR ARAP177 radio intercept (CAW-WBH blind verification)](docs/letters/poland-eastern-europe/1921-anchar-caw-wbh.md)
+- **1921** · [XVI Army 1921 radio dispatches 6196-6204 (independent blind verification)](docs/letters/poland-eastern-europe/1921-xvi-army-dispatches.md)
+- **1925** · [Conklin 1925 cipher (HD transcription, structural analysis &amp; controls)](docs/letters/americas-modern/1925-conklin-notebook.md)
+- **1944** · [Basset 1944 cipher (verified transcription &amp; controlled negative tests)](docs/letters/americas-modern/1944-basset-wartime.md)
 
 ### Undated
 
 - [A letter on learning to break ciphers](docs/sforza_r5463.md)
 - [Articles for hired captains](docs/sforza_summario.md)
+- [Biblioteca Ambrosiana MS 118 f. 154r (independent blind verification)](docs/letters/italy-renaissance/undated-ambrosiana-118.md)
+- [Collection Dupuy 155 f. 41r (independent blind verification)](docs/letters/france-diplomacy/undated-dupuy-155.md)
 - [Peace and a march from Basel](docs/sforza_basilea.md)
 
 <!-- catalogue:end -->
